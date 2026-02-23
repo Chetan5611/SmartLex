@@ -1,0 +1,30 @@
+apple|A sweet edible fruit|fruit,macintosh|vegetable|noun
+apply|To make use of something|use,implement|ignore|verb
+ball|A round object used in games|sphere,toy|cube|noun
+book|A written or printed work|text,volume|ignorance|noun
+bright|Giving off light|shiny,luminous|dull|adjective
+cold|Low in temperature|chilly,cool|hot|adjective
+dark|Having little light|dim,gloomy|bright|adjective
+day|A period of 24 hours|time,period|night|noun
+easy|Not difficult|simple,effortless|hard|adjective
+fast|Moving quickly|quick,rapid|slow|adjective
+good|Having positive quality|nice,excellent|bad|adjective
+hard|Difficult or firm|tough,solid|easy|adjective
+hot|Having high temperature|warm,heated|cold|adjective
+idea|A thought or suggestion|concept,plan|reality|noun
+jump|To leap into the air|leap,hopping|fall|verb
+kind|Having a good nature|caring,nice|cruel|adjective
+learn|To gain knowledge|study,understand|forget|verb
+light|Brightness or illumination|glow,shine|dark|noun
+move|To change position|shift,travel|stay|verb
+night|Time of darkness|evening,midnight|day|noun
+open|Not closed|unlock,free|close|adjective
+play|To engage in activity|game,act|work|verb
+quick|Moving fast|rapid,swift|slow|adjective
+run|To move at a fast pace|jog,sprint|walk|verb
+sad|Feeling unhappy|unhappy,down|happy|adjective
+slow|Not fast|lethargic,delay|quick|adjective
+small|Not large in size|tiny,little|big|adjective
+smart|Intelligent|clever,bright|stupid|adjective
+think|To use the mind|consider,reason|ignore|verb
+work|Activity to achieve goal|job,task|rest|noun
