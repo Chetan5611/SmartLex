@@ -36,6 +36,7 @@ struct AVLNode
 
 AVLNode* insert(AVLNode*, string, string, string, string, string);
 AVLNode* search(AVLNode*, string);
+AVLNode* searchWithPath(AVLNode* root, std::string word, std::vector<std::string>& path);
 AVLNode* loadFromFile(AVLNode*);
 
 int height(AVLNode*);

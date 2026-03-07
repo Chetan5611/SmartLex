@@ -112,6 +112,22 @@ AVLNode* search(AVLNode* root, string word)
 
     return search(root->right, word);
 }
+AVLNode* searchWithPath(AVLNode* root, string word, vector<string>& path)
+{
+    if(root == NULL)
+        return NULL;
+
+    // Log the current node we are looking at!
+    path.push_back(root->word);
+
+    if(word == root->word)
+        return root;
+
+    if(word < root->word)
+        return searchWithPath(root->left, word, path);
+
+    return searchWithPath(root->right, word, path);
+}
 
 #include <fstream>
 #include <sstream>
