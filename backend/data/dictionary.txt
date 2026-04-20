@@ -1,353 +1,353 @@
-abandon|To leave behind or give up|desert,forsake|keep,maintain|verb
-ability|The power or skill to do something|skill,capacity|inability,weakness|noun
-absent|Not present in a place|missing,away|present,here|adjective
-absorb|To take in or soak up|soak,assimilate|release,emit|verb
-abstract|Existing as an idea rather than a thing|conceptual,theoretical|concrete,tangible|adjective
-abundant|Present in great quantities|plentiful,ample|scarce,rare|adjective
-accept|To receive or agree to something|receive,embrace|reject,refuse|verb
-accurate|Free from errors|correct,precise|wrong,inaccurate|adjective
-achieve|To successfully reach a goal|accomplish,attain|fail,miss|verb
-active|Engaging in action|energetic,busy|inactive,idle|adjective
-actual|Existing in reality|real,genuine|fake,fictional|adjective
-adapt|To adjust to new conditions|adjust,modify|resist,ignore|verb
-admire|To regard with respect|respect,appreciate|despise,scorn|verb
-admit|To acknowledge something|confess,acknowledge|deny,conceal|verb
-adopt|To take up and use as one's own|embrace,accept|reject,abandon|verb
-advance|To move forward or make progress|progress,proceed|retreat,regress|verb
-afraid|Feeling fear or anxiety|scared,frightened|brave,fearless|adjective
-agree|To have the same opinion|consent,concur|disagree,oppose|verb
-alert|Watchful and ready|aware,attentive|unaware,careless|adjective
-allow|To permit something|permit,let|forbid,deny|verb
-alter|To change or modify|change,modify|keep,preserve|verb
-ambitious|Having a strong desire to succeed|driven,determined|lazy,unmotivated|adjective
-amuse|To entertain or make laugh|entertain,delight|bore,annoy|verb
-ancient|Very old or from a long time ago|old,antique|modern,new|adjective
-angry|Feeling strong displeasure|furious,mad|calm,pleased|adjective
-announce|To make something publicly known|declare,proclaim|conceal,hide|verb
-answer|A response to a question|reply,response|question,query|noun
-anxious|Feeling worry or nervousness|nervous,worried|calm,relaxed|adjective
-apparent|Clearly visible or understood|obvious,evident|hidden,unclear|adjective
-appreciate|To recognize the value of|value,cherish|ignore,neglect|verb
-approach|To come near or deal with|near,advance|retreat,avoid|verb
-argue|To give reasons for or against|debate,dispute|agree,concede|verb
-arrange|To put in order|organize,sort|disorganize,scatter|verb
-arrive|To reach a destination|reach,come|leave,depart|verb
-arrogant|Having an exaggerated sense of self|proud,haughty|humble,modest|adjective
-assist|To help or support|help,aid|hinder,obstruct|verb
-assume|To take for granted|presume,suppose|know,verify|verb
-attach|To fasten or connect|connect,join|detach,separate|verb
-attack|To take aggressive action against|assault,strike|defend,protect|verb
-attempt|To try to do something|try,endeavor|abandon,quit|verb
-attract|To draw interest or attention|draw,lure|repel,deter|verb
-authentic|Genuine and real|genuine,real|fake,counterfeit|adjective
-avoid|To keep away from|evade,escape|confront,face|verb
-aware|Having knowledge of something|conscious,informed|unaware,ignorant|adjective
-awful|Very bad or unpleasant|terrible,dreadful|wonderful,great|adjective
-balance|An even distribution of weight|equilibrium,stability|imbalance,instability|noun
-ban|To officially prohibit|prohibit,forbid|allow,permit|verb
-bare|Uncovered or empty|naked,empty|covered,full|adjective
-beautiful|Pleasing to the senses|gorgeous,lovely|ugly,plain|adjective
-begin|To start doing something|start,commence|end,finish|verb
-believe|To accept as true|trust,accept|doubt,disbelieve|verb
-beneficial|Producing good results|helpful,useful|harmful,detrimental|adjective
-bitter|Having a sharp unpleasant taste|sour,harsh|sweet,pleasant|adjective
-blame|To hold responsible for a fault|accuse,fault|praise,credit|verb
-blend|To mix together smoothly|mix,combine|separate,divide|verb
-bold|Brave and confident|brave,daring|timid,cowardly|adjective
-borrow|To take temporarily|loan,use|lend,return|verb
-brave|Ready to face danger|courageous,fearless|cowardly,afraid|adjective
-break|To separate into pieces|shatter,crack|fix,repair|verb
-breathe|To take air into the lungs|inhale,exhale|suffocate,choke|verb
-brief|Short in duration or length|short,concise|long,lengthy|adjective
-brilliant|Very clever or bright|clever,intelligent|dull,stupid|adjective
-build|To construct something|construct,create|destroy,demolish|verb
-busy|Actively engaged in work|occupied,active|idle,free|adjective
-calm|Free from excitement or disturbance|peaceful,serene|agitated,nervous|adjective
-capable|Having the ability to do something|able,competent|incapable,unable|adjective
-capture|To take by force or skill|catch,seize|release,free|verb
-care|To feel concern or interest|concern,worry|neglect,ignore|verb
-careful|Cautious and attentive|cautious,attentive|careless,reckless|adjective
-carry|To hold and move something|transport,bear|drop,leave|verb
-cause|To make something happen|create,produce|prevent,stop|verb
-cease|To stop happening|stop,halt|begin,continue|verb
-certain|Known for sure|sure,definite|uncertain,doubtful|adjective
-challenge|To invite to compete or dispute|contest,dare|accept,avoid|verb
-change|To make or become different|alter,transform|keep,maintain|verb
-charge|To demand payment or accuse|accuse,demand|pay,excuse|verb
-cheerful|Noticeably happy and optimistic|happy,joyful|sad,gloomy|adjective
-choose|To pick from options|select,pick|reject,refuse|verb
-claim|To state as a fact|assert,declare|deny,dispute|verb
-clean|Free from dirt|pure,spotless|dirty,filthy|adjective
-clear|Easy to understand or see|obvious,transparent|unclear,confusing|adjective
-clever|Quick to understand|smart,intelligent|dumb,slow|adjective
-close|Near in space or time|near,adjacent|far,distant|adjective
-collect|To gather together|gather,accumulate|distribute,scatter|verb
-combine|To join together|merge,unite|separate,divide|verb
-comfort|A state of ease and well-being|ease,relief|discomfort,pain|noun
-common|Occurring often or widely|frequent,ordinary|rare,unusual|adjective
-compare|To estimate similarities and differences|contrast,evaluate|ignore,overlook|verb
-compete|To strive against others|rival,contest|cooperate,help|verb
-complete|Having all parts|whole,entire|incomplete,partial|adjective
-complex|Made of many connected parts|complicated,intricate|simple,easy|adjective
-concerned|Worried or interested|worried,troubled|indifferent,unconcerned|adjective
-confuse|To make unclear or uncertain|bewilder,puzzle|clarify,explain|verb
-connect|To join or link together|link,join|disconnect,separate|verb
-consider|To think carefully about|contemplate,ponder|ignore,disregard|verb
-consume|To use up a resource|use,devour|produce,create|verb
-contain|To have within|hold,include|exclude,omit|verb
-continue|To carry on without stopping|persist,proceed|stop,cease|verb
-control|To have power over|manage,command|lose,surrender|verb
-convince|To persuade someone|persuade,influence|dissuade,deter|verb
-cooperate|To work together|collaborate,unite|oppose,compete|verb
-correct|Free from error|right,accurate|wrong,incorrect|adjective
-courageous|Not deterred by danger|brave,bold|cowardly,fearful|adjective
-create|To bring something into existence|make,produce|destroy,demolish|verb
-critical|Expressing disapproval or important|crucial,vital|trivial,unimportant|adjective
-cruel|Causing pain without remorse|harsh,brutal|kind,gentle|adjective
-curious|Eager to know or learn|inquisitive,nosy|indifferent,uninterested|adjective
-damage|To cause physical harm|harm,injure|repair,heal|verb
-danger|The possibility of harm|risk,peril|safety,security|noun
-daring|Willing to take risks|bold,adventurous|timid,cautious|adjective
-decide|To make a choice|choose,determine|hesitate,delay|verb
-decline|To decrease or refuse|decrease,refuse|accept,increase|verb
-dedicate|To commit to a purpose|commit,devote|neglect,abandon|verb
-defeat|To win against an opponent|overcome,conquer|lose,surrender|verb
-defend|To protect from attack|protect,guard|attack,expose|verb
-delay|To make something late|postpone,defer|advance,hasten|verb
-deliver|To bring to a destination|bring,transport|receive,keep|verb
-demand|To require firmly|require,insist|offer,give|verb
-deny|To refuse to acknowledge|refuse,reject|admit,accept|verb
-depend|To rely on someone|rely,trust|doubt,distrust|verb
-describe|To give an account of|explain,depict|confuse,mislead|verb
-deserve|To be worthy of|merit,warrant|lack,forfeit|verb
-destroy|To cause ruin to|demolish,ruin|build,create|verb
-develop|To grow or become more advanced|grow,evolve|stagnate,regress|verb
-difficult|Not easy to do|hard,challenging|easy,simple|adjective
-diligent|Showing care in work or duties|hardworking,careful|lazy,careless|adjective
-discover|To find something for the first time|find,uncover|hide,lose|verb
-discuss|To talk about a topic|talk,debate|ignore,avoid|verb
-distant|Far away in space or time|far,remote|close,nearby|adjective
-diverse|Showing variety|varied,different|uniform,similar|adjective
-doubt|To feel uncertain about|question,mistrust|trust,believe|verb
-draw|To produce a picture or pull|sketch,pull|push,erase|verb
-dream|A series of thoughts during sleep|vision,fantasy|reality,nightmare|noun
-drive|To operate a vehicle or motivate|operate,motivate|stop,discourage|verb
-dull|Lacking interest or brightness|boring,bland|exciting,bright|adjective
-eager|Wanting to do something very much|enthusiastic,keen|indifferent,reluctant|adjective
-earn|To get something through effort|gain,deserve|lose,forfeit|verb
-efficient|Achieving maximum with minimum waste|productive,effective|wasteful,inefficient|adjective
-effort|A vigorous attempt|attempt,work|laziness,inaction|noun
-elegant|Graceful and stylish|graceful,stylish|clumsy,plain|adjective
-encourage|To give support or confidence|support,inspire|discourage,deter|verb
-endure|To suffer patiently|withstand,tolerate|give up,surrender|verb
-energetic|Having a lot of energy|lively,vigorous|tired,lethargic|adjective
-enforce|To make sure rules are followed|impose,implement|ignore,overlook|verb
-enjoy|To take pleasure in|appreciate,relish|dislike,hate|verb
-enormous|Very large in size|huge,massive|tiny,small|adjective
-ensure|To make certain something happens|guarantee,secure|neglect,ignore|verb
-establish|To set up on a firm basis|found,create|abolish,destroy|verb
-evaluate|To form an opinion after study|assess,judge|ignore,overlook|verb
-exact|Precise and accurate|precise,accurate|vague,approximate|adjective
-examine|To inspect carefully|inspect,investigate|ignore,overlook|verb
-exceed|To go beyond a limit|surpass,outdo|fall short,underperform|verb
-excellent|Extremely good|outstanding,superb|poor,terrible|adjective
-exclude|To deny access or membership|omit,ban|include,welcome|verb
-exhaust|To use up completely or tire out|deplete,tire|restore,energize|verb
-expand|To become larger|grow,enlarge|shrink,reduce|verb
-expect|To regard as likely to happen|anticipate,predict|doubt,despair|verb
-experience|Knowledge gained through practice|knowledge,exposure|ignorance,inexperience|noun
-explain|To make something clear|clarify,describe|confuse,obscure|verb
-explore|To travel and investigate|investigate,discover|ignore,stay|verb
-express|To put thoughts into words|convey,communicate|hide,suppress|verb
-fail|To not succeed|lose,fall short|succeed,pass|verb
-fair|Treating people equally|just,impartial|unfair,biased|adjective
-faithful|Loyal and consistent|loyal,devoted|disloyal,unfaithful|adjective
-familiar|Known or recognized|known,recognized|strange,unfamiliar|adjective
-famous|Known by many people|well-known,celebrated|unknown,obscure|adjective
-fearless|Without fear|brave,courageous|afraid,fearful|adjective
-fierce|Intense and aggressive|intense,violent|gentle,mild|adjective
-flexible|Able to bend or adapt|adaptable,elastic|rigid,stiff|adjective
-focus|To concentrate on something|concentrate,center|distract,scatter|verb
-follow|To come after or obey|obey,pursue|lead,ignore|verb
-force|To make something happen|compel,push|allow,prevent|verb
-forget|To fail to remember|overlook,omit|remember,recall|verb
-forgive|To stop feeling angry at someone|pardon,excuse|blame,punish|verb
-fortunate|Favored by luck|lucky,blessed|unlucky,unfortunate|adjective
-fragile|Easily broken or damaged|delicate,breakable|strong,sturdy|adjective
-free|Not under control of another|liberated,unrestricted|confined,restricted|adjective
-fresh|New or recently made|new,recent|stale,old|adjective
-friendly|Kind and pleasant|warm,sociable|hostile,unfriendly|adjective
-frustrate|To prevent from achieving a goal|hinder,obstruct|help,encourage|verb
-fulfill|To carry out a duty or dream|achieve,complete|fail,neglect|verb
-funny|Causing laughter|humorous,amusing|serious,dull|adjective
-gather|To bring or come together|collect,assemble|scatter,disperse|verb
-generous|Willing to give freely|giving,charitable|selfish,greedy|adjective
-gentle|Mild and kind|soft,tender|harsh,rough|adjective
-genuine|Truly what it claims to be|real,authentic|fake,false|adjective
-glad|Feeling pleasure or happiness|happy,pleased|sad,unhappy|adjective
-gloomy|Dark and depressing|dark,dismal|bright,cheerful|adjective
-grateful|Feeling thankful|thankful,appreciative|ungrateful,thankless|adjective
-great|Of an extent or intensity|large,grand|small,insignificant|adjective
-grow|To increase in size|expand,develop|shrink,decline|verb
-guide|To show the way|lead,direct|follow,mislead|verb
-guilty|Responsible for wrongdoing|responsible,culpable|innocent,blameless|adjective
-happy|Feeling pleasure|joyful,content|sad,miserable|adjective
-harm|To cause damage or injury|hurt,injure|help,heal|verb
-heal|To make healthy again|cure,restore|harm,worsen|verb
-helpful|Giving assistance|useful,supportive|unhelpful,harmful|adjective
-honest|Truthful and sincere|truthful,sincere|dishonest,deceptive|adjective
-honor|High respect or privilege|respect,glory|shame,disgrace|noun
-hopeful|Feeling optimistic|optimistic,positive|hopeless,pessimistic|adjective
-humble|Having a modest view of oneself|modest,meek|arrogant,proud|adjective
-ignore|To refuse to notice|overlook,neglect|notice,acknowledge|verb
-imagine|To form a picture in the mind|visualize,envision|realize,face|verb
-improve|To make or become better|enhance,better|worsen,deteriorate|verb
-include|To make part of a whole|incorporate,add|exclude,omit|verb
-increase|To become larger in amount|grow,rise|decrease,reduce|verb
-independent|Free from outside control|free,autonomous|dependent,reliant|adjective
-influence|The power to affect others|affect,impact|ignore,resist|verb
-inform|To give information to|tell,notify|mislead,deceive|verb
-innocent|Not guilty of a crime|pure,blameless|guilty,corrupt|adjective
-inspire|To fill with the urge to do something|motivate,encourage|discourage,dishearten|verb
-intelligent|Having great mental capacity|smart,clever|dumb,foolish|adjective
-intense|Of extreme force or strength|strong,extreme|mild,weak|adjective
-introduce|To bring something into use|present,launch|withdraw,remove|verb
-invent|To create something new|create,devise|copy,destroy|verb
-investigate|To carry out research|examine,explore|ignore,overlook|verb
-involve|To include as part of a whole|include,engage|exclude,omit|verb
-isolate|To set apart from others|separate,detach|connect,integrate|verb
-joyful|Feeling great happiness|happy,elated|sad,miserable|adjective
-judge|To form an opinion about|evaluate,assess|excuse,overlook|verb
-keep|To retain possession of|retain,hold|release,abandon|verb
-knowledgeable|Well informed about something|informed,educated|ignorant,unaware|adjective
-large|Of considerable size|big,huge|small,tiny|adjective
-lazy|Unwilling to work|idle,sluggish|hardworking,diligent|adjective
-lead|To guide or be in charge|guide,direct|follow,obey|verb
-legal|Permitted by law|lawful,legitimate|illegal,unlawful|adjective
-limit|A point beyond which something cannot go|boundary,restriction|freedom,expansion|noun
-listen|To pay attention to sound|hear,attend|ignore,disregard|verb
-logical|Based on clear reasoning|rational,reasonable|illogical,irrational|adjective
-loud|Producing a lot of sound|noisy,boisterous|quiet,silent|adjective
-loyal|Firm in allegiance|faithful,devoted|disloyal,treacherous|adjective
-manage|To be in charge of|control,handle|mismanage,neglect|verb
-mature|Fully developed|grown,developed|immature,childish|adjective
-mean|Unkind or intend|cruel,unkind|nice,kind|adjective
-memorable|Worth remembering|notable,remarkable|forgettable,ordinary|adjective
-mention|To refer to something briefly|refer,note|ignore,omit|verb
-merge|To combine into one|combine,unite|separate,split|verb
-mild|Not severe|gentle,moderate|harsh,extreme|adjective
-minimal|Of the smallest possible amount|least,smallest|maximum,greatest|adjective
-miserable|Very unhappy|unhappy,wretched|happy,joyful|adjective
-mistake|An act done incorrectly|error,blunder|success,achievement|noun
-modern|Relating to the present time|current,contemporary|old,ancient|adjective
-modest|Not boastful about oneself|humble,reserved|arrogant,vain|adjective
-motivate|To give a reason to act|inspire,encourage|discourage,demotivate|verb
-mysterious|Difficult to understand|strange,puzzling|clear,obvious|adjective
-natural|Existing in nature|organic,wild|artificial,synthetic|adjective
-negative|Harmful or pessimistic|harmful,pessimistic|positive,optimistic|adjective
-nervous|Anxious or uneasy|anxious,tense|calm,relaxed|adjective
-noble|Having high moral qualities|honorable,virtuous|corrupt,dishonorable|adjective
-notice|To become aware of|observe,perceive|ignore,overlook|verb
-obey|To comply with a command|comply,follow|disobey,defy|verb
-objective|Not influenced by personal feelings|impartial,neutral|biased,subjective|adjective
-observe|To watch carefully|watch,study|ignore,disregard|verb
-obtain|To get something|acquire,gain|lose,forfeit|verb
-obvious|Easily seen or understood|clear,evident|unclear,hidden|adjective
-offer|To present something for acceptance|propose,present|withhold,refuse|verb
-organize|To arrange systematically|arrange,structure|disorganize,scatter|verb
-overcome|To succeed in dealing with|conquer,defeat|surrender,fail|verb
-patient|Able to accept delays calmly|calm,tolerant|impatient,restless|adjective
-peaceful|Free from disturbance|calm,quiet|violent,chaotic|adjective
-persistent|Continuing despite difficulty|determined,tenacious|giving up,quitting|adjective
-polite|Having good manners|courteous,respectful|rude,impolite|adjective
-positive|Optimistic and constructive|optimistic,constructive|negative,pessimistic|adjective
-powerful|Having great power|strong,mighty|weak,powerless|adjective
-practical|Concerned with actual results|realistic,useful|impractical,useless|adjective
-precise|Marked by exactness|exact,accurate|vague,imprecise|adjective
-prepare|To make ready|ready,arrange|neglect,ignore|verb
-preserve|To maintain in original condition|protect,maintain|destroy,neglect|verb
-prevent|To stop something happening|stop,block|allow,enable|verb
-produce|To make or create|create,make|consume,destroy|verb
-progress|Forward movement toward a goal|advancement,development|regression,decline|noun
-protect|To keep safe from harm|guard,defend|expose,harm|verb
-proud|Feeling deep pleasure from achievements|pleased,satisfied|ashamed,humble|adjective
-provide|To make available|supply,offer|withhold,deny|verb
-pure|Not mixed with anything|clean,clear|impure,polluted|adjective
-raise|To lift or increase|lift,elevate|lower,decrease|verb
-reach|To arrive at or achieve|arrive,attain|miss,fail|verb
-realistic|Having a sensible view of things|practical,sensible|unrealistic,idealistic|adjective
-recognize|To identify from past experience|identify,know|ignore,overlook|verb
-reduce|To make smaller in amount|decrease,lessen|increase,expand|verb
-refresh|To restore strength or energy|renew,restore|exhaust,deplete|verb
-refuse|To decline to accept|reject,decline|accept,agree|verb
-reliable|Consistently good and trustworthy|dependable,trustworthy|unreliable,untrustworthy|adjective
-remarkable|Worthy of attention|extraordinary,notable|ordinary,common|adjective
-remove|To take away or eliminate|eliminate,delete|add,include|verb
-repair|To fix something broken|fix,restore|break,damage|verb
-replace|To take the place of|substitute,swap|keep,maintain|verb
-require|To need something|need,demand|offer,provide|verb
-rescue|To save from danger|save,free|abandon,endanger|verb
-resolve|To settle or find a solution|solve,settle|create,worsen|verb
-respect|To admire deeply|admire,honor|disrespect,scorn|verb
-restore|To return to original condition|renew,rehabilitate|damage,destroy|verb
-reveal|To make known|disclose,expose|hide,conceal|verb
-rich|Having great wealth|wealthy,affluent|poor,broke|adjective
-rigid|Unable to bend or adapt|stiff,inflexible|flexible,adaptable|adjective
-rise|To move upward|ascend,climb|fall,descend|verb
-rough|Having an uneven surface|coarse,uneven|smooth,even|adjective
-rude|Offensively impolite|impolite,discourteous|polite,courteous|adjective
-sacred|Worthy of great respect|holy,divine|profane,ordinary|adjective
-safe|Protected from danger|secure,protected|dangerous,unsafe|adjective
-satisfy|To meet expectations|please,fulfill|disappoint,dissatisfy|verb
-save|To protect from harm or keep|protect,preserve|waste,spend|verb
-scarce|Insufficient for demand|rare,limited|abundant,plentiful|adjective
-seek|To try to find|search,pursue|ignore,avoid|verb
-sensitive|Quick to detect feelings|perceptive,aware|insensitive,unaware|adjective
-serious|Demanding careful thought|grave,important|trivial,unimportant|adjective
-sharp|Having a keen edge|keen,acute|dull,blunt|adjective
-significant|Important or meaningful|important,meaningful|insignificant,minor|adjective
-silent|Making no sound|quiet,noiseless|loud,noisy|adjective
-simple|Easy to understand|basic,plain|complex,complicated|adjective
-sincere|Free from pretense|genuine,honest|insincere,false|adjective
-skilled|Having special ability|talented,expert|unskilled,incompetent|adjective
-smooth|Having an even surface|even,flat|rough,uneven|adjective
-solve|To find an answer to|resolve,fix|create,worsen|verb
-stable|Not likely to change|steady,firm|unstable,shaky|adjective
-strong|Having great power|powerful,mighty|weak,feeble|adjective
-stubborn|Refusing to change|obstinate,determined|flexible,yielding|adjective
-succeed|To achieve a goal|achieve,accomplish|fail,lose|verb
-support|To hold up or assist|assist,help|oppose,undermine|verb
-survive|To continue to exist|endure,persist|perish,die|verb
-swift|Moving with great speed|fast,rapid|slow,sluggish|adjective
-talented|Having natural ability|gifted,skilled|unskilled,untalented|adjective
-tense|Stretched tight or nervous|nervous,anxious|relaxed,calm|adjective
-thankful|Pleased and relieved|grateful,appreciative|ungrateful,thankless|adjective
-thorough|Complete with attention to detail|complete,detailed|incomplete,careless|adjective
-tidy|Arranged neatly|neat,orderly|messy,disorganized|adjective
-timid|Showing lack of courage|shy,nervous|bold,confident|adjective
-tired|Feeling need to rest|exhausted,weary|energetic,fresh|adjective
-tolerate|To allow without interference|accept,endure|reject,oppose|verb
-tough|Strong enough to endure|strong,durable|weak,fragile|adjective
-transform|To change in form or character|change,convert|maintain,preserve|verb
-transparent|Easy to see through|clear,see-through|opaque,unclear|adjective
-trust|Firm belief in reliability|faith,confidence|distrust,doubt|noun
-truthful|Telling the truth|honest,sincere|dishonest,lying|adjective
-typical|Having the usual qualities|normal,ordinary|unusual,atypical|adjective
-understand|To perceive the meaning of|comprehend,grasp|misunderstand,confuse|verb
-unique|Being the only one of its kind|rare,distinctive|common,ordinary|adjective
-united|Joined together|joined,combined|divided,separated|adjective
-useful|Able to be used beneficially|helpful,practical|useless,unhelpful|adjective
-value|The importance of something|worth,merit|worthlessness,insignificance|noun
-vibrant|Full of energy and life|lively,energetic|dull,lifeless|adjective
-violent|Using physical force to hurt|aggressive,brutal|peaceful,gentle|adjective
-visible|Able to be seen|noticeable,apparent|invisible,hidden|adjective
-vivid|Producing clear mental images|bright,colorful|dull,faded|adjective
-vulnerable|Susceptible to harm|exposed,defenseless|protected,safe|adjective
-warm|Having a comfortable heat|cozy,heated|cold,cool|adjective
-weak|Lacking strength|feeble,frail|strong,powerful|adjective
-willing|Ready to do something|eager,prepared|unwilling,reluctant|adjective
-wise|Having good judgment|intelligent,sensible|foolish,unwise|adjective
-wonderful|Inspiring delight|amazing,marvelous|terrible,awful|adjective
-worthy|Deserving respect or effort|deserving,meritorious|unworthy,undeserving|adjective
-young|Having lived for a short time|youthful,new|old,aged|adjective
-zealous|Having great energy for a cause|enthusiastic,passionate|indifferent,apathetic|adjective
+abandon|To leave behind or give up|desert,forsake|keep,maintain|verb|0
+ability|The power or skill to do something|skill,capacity|inability,weakness|noun|0
+absent|Not present in a place|missing,away|present,here|adjective|0
+absorb|To take in or soak up|soak,assimilate|release,emit|verb|0
+abstract|Existing as an idea rather than a thing|conceptual,theoretical|concrete,tangible|adjective|0
+abundant|Present in great quantities|plentiful,ample|scarce,rare|adjective|0
+accept|To receive or agree to something|receive,embrace|reject,refuse|verb|0
+accurate|Free from errors|correct,precise|wrong,inaccurate|adjective|0
+achieve|To successfully reach a goal|accomplish,attain|fail,miss|verb|0
+active|Engaging in action|energetic,busy|inactive,idle|adjective|0
+actual|Existing in reality|real,genuine|fake,fictional|adjective|0
+adapt|To adjust to new conditions|adjust,modify|resist,ignore|verb|0
+admire|To regard with respect|respect,appreciate|despise,scorn|verb|0
+admit|To acknowledge something|confess,acknowledge|deny,conceal|verb|0
+adopt|To take up and use as one's own|embrace,accept|reject,abandon|verb|0
+advance|To move forward or make progress|progress,proceed|retreat,regress|verb|0
+afraid|Feeling fear or anxiety|scared,frightened|brave,fearless|adjective|0
+agree|To have the same opinion|consent,concur|disagree,oppose|verb|0
+alert|Watchful and ready|aware,attentive|unaware,careless|adjective|0
+allow|To permit something|permit,let|forbid,deny|verb|0
+alter|To change or modify|change,modify|keep,preserve|verb|0
+ambitious|Having a strong desire to succeed|driven,determined|lazy,unmotivated|adjective|0
+amuse|To entertain or make laugh|entertain,delight|bore,annoy|verb|0
+ancient|Very old or from a long time ago|old,antique|modern,new|adjective|0
+angry|Feeling strong displeasure|furious,mad|calm,pleased|adjective|0
+announce|To make something publicly known|declare,proclaim|conceal,hide|verb|0
+answer|A response to a question|reply,response|question,query|noun|0
+anxious|Feeling worry or nervousness|nervous,worried|calm,relaxed|adjective|0
+apparent|Clearly visible or understood|obvious,evident|hidden,unclear|adjective|0
+appreciate|To recognize the value of|value,cherish|ignore,neglect|verb|0
+approach|To come near or deal with|near,advance|retreat,avoid|verb|0
+argue|To give reasons for or against|debate,dispute|agree,concede|verb|0
+arrange|To put in order|organize,sort|disorganize,scatter|verb|0
+arrive|To reach a destination|reach,come|leave,depart|verb|0
+arrogant|Having an exaggerated sense of self|proud,haughty|humble,modest|adjective|0
+assist|To help or support|help,aid|hinder,obstruct|verb|0
+assume|To take for granted|presume,suppose|know,verify|verb|0
+attach|To fasten or connect|connect,join|detach,separate|verb|0
+attack|To take aggressive action against|assault,strike|defend,protect|verb|0
+attempt|To try to do something|try,endeavor|abandon,quit|verb|0
+attract|To draw interest or attention|draw,lure|repel,deter|verb|0
+authentic|Genuine and real|genuine,real|fake,counterfeit|adjective|0
+avoid|To keep away from|evade,escape|confront,face|verb|0
+aware|Having knowledge of something|conscious,informed|unaware,ignorant|adjective|0
+awful|Very bad or unpleasant|terrible,dreadful|wonderful,great|adjective|0
+balance|An even distribution of weight|equilibrium,stability|imbalance,instability|noun|0
+ban|To officially prohibit|prohibit,forbid|allow,permit|verb|0
+bare|Uncovered or empty|naked,empty|covered,full|adjective|0
+beautiful|Pleasing to the senses|gorgeous,lovely|ugly,plain|adjective|0
+begin|To start doing something|start,commence|end,finish|verb|0
+believe|To accept as true|trust,accept|doubt,disbelieve|verb|0
+beneficial|Producing good results|helpful,useful|harmful,detrimental|adjective|0
+bitter|Having a sharp unpleasant taste|sour,harsh|sweet,pleasant|adjective|0
+blame|To hold responsible for a fault|accuse,fault|praise,credit|verb|0
+blend|To mix together smoothly|mix,combine|separate,divide|verb|0
+bold|Brave and confident|brave,daring|timid,cowardly|adjective|0
+borrow|To take temporarily|loan,use|lend,return|verb|0
+brave|Ready to face danger|courageous,fearless|cowardly,afraid|adjective|0
+break|To separate into pieces|shatter,crack|fix,repair|verb|0
+breathe|To take air into the lungs|inhale,exhale|suffocate,choke|verb|0
+brief|Short in duration or length|short,concise|long,lengthy|adjective|0
+brilliant|Very clever or bright|clever,intelligent|dull,stupid|adjective|0
+build|To construct something|construct,create|destroy,demolish|verb|0
+busy|Actively engaged in work|occupied,active|idle,free|adjective|0
+calm|Free from excitement or disturbance|peaceful,serene|agitated,nervous|adjective|0
+capable|Having the ability to do something|able,competent|incapable,unable|adjective|0
+capture|To take by force or skill|catch,seize|release,free|verb|0
+care|To feel concern or interest|concern,worry|neglect,ignore|verb|0
+careful|Cautious and attentive|cautious,attentive|careless,reckless|adjective|0
+carry|To hold and move something|transport,bear|drop,leave|verb|0
+cause|To make something happen|create,produce|prevent,stop|verb|0
+cease|To stop happening|stop,halt|begin,continue|verb|0
+certain|Known for sure|sure,definite|uncertain,doubtful|adjective|0
+challenge|To invite to compete or dispute|contest,dare|accept,avoid|verb|0
+change|To make or become different|alter,transform|keep,maintain|verb|0
+charge|To demand payment or accuse|accuse,demand|pay,excuse|verb|0
+cheerful|Noticeably happy and optimistic|happy,joyful|sad,gloomy|adjective|0
+choose|To pick from options|select,pick|reject,refuse|verb|0
+claim|To state as a fact|assert,declare|deny,dispute|verb|0
+clean|Free from dirt|pure,spotless|dirty,filthy|adjective|0
+clear|Easy to understand or see|obvious,transparent|unclear,confusing|adjective|0
+clever|Quick to understand|smart,intelligent|dumb,slow|adjective|0
+close|Near in space or time|near,adjacent|far,distant|adjective|0
+collect|To gather together|gather,accumulate|distribute,scatter|verb|0
+combine|To join together|merge,unite|separate,divide|verb|0
+comfort|A state of ease and well-being|ease,relief|discomfort,pain|noun|0
+common|Occurring often or widely|frequent,ordinary|rare,unusual|adjective|0
+compare|To estimate similarities and differences|contrast,evaluate|ignore,overlook|verb|0
+compete|To strive against others|rival,contest|cooperate,help|verb|0
+complete|Having all parts|whole,entire|incomplete,partial|adjective|0
+complex|Made of many connected parts|complicated,intricate|simple,easy|adjective|0
+concerned|Worried or interested|worried,troubled|indifferent,unconcerned|adjective|0
+confuse|To make unclear or uncertain|bewilder,puzzle|clarify,explain|verb|0
+connect|To join or link together|link,join|disconnect,separate|verb|0
+consider|To think carefully about|contemplate,ponder|ignore,disregard|verb|0
+consume|To use up a resource|use,devour|produce,create|verb|0
+contain|To have within|hold,include|exclude,omit|verb|0
+continue|To carry on without stopping|persist,proceed|stop,cease|verb|0
+control|To have power over|manage,command|lose,surrender|verb|0
+convince|To persuade someone|persuade,influence|dissuade,deter|verb|0
+cooperate|To work together|collaborate,unite|oppose,compete|verb|0
+correct|Free from error|right,accurate|wrong,incorrect|adjective|0
+courageous|Not deterred by danger|brave,bold|cowardly,fearful|adjective|0
+create|To bring something into existence|make,produce|destroy,demolish|verb|0
+critical|Expressing disapproval or important|crucial,vital|trivial,unimportant|adjective|0
+cruel|Causing pain without remorse|harsh,brutal|kind,gentle|adjective|0
+curious|Eager to know or learn|inquisitive,nosy|indifferent,uninterested|adjective|0
+damage|To cause physical harm|harm,injure|repair,heal|verb|0
+danger|The possibility of harm|risk,peril|safety,security|noun|0
+daring|Willing to take risks|bold,adventurous|timid,cautious|adjective|0
+decide|To make a choice|choose,determine|hesitate,delay|verb|0
+decline|To decrease or refuse|decrease,refuse|accept,increase|verb|0
+dedicate|To commit to a purpose|commit,devote|neglect,abandon|verb|0
+defeat|To win against an opponent|overcome,conquer|lose,surrender|verb|0
+defend|To protect from attack|protect,guard|attack,expose|verb|0
+delay|To make something late|postpone,defer|advance,hasten|verb|0
+deliver|To bring to a destination|bring,transport|receive,keep|verb|0
+demand|To require firmly|require,insist|offer,give|verb|0
+deny|To refuse to acknowledge|refuse,reject|admit,accept|verb|0
+depend|To rely on someone|rely,trust|doubt,distrust|verb|0
+describe|To give an account of|explain,depict|confuse,mislead|verb|0
+deserve|To be worthy of|merit,warrant|lack,forfeit|verb|0
+destroy|To cause ruin to|demolish,ruin|build,create|verb|0
+develop|To grow or become more advanced|grow,evolve|stagnate,regress|verb|0
+difficult|Not easy to do|hard,challenging|easy,simple|adjective|0
+diligent|Showing care in work or duties|hardworking,careful|lazy,careless|adjective|0
+discover|To find something for the first time|find,uncover|hide,lose|verb|0
+discuss|To talk about a topic|talk,debate|ignore,avoid|verb|0
+distant|Far away in space or time|far,remote|close,nearby|adjective|0
+diverse|Showing variety|varied,different|uniform,similar|adjective|0
+doubt|To feel uncertain about|question,mistrust|trust,believe|verb|0
+draw|To produce a picture or pull|sketch,pull|push,erase|verb|0
+dream|A series of thoughts during sleep|vision,fantasy|reality,nightmare|noun|0
+drive|To operate a vehicle or motivate|operate,motivate|stop,discourage|verb|0
+dull|Lacking interest or brightness|boring,bland|exciting,bright|adjective|0
+eager|Wanting to do something very much|enthusiastic,keen|indifferent,reluctant|adjective|0
+earn|To get something through effort|gain,deserve|lose,forfeit|verb|0
+efficient|Achieving maximum with minimum waste|productive,effective|wasteful,inefficient|adjective|0
+effort|A vigorous attempt|attempt,work|laziness,inaction|noun|0
+elegant|Graceful and stylish|graceful,stylish|clumsy,plain|adjective|0
+encourage|To give support or confidence|support,inspire|discourage,deter|verb|0
+endure|To suffer patiently|withstand,tolerate|give up,surrender|verb|0
+energetic|Having a lot of energy|lively,vigorous|tired,lethargic|adjective|0
+enforce|To make sure rules are followed|impose,implement|ignore,overlook|verb|0
+enjoy|To take pleasure in|appreciate,relish|dislike,hate|verb|0
+enormous|Very large in size|huge,massive|tiny,small|adjective|0
+ensure|To make certain something happens|guarantee,secure|neglect,ignore|verb|0
+establish|To set up on a firm basis|found,create|abolish,destroy|verb|0
+evaluate|To form an opinion after study|assess,judge|ignore,overlook|verb|0
+exact|Precise and accurate|precise,accurate|vague,approximate|adjective|0
+examine|To inspect carefully|inspect,investigate|ignore,overlook|verb|0
+exceed|To go beyond a limit|surpass,outdo|fall short,underperform|verb|0
+excellent|Extremely good|outstanding,superb|poor,terrible|adjective|0
+exclude|To deny access or membership|omit,ban|include,welcome|verb|0
+exhaust|To use up completely or tire out|deplete,tire|restore,energize|verb|0
+expand|To become larger|grow,enlarge|shrink,reduce|verb|0
+expect|To regard as likely to happen|anticipate,predict|doubt,despair|verb|0
+experience|Knowledge gained through practice|knowledge,exposure|ignorance,inexperience|noun|0
+explain|To make something clear|clarify,describe|confuse,obscure|verb|0
+explore|To travel and investigate|investigate,discover|ignore,stay|verb|0
+express|To put thoughts into words|convey,communicate|hide,suppress|verb|0
+fail|To not succeed|lose,fall short|succeed,pass|verb|0
+fair|Treating people equally|just,impartial|unfair,biased|adjective|0
+faithful|Loyal and consistent|loyal,devoted|disloyal,unfaithful|adjective|0
+familiar|Known or recognized|known,recognized|strange,unfamiliar|adjective|0
+famous|Known by many people|well-known,celebrated|unknown,obscure|adjective|0
+fearless|Without fear|brave,courageous|afraid,fearful|adjective|0
+fierce|Intense and aggressive|intense,violent|gentle,mild|adjective|0
+flexible|Able to bend or adapt|adaptable,elastic|rigid,stiff|adjective|0
+focus|To concentrate on something|concentrate,center|distract,scatter|verb|0
+follow|To come after or obey|obey,pursue|lead,ignore|verb|0
+force|To make something happen|compel,push|allow,prevent|verb|0
+forget|To fail to remember|overlook,omit|remember,recall|verb|0
+forgive|To stop feeling angry at someone|pardon,excuse|blame,punish|verb|0
+fortunate|Favored by luck|lucky,blessed|unlucky,unfortunate|adjective|0
+fragile|Easily broken or damaged|delicate,breakable|strong,sturdy|adjective|0
+free|Not under control of another|liberated,unrestricted|confined,restricted|adjective|0
+fresh|New or recently made|new,recent|stale,old|adjective|0
+friendly|Kind and pleasant|warm,sociable|hostile,unfriendly|adjective|0
+frustrate|To prevent from achieving a goal|hinder,obstruct|help,encourage|verb|0
+fulfill|To carry out a duty or dream|achieve,complete|fail,neglect|verb|0
+funny|Causing laughter|humorous,amusing|serious,dull|adjective|0
+gather|To bring or come together|collect,assemble|scatter,disperse|verb|0
+generous|Willing to give freely|giving,charitable|selfish,greedy|adjective|0
+gentle|Mild and kind|soft,tender|harsh,rough|adjective|0
+genuine|Truly what it claims to be|real,authentic|fake,false|adjective|0
+glad|Feeling pleasure or happiness|happy,pleased|sad,unhappy|adjective|0
+gloomy|Dark and depressing|dark,dismal|bright,cheerful|adjective|0
+grateful|Feeling thankful|thankful,appreciative|ungrateful,thankless|adjective|0
+great|Of an extent or intensity|large,grand|small,insignificant|adjective|0
+grow|To increase in size|expand,develop|shrink,decline|verb|0
+guide|To show the way|lead,direct|follow,mislead|verb|0
+guilty|Responsible for wrongdoing|responsible,culpable|innocent,blameless|adjective|0
+happy|Feeling pleasure|joyful,content|sad,miserable|adjective|0
+harm|To cause damage or injury|hurt,injure|help,heal|verb|0
+heal|To make healthy again|cure,restore|harm,worsen|verb|0
+helpful|Giving assistance|useful,supportive|unhelpful,harmful|adjective|0
+honest|Truthful and sincere|truthful,sincere|dishonest,deceptive|adjective|0
+honor|High respect or privilege|respect,glory|shame,disgrace|noun|0
+hopeful|Feeling optimistic|optimistic,positive|hopeless,pessimistic|adjective|0
+humble|Having a modest view of oneself|modest,meek|arrogant,proud|adjective|0
+ignore|To refuse to notice|overlook,neglect|notice,acknowledge|verb|0
+imagine|To form a picture in the mind|visualize,envision|realize,face|verb|0
+improve|To make or become better|enhance,better|worsen,deteriorate|verb|0
+include|To make part of a whole|incorporate,add|exclude,omit|verb|0
+increase|To become larger in amount|grow,rise|decrease,reduce|verb|0
+independent|Free from outside control|free,autonomous|dependent,reliant|adjective|0
+influence|The power to affect others|affect,impact|ignore,resist|verb|0
+inform|To give information to|tell,notify|mislead,deceive|verb|0
+innocent|Not guilty of a crime|pure,blameless|guilty,corrupt|adjective|0
+inspire|To fill with the urge to do something|motivate,encourage|discourage,dishearten|verb|0
+intelligent|Having great mental capacity|smart,clever|dumb,foolish|adjective|0
+intense|Of extreme force or strength|strong,extreme|mild,weak|adjective|0
+introduce|To bring something into use|present,launch|withdraw,remove|verb|0
+invent|To create something new|create,devise|copy,destroy|verb|0
+investigate|To carry out research|examine,explore|ignore,overlook|verb|0
+involve|To include as part of a whole|include,engage|exclude,omit|verb|0
+isolate|To set apart from others|separate,detach|connect,integrate|verb|0
+joyful|Feeling great happiness|happy,elated|sad,miserable|adjective|0
+judge|To form an opinion about|evaluate,assess|excuse,overlook|verb|0
+keep|To retain possession of|retain,hold|release,abandon|verb|0
+knowledgeable|Well informed about something|informed,educated|ignorant,unaware|adjective|0
+large|Of considerable size|big,huge|small,tiny|adjective|0
+lazy|Unwilling to work|idle,sluggish|hardworking,diligent|adjective|0
+lead|To guide or be in charge|guide,direct|follow,obey|verb|0
+legal|Permitted by law|lawful,legitimate|illegal,unlawful|adjective|0
+limit|A point beyond which something cannot go|boundary,restriction|freedom,expansion|noun|0
+listen|To pay attention to sound|hear,attend|ignore,disregard|verb|0
+logical|Based on clear reasoning|rational,reasonable|illogical,irrational|adjective|0
+loud|Producing a lot of sound|noisy,boisterous|quiet,silent|adjective|0
+loyal|Firm in allegiance|faithful,devoted|disloyal,treacherous|adjective|0
+manage|To be in charge of|control,handle|mismanage,neglect|verb|0
+mature|Fully developed|grown,developed|immature,childish|adjective|0
+mean|Unkind or intend|cruel,unkind|nice,kind|adjective|0
+memorable|Worth remembering|notable,remarkable|forgettable,ordinary|adjective|0
+mention|To refer to something briefly|refer,note|ignore,omit|verb|0
+merge|To combine into one|combine,unite|separate,split|verb|0
+mild|Not severe|gentle,moderate|harsh,extreme|adjective|0
+minimal|Of the smallest possible amount|least,smallest|maximum,greatest|adjective|0
+miserable|Very unhappy|unhappy,wretched|happy,joyful|adjective|0
+mistake|An act done incorrectly|error,blunder|success,achievement|noun|0
+modern|Relating to the present time|current,contemporary|old,ancient|adjective|0
+modest|Not boastful about oneself|humble,reserved|arrogant,vain|adjective|0
+motivate|To give a reason to act|inspire,encourage|discourage,demotivate|verb|0
+mysterious|Difficult to understand|strange,puzzling|clear,obvious|adjective|0
+natural|Existing in nature|organic,wild|artificial,synthetic|adjective|0
+negative|Harmful or pessimistic|harmful,pessimistic|positive,optimistic|adjective|0
+nervous|Anxious or uneasy|anxious,tense|calm,relaxed|adjective|0
+noble|Having high moral qualities|honorable,virtuous|corrupt,dishonorable|adjective|0
+notice|To become aware of|observe,perceive|ignore,overlook|verb|0
+obey|To comply with a command|comply,follow|disobey,defy|verb|0
+objective|Not influenced by personal feelings|impartial,neutral|biased,subjective|adjective|0
+observe|To watch carefully|watch,study|ignore,disregard|verb|0
+obtain|To get something|acquire,gain|lose,forfeit|verb|0
+obvious|Easily seen or understood|clear,evident|unclear,hidden|adjective|0
+offer|To present something for acceptance|propose,present|withhold,refuse|verb|0
+organize|To arrange systematically|arrange,structure|disorganize,scatter|verb|0
+overcome|To succeed in dealing with|conquer,defeat|surrender,fail|verb|0
+patient|Able to accept delays calmly|calm,tolerant|impatient,restless|adjective|0
+peaceful|Free from disturbance|calm,quiet|violent,chaotic|adjective|0
+persistent|Continuing despite difficulty|determined,tenacious|giving up,quitting|adjective|0
+polite|Having good manners|courteous,respectful|rude,impolite|adjective|0
+positive|Optimistic and constructive|optimistic,constructive|negative,pessimistic|adjective|0
+powerful|Having great power|strong,mighty|weak,powerless|adjective|0
+practical|Concerned with actual results|realistic,useful|impractical,useless|adjective|0
+precise|Marked by exactness|exact,accurate|vague,imprecise|adjective|0
+prepare|To make ready|ready,arrange|neglect,ignore|verb|0
+preserve|To maintain in original condition|protect,maintain|destroy,neglect|verb|0
+prevent|To stop something happening|stop,block|allow,enable|verb|0
+produce|To make or create|create,make|consume,destroy|verb|0
+progress|Forward movement toward a goal|advancement,development|regression,decline|noun|0
+protect|To keep safe from harm|guard,defend|expose,harm|verb|0
+proud|Feeling deep pleasure from achievements|pleased,satisfied|ashamed,humble|adjective|0
+provide|To make available|supply,offer|withhold,deny|verb|0
+pure|Not mixed with anything|clean,clear|impure,polluted|adjective|0
+raise|To lift or increase|lift,elevate|lower,decrease|verb|0
+reach|To arrive at or achieve|arrive,attain|miss,fail|verb|0
+realistic|Having a sensible view of things|practical,sensible|unrealistic,idealistic|adjective|0
+recognize|To identify from past experience|identify,know|ignore,overlook|verb|0
+reduce|To make smaller in amount|decrease,lessen|increase,expand|verb|0
+refresh|To restore strength or energy|renew,restore|exhaust,deplete|verb|0
+refuse|To decline to accept|reject,decline|accept,agree|verb|0
+reliable|Consistently good and trustworthy|dependable,trustworthy|unreliable,untrustworthy|adjective|0
+remarkable|Worthy of attention|extraordinary,notable|ordinary,common|adjective|0
+remove|To take away or eliminate|eliminate,delete|add,include|verb|0
+repair|To fix something broken|fix,restore|break,damage|verb|0
+replace|To take the place of|substitute,swap|keep,maintain|verb|0
+require|To need something|need,demand|offer,provide|verb|0
+rescue|To save from danger|save,free|abandon,endanger|verb|0
+resolve|To settle or find a solution|solve,settle|create,worsen|verb|0
+respect|To admire deeply|admire,honor|disrespect,scorn|verb|0
+restore|To return to original condition|renew,rehabilitate|damage,destroy|verb|0
+reveal|To make known|disclose,expose|hide,conceal|verb|0
+rich|Having great wealth|wealthy,affluent|poor,broke|adjective|0
+rigid|Unable to bend or adapt|stiff,inflexible|flexible,adaptable|adjective|0
+rise|To move upward|ascend,climb|fall,descend|verb|0
+rough|Having an uneven surface|coarse,uneven|smooth,even|adjective|0
+rude|Offensively impolite|impolite,discourteous|polite,courteous|adjective|0
+sacred|Worthy of great respect|holy,divine|profane,ordinary|adjective|0
+safe|Protected from danger|secure,protected|dangerous,unsafe|adjective|0
+satisfy|To meet expectations|please,fulfill|disappoint,dissatisfy|verb|0
+save|To protect from harm or keep|protect,preserve|waste,spend|verb|0
+scarce|Insufficient for demand|rare,limited|abundant,plentiful|adjective|0
+seek|To try to find|search,pursue|ignore,avoid|verb|0
+sensitive|Quick to detect feelings|perceptive,aware|insensitive,unaware|adjective|0
+serious|Demanding careful thought|grave,important|trivial,unimportant|adjective|0
+sharp|Having a keen edge|keen,acute|dull,blunt|adjective|0
+significant|Important or meaningful|important,meaningful|insignificant,minor|adjective|0
+silent|Making no sound|quiet,noiseless|loud,noisy|adjective|0
+simple|Easy to understand|basic,plain|complex,complicated|adjective|0
+sincere|Free from pretense|genuine,honest|insincere,false|adjective|0
+skilled|Having special ability|talented,expert|unskilled,incompetent|adjective|0
+smooth|Having an even surface|even,flat|rough,uneven|adjective|0
+solve|To find an answer to|resolve,fix|create,worsen|verb|0
+stable|Not likely to change|steady,firm|unstable,shaky|adjective|0
+strong|Having great power|powerful,mighty|weak,feeble|adjective|0
+stubborn|Refusing to change|obstinate,determined|flexible,yielding|adjective|0
+succeed|To achieve a goal|achieve,accomplish|fail,lose|verb|0
+support|To hold up or assist|assist,help|oppose,undermine|verb|0
+survive|To continue to exist|endure,persist|perish,die|verb|0
+swift|Moving with great speed|fast,rapid|slow,sluggish|adjective|0
+talented|Having natural ability|gifted,skilled|unskilled,untalented|adjective|0
+tense|Stretched tight or nervous|nervous,anxious|relaxed,calm|adjective|0
+thankful|Pleased and relieved|grateful,appreciative|ungrateful,thankless|adjective|0
+thorough|Complete with attention to detail|complete,detailed|incomplete,careless|adjective|0
+tidy|Arranged neatly|neat,orderly|messy,disorganized|adjective|0
+timid|Showing lack of courage|shy,nervous|bold,confident|adjective|0
+tired|Feeling need to rest|exhausted,weary|energetic,fresh|adjective|0
+tolerate|To allow without interference|accept,endure|reject,oppose|verb|0
+tough|Strong enough to endure|strong,durable|weak,fragile|adjective|0
+transform|To change in form or character|change,convert|maintain,preserve|verb|0
+transparent|Easy to see through|clear,see-through|opaque,unclear|adjective|0
+trust|Firm belief in reliability|faith,confidence|distrust,doubt|noun|0
+truthful|Telling the truth|honest,sincere|dishonest,lying|adjective|0
+typical|Having the usual qualities|normal,ordinary|unusual,atypical|adjective|0
+understand|To perceive the meaning of|comprehend,grasp|misunderstand,confuse|verb|0
+unique|Being the only one of its kind|rare,distinctive|common,ordinary|adjective|0
+united|Joined together|joined,combined|divided,separated|adjective|0
+useful|Able to be used beneficially|helpful,practical|useless,unhelpful|adjective|0
+value|The importance of something|worth,merit|worthlessness,insignificance|noun|0
+vibrant|Full of energy and life|lively,energetic|dull,lifeless|adjective|0
+violent|Using physical force to hurt|aggressive,brutal|peaceful,gentle|adjective|0
+visible|Able to be seen|noticeable,apparent|invisible,hidden|adjective|0
+vivid|Producing clear mental images|bright,colorful|dull,faded|adjective|0
+vulnerable|Susceptible to harm|exposed,defenseless|protected,safe|adjective|0
+warm|Having a comfortable heat|cozy,heated|cold,cool|adjective|0
+weak|Lacking strength|feeble,frail|strong,powerful|adjective|0
+willing|Ready to do something|eager,prepared|unwilling,reluctant|adjective|0
+wise|Having good judgment|intelligent,sensible|foolish,unwise|adjective|0
+wonderful|Inspiring delight|amazing,marvelous|terrible,awful|adjective|0
+worthy|Deserving respect or effort|deserving,meritorious|unworthy,undeserving|adjective|0
+young|Having lived for a short time|youthful,new|old,aged|adjective|0
+zealous|Having great energy for a cause|enthusiastic,passionate|indifferent,apathetic|adjective|0

@@ -134,7 +134,7 @@ AVLNode* searchWithPath(AVLNode* root, string word, vector<string>& path)
 
 AVLNode* loadFromFile(AVLNode* root)
 {
-    ifstream file("data/dictionary.txt");
+    ifstream file("D:/PROJECTS/4th sem Projects/DATA STRUCTURE/smartLex/backend/data/dictionary.txt");
     string line;
 
     while(getline(file, line))
@@ -147,9 +147,15 @@ AVLNode* loadFromFile(AVLNode* root)
         getline(ss, meaning, '|');
         getline(ss, synonyms, '|');
         getline(ss, antonyms, '|');
+        string freqStr;
         getline(ss, partOfSpeech, '|');
+        getline(ss, freqStr, '|');
 
         root = insert(root, word, meaning, synonyms, antonyms, partOfSpeech);
+
+        AVLNode* node = search(root, word);
+        if(node != NULL)
+            node->frequency = stoi(freqStr);
     }
 
     file.close();
@@ -268,4 +274,21 @@ void rankByFrequency(AVLNode* root, vector<string>& words)
 
         return x->frequency > y->frequency;
     });
+}
+
+void saveToFile(AVLNode* root, ofstream& file)
+{
+    if(root == NULL)
+        return;
+
+    saveToFile(root->left, file);
+
+    file << root->word << "|"
+         << root->meaning << "|"
+         << root->synonyms << "|"
+         << root->antonyms << "|"
+         << root->partOfSpeech << "|"
+         << root->frequency << "\n";
+
+    saveToFile(root->right, file);
 }

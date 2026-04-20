@@ -2,9 +2,17 @@
 #include <vector>
 #include <set>
 #include <unordered_set>
+#include <fstream>
 #include "avl.h"
 
 using namespace std;
+
+// remove trailing spaces
+void trim(string &s)
+{
+    while(!s.empty() && s.back() == ' ')
+        s.pop_back();
+}
 
 void displayWord(AVLNode* node)
 {
@@ -21,6 +29,8 @@ void displayWord(AVLNode* node)
 int main()
 {
     AVLNode* root = NULL;
+
+    // ✅ FIXED PATH
     root = loadFromFile(root);
 
     int choice;
@@ -31,7 +41,8 @@ int main()
         cout << "\n========== SmartLex Dictionary ==========\n";
         cout << "1. Search Word\n";
         cout << "2. Prefix Search (Top 5)\n";
-        cout << "3. Exit\n";
+        cout << "3. Add New Word\n";
+        cout << "4. Exit\n";
         cout << "Enter choice: ";
         cin >> choice;
 
@@ -39,6 +50,8 @@ int main()
         {
             cout << "Enter word: ";
             cin >> input;
+
+            trim(input);   // ✅ FIX
 
             AVLNode* result = search(root, input);
 
@@ -53,7 +66,6 @@ int main()
                 unordered_set<string> unique;
                 vector<string> suggestions;
 
-                // Keyboard correction
                 set<string> keyboardResults;
                 keyboardCorrect(root, input, keyboardResults);
 
@@ -63,7 +75,6 @@ int main()
                     suggestions.push_back(w);
                 }
 
-                // Edit distance fallback
                 vector<string> fallback;
                 spellCorrect(root, input, fallback);
 
@@ -104,6 +115,8 @@ int main()
             cout << "Enter prefix: ";
             cin >> input;
 
+            trim(input);   // ✅ FIX
+
             vector<string> suggestions;
             prefixSearch(root, input, suggestions, 5);
 
@@ -132,8 +145,49 @@ int main()
 
         else if(choice == 3)
         {
-            break;
+            string word, meaning, synonyms, antonyms, pos;
+
+            cout << "Enter new word: ";
+            cin >> word;
+
+            trim(word);   // ✅ FIX
+
+            if(search(root, word) != NULL)
+            {
+                cout << "Word already exists!\n";
+                continue;
+            }
+
+            cin.ignore();
+
+            cout << "Enter meaning: ";
+            getline(cin, meaning);
+
+            cout << "Enter synonyms: ";
+            getline(cin, synonyms);
+
+            cout << "Enter antonyms: ";
+            getline(cin, antonyms);
+
+            cout << "Enter part of speech: ";
+            getline(cin, pos);
+
+            root = insert(root, word, meaning, synonyms, antonyms, pos);
+
+            cout << "Word added successfully!\n";
         }
+
+        else if(choice == 4)
+{
+    cout << "Saving to file...\n";
+
+    ofstream file("dictionary.txt");   // <-- TEMP SIMPLE NAME
+    saveToFile(root, file);
+    file.close();
+
+    cout << "Saved.\n";
+    break;
+}
 
         else
         {
