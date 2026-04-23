@@ -174,14 +174,19 @@ int main()
 
             root = insert(root, word, meaning, synonyms, antonyms, pos);
 
-            cout << "Word added successfully!\n";
-        }
+            // save immediately to dictionary.txt
+            ofstream file("D:/PROJECTS/4th sem Projects/DATA STRUCTURE/smartLex/backend/data/dictionary.txt");
+            saveToFile(root, file);
+            file.close();
+
+            cout << "Word added successfully and saved.\n";
+        }   
 
         else if(choice == 4)
-{
+    {
     cout << "Saving to file...\n";
 
-    ofstream file("dictionary.txt");   // <-- TEMP SIMPLE NAME
+    ofstream file("D:/PROJECTS/4th sem Projects/DATA STRUCTURE/smartLex/backend/data/dictionary.txt");   // <-- TEMP SIMPLE NAME
     saveToFile(root, file);
     file.close();
 

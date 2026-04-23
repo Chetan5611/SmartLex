@@ -310,6 +310,7 @@ silent|Making no sound|quiet,noiseless|loud,noisy|adjective|0
 simple|Easy to understand|basic,plain|complex,complicated|adjective|0
 sincere|Free from pretense|genuine,honest|insincere,false|adjective|0
 skilled|Having special ability|talented,expert|unskilled,incompetent|adjective|0
+smartlex|dictionary app|tool|na|na|1
 smooth|Having an even surface|even,flat|rough,uneven|adjective|0
 solve|To find an answer to|resolve,fix|create,worsen|verb|0
 stable|Not likely to change|steady,firm|unstable,shaky|adjective|0
