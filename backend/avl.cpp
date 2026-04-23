@@ -134,7 +134,7 @@ AVLNode* searchWithPath(AVLNode* root, string word, vector<string>& path)
 
 AVLNode* loadFromFile(AVLNode* root)
 {
-    ifstream file("D:/PROJECTS/4th sem Projects/DATA STRUCTURE/smartLex/backend/data/dictionary.txt");
+    ifstream file("data/dictionary.txt");
     string line;
 
     while(getline(file, line))

@@ -4,6 +4,10 @@ import SearchPanel from './components/SearchPanel';
 import WordCard from './components/WordCard';
 import TypoAlert from './components/TypoAlert';
 import VisualizerPanel from './components/VisualizerPanel';
+import HistoryPanel from './components/HistoryPanel';
+import TrendingPanel from './components/TrendingPanel';
+import CachePanel from './components/CachePanel';
+import GraphPanel from './components/GraphPanel';
 
 function App() {
   const [searchState, setSearchState] = useState('idle'); // 'idle', 'loading', 'found', 'not-found'
@@ -14,11 +18,19 @@ function App() {
   // NEW: State to hold the AVL tree traversal path!
   const [traversalPath, setTraversalPath] = useState([]);
 
+  // History state
+  const [canGoBack, setCanGoBack] = useState(false);
+  const [canGoForward, setCanGoForward] = useState(false);
+  const [historyRefresh, setHistoryRefresh] = useState(0); // Trigger to refresh history panel
+
+  // Cache state
+  const [lastCacheHit, setLastCacheHit] = useState(null);
+
   // Fetch from the C++ /search endpoint
   const handleSearch = async (query) => {
     if (!query) return;
     setSearchState('loading');
-    setTraversalPath([]); // Reset the path for the new search4
+    setTraversalPath([]); // Reset the path for the new search
     setCurrentQuery(query);
     
     try {
@@ -30,6 +42,10 @@ function App() {
         setTraversalPath(data.traversal_path);
       }
 
+      // Update navigation state from backend
+      setCanGoBack(data.canGoBack || false);
+      setCanGoForward(data.canGoForward || false);
+
       if (data.found) {
         setWordData(data);
         setSearchState('found');
@@ -37,6 +53,14 @@ function App() {
         setSuggestions(data.suggestions || []);
         setSearchState('not-found');
       }
+
+      // Track cache hit/miss
+      if (data.cacheHit !== undefined) {
+        setLastCacheHit(data.cacheHit);
+      }
+
+      // Trigger history panel refresh
+      setHistoryRefresh(prev => prev + 1);
     } catch (error) {
       console.error("Failed to fetch from backend", error);
       setSearchState('idle');
@@ -50,6 +74,78 @@ function App() {
       console.error("Failed to confirm word frequency", err);
     }
     handleSearch(word);
+  };
+
+  // BACK button: pops from backStack via C++ backend, then re-searches that word
+  const handleBack = async () => {
+    try {
+      const response = await fetch('http://localhost:18080/back');
+      const data = await response.json();
+      if (data.success) {
+        setCanGoBack(data.canGoBack || false);
+        setCanGoForward(data.canGoForward || false);
+        // Now search that word (but the backend already moved the stacks)
+        // We call search to get the word data and update UI
+        setCurrentQuery(data.word);
+        setSearchState('loading');
+        setTraversalPath([]);
+
+        const searchRes = await fetch(`http://localhost:18080/search?q=${data.word}`);
+        const searchData = await searchRes.json();
+
+        if (searchData.traversal_path) {
+          setTraversalPath(searchData.traversal_path);
+        }
+        setCanGoBack(searchData.canGoBack || false);
+        setCanGoForward(searchData.canGoForward || false);
+
+        if (searchData.found) {
+          setWordData(searchData);
+          setSearchState('found');
+        } else {
+          setSuggestions(searchData.suggestions || []);
+          setSearchState('not-found');
+        }
+        setHistoryRefresh(prev => prev + 1);
+      }
+    } catch (err) {
+      console.error("Failed to go back", err);
+    }
+  };
+
+  // FORWARD button: pops from forwardStack via C++ backend
+  const handleForward = async () => {
+    try {
+      const response = await fetch('http://localhost:18080/forward');
+      const data = await response.json();
+      if (data.success) {
+        setCanGoBack(data.canGoBack || false);
+        setCanGoForward(data.canGoForward || false);
+        setCurrentQuery(data.word);
+        setSearchState('loading');
+        setTraversalPath([]);
+
+        const searchRes = await fetch(`http://localhost:18080/search?q=${data.word}`);
+        const searchData = await searchRes.json();
+
+        if (searchData.traversal_path) {
+          setTraversalPath(searchData.traversal_path);
+        }
+        setCanGoBack(searchData.canGoBack || false);
+        setCanGoForward(searchData.canGoForward || false);
+
+        if (searchData.found) {
+          setWordData(searchData);
+          setSearchState('found');
+        } else {
+          setSuggestions(searchData.suggestions || []);
+          setSearchState('not-found');
+        }
+        setHistoryRefresh(prev => prev + 1);
+      }
+    } catch (err) {
+      console.error("Failed to go forward", err);
+    }
   };
 
   return (
@@ -86,9 +182,19 @@ function App() {
           {searchState === 'not-found' && (
             <TypoAlert suggestions={suggestions} onSelect={handleSuggestionClick} />
           )}
+
+          {/* HISTORY PANEL — Below search results on the left */}
+          <HistoryPanel
+            onSelectWord={handleSearch}
+            onBack={handleBack}
+            onForward={handleForward}
+            canGoBack={canGoBack}
+            canGoForward={canGoForward}
+            refreshTrigger={historyRefresh}
+          />
+          <GraphPanel searchWord={currentQuery} refreshTrigger={historyRefresh} />
         </div>
 
-        {/* RIGHT COLUMN: The Engine Room (Placeholder for Chunk 3) */}
         {/* RIGHT COLUMN: The Engine Room */}
         <div>
           <VisualizerPanel 
@@ -96,6 +202,8 @@ function App() {
             searchWord={currentQuery} 
             isFound={searchState === 'found'} 
           />
+          <TrendingPanel refreshTrigger={historyRefresh} />
+          <CachePanel refreshTrigger={historyRefresh} lastCacheHit={lastCacheHit} />
         </div>
 
       </div>

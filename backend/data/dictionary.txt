@@ -1,4 +1,4 @@
-abandon|To leave behind or give up|desert,forsake|keep,maintain|verb|0
+﻿abandon|To leave behind or give up|desert,forsake|keep,maintain|verb|0
 ability|The power or skill to do something|skill,capacity|inability,weakness|noun|0
 absent|Not present in a place|missing,away|present,here|adjective|0
 absorb|To take in or soak up|soak,assimilate|release,emit|verb|0
@@ -352,3 +352,1193 @@ wonderful|Inspiring delight|amazing,marvelous|terrible,awful|adjective|0
 worthy|Deserving respect or effort|deserving,meritorious|unworthy,undeserving|adjective|0
 young|Having lived for a short time|youthful,new|old,aged|adjective|0
 zealous|Having great energy for a cause|enthusiastic,passionate|indifferent,apathetic|adjective|0
+abandon|To leave behind or give up|desert,forsake|keep,maintain|verb|0
+ability|The power or skill to do something|skill,capacity|inability,weakness|noun|0
+absent|Not present in a place|missing,away|present,here|adjective|0
+absorb|To take in or soak up|soak,assimilate|release,emit|verb|0
+abstract|Existing as an idea rather than a thing|conceptual,theoretical|concrete,tangible|adjective|0
+abundant|Present in great quantities|plentiful,ample|scarce,rare|adjective|0
+accept|To receive or agree to something|receive,embrace|reject,refuse|verb|0
+accurate|Free from errors|correct,precise|wrong,inaccurate|adjective|0
+achieve|To successfully reach a goal|accomplish,attain|fail,miss|verb|0
+active|Engaging in action|energetic,busy|inactive,idle|adjective|0
+actual|Existing in reality|real,genuine|fake,fictional|adjective|0
+adapt|To adjust to new conditions|adjust,modify|resist,ignore|verb|0
+admire|To regard with respect|respect,appreciate|despise,scorn|verb|0
+admit|To acknowledge something|confess,acknowledge|deny,conceal|verb|0
+adopt|To take up and use as one's own|embrace,accept|reject,abandon|verb|0
+advance|To move forward or make progress|progress,proceed|retreat,regress|verb|0
+afraid|Feeling fear or anxiety|scared,frightened|brave,fearless|adjective|0
+agree|To have the same opinion|consent,concur|disagree,oppose|verb|0
+alert|Watchful and ready|aware,attentive|unaware,careless|adjective|0
+allow|To permit something|permit,let|forbid,deny|verb|0
+alter|To change or modify|change,modify|keep,preserve|verb|0
+ambitious|Having a strong desire to succeed|driven,determined|lazy,unmotivated|adjective|0
+amuse|To entertain or make laugh|entertain,delight|bore,annoy|verb|0
+ancient|Very old or from a long time ago|old,antique|modern,new|adjective|0
+angry|Feeling strong displeasure|furious,mad|calm,pleased|adjective|0
+announce|To make something publicly known|declare,proclaim|conceal,hide|verb|0
+answer|A response to a question|reply,response|question,query|noun|0
+anxious|Feeling worry or nervousness|nervous,worried|calm,relaxed|adjective|0
+apparent|Clearly visible or understood|obvious,evident|hidden,unclear|adjective|0
+appreciate|To recognize the value of|value,cherish|ignore,neglect|verb|0
+approach|To come near or deal with|near,advance|retreat,avoid|verb|0
+argue|To give reasons for or against|debate,dispute|agree,concede|verb|0
+arrange|To put in order|organize,sort|disorganize,scatter|verb|0
+arrive|To reach a destination|reach,come|leave,depart|verb|0
+arrogant|Having an exaggerated sense of self|proud,haughty|humble,modest|adjective|0
+assist|To help or support|help,aid|hinder,obstruct|verb|0
+assume|To take for granted|presume,suppose|know,verify|verb|0
+attach|To fasten or connect|connect,join|detach,separate|verb|0
+attack|To take aggressive action against|assault,strike|defend,protect|verb|0
+attempt|To try to do something|try,endeavor|abandon,quit|verb|0
+attract|To draw interest or attention|draw,lure|repel,deter|verb|0
+authentic|Genuine and real|genuine,real|fake,counterfeit|adjective|0
+avoid|To keep away from|evade,escape|confront,face|verb|0
+aware|Having knowledge of something|conscious,informed|unaware,ignorant|adjective|0
+awful|Very bad or unpleasant|terrible,dreadful|wonderful,great|adjective|0
+balance|An even distribution of weight|equilibrium,stability|imbalance,instability|noun|0
+ban|To officially prohibit|prohibit,forbid|allow,permit|verb|0
+bare|Uncovered or empty|naked,empty|covered,full|adjective|0
+beautiful|Pleasing to the senses|gorgeous,lovely|ugly,plain|adjective|0
+begin|To start doing something|start,commence|end,finish|verb|0
+believe|To accept as true|trust,accept|doubt,disbelieve|verb|0
+beneficial|Producing good results|helpful,useful|harmful,detrimental|adjective|0
+bitter|Having a sharp unpleasant taste|sour,harsh|sweet,pleasant|adjective|0
+blame|To hold responsible for a fault|accuse,fault|praise,credit|verb|0
+blend|To mix together smoothly|mix,combine|separate,divide|verb|0
+bold|Brave and confident|brave,daring|timid,cowardly|adjective|0
+borrow|To take temporarily|loan,use|lend,return|verb|0
+brave|Ready to face danger|courageous,fearless|cowardly,afraid|adjective|0
+break|To separate into pieces|shatter,crack|fix,repair|verb|0
+breathe|To take air into the lungs|inhale,exhale|suffocate,choke|verb|0
+brief|Short in duration or length|short,concise|long,lengthy|adjective|0
+brilliant|Very clever or bright|clever,intelligent|dull,stupid|adjective|0
+build|To construct something|construct,create|destroy,demolish|verb|0
+busy|Actively engaged in work|occupied,active|idle,free|adjective|0
+calm|Free from excitement or disturbance|peaceful,serene|agitated,nervous|adjective|0
+capable|Having the ability to do something|able,competent|incapable,unable|adjective|0
+capture|To take by force or skill|catch,seize|release,free|verb|0
+care|To feel concern or interest|concern,worry|neglect,ignore|verb|0
+careful|Cautious and attentive|cautious,attentive|careless,reckless|adjective|0
+carry|To hold and move something|transport,bear|drop,leave|verb|0
+cause|To make something happen|create,produce|prevent,stop|verb|0
+cease|To stop happening|stop,halt|begin,continue|verb|0
+certain|Known for sure|sure,definite|uncertain,doubtful|adjective|0
+challenge|To invite to compete or dispute|contest,dare|accept,avoid|verb|0
+change|To make or become different|alter,transform|keep,maintain|verb|0
+charge|To demand payment or accuse|accuse,demand|pay,excuse|verb|0
+cheerful|Noticeably happy and optimistic|happy,joyful|sad,gloomy|adjective|0
+choose|To pick from options|select,pick|reject,refuse|verb|0
+claim|To state as a fact|assert,declare|deny,dispute|verb|0
+clean|Free from dirt|pure,spotless|dirty,filthy|adjective|0
+clear|Easy to understand or see|obvious,transparent|unclear,confusing|adjective|0
+clever|Quick to understand|smart,intelligent|dumb,slow|adjective|0
+close|Near in space or time|near,adjacent|far,distant|adjective|0
+collect|To gather together|gather,accumulate|distribute,scatter|verb|0
+combine|To join together|merge,unite|separate,divide|verb|0
+comfort|A state of ease and well-being|ease,relief|discomfort,pain|noun|0
+common|Occurring often or widely|frequent,ordinary|rare,unusual|adjective|0
+compare|To estimate similarities and differences|contrast,evaluate|ignore,overlook|verb|0
+compete|To strive against others|rival,contest|cooperate,help|verb|0
+complete|Having all parts|whole,entire|incomplete,partial|adjective|0
+complex|Made of many connected parts|complicated,intricate|simple,easy|adjective|0
+concerned|Worried or interested|worried,troubled|indifferent,unconcerned|adjective|0
+confuse|To make unclear or uncertain|bewilder,puzzle|clarify,explain|verb|0
+connect|To join or link together|link,join|disconnect,separate|verb|0
+consider|To think carefully about|contemplate,ponder|ignore,disregard|verb|0
+consume|To use up a resource|use,devour|produce,create|verb|0
+contain|To have within|hold,include|exclude,omit|verb|0
+continue|To carry on without stopping|persist,proceed|stop,cease|verb|0
+control|To have power over|manage,command|lose,surrender|verb|0
+convince|To persuade someone|persuade,influence|dissuade,deter|verb|0
+cooperate|To work together|collaborate,unite|oppose,compete|verb|0
+correct|Free from error|right,accurate|wrong,incorrect|adjective|0
+courageous|Not deterred by danger|brave,bold|cowardly,fearful|adjective|0
+create|To bring something into existence|make,produce|destroy,demolish|verb|0
+critical|Expressing disapproval or important|crucial,vital|trivial,unimportant|adjective|0
+cruel|Causing pain without remorse|harsh,brutal|kind,gentle|adjective|0
+curious|Eager to know or learn|inquisitive,nosy|indifferent,uninterested|adjective|0
+damage|To cause physical harm|harm,injure|repair,heal|verb|0
+danger|The possibility of harm|risk,peril|safety,security|noun|0
+daring|Willing to take risks|bold,adventurous|timid,cautious|adjective|0
+decide|To make a choice|choose,determine|hesitate,delay|verb|0
+decline|To decrease or refuse|decrease,refuse|accept,increase|verb|0
+dedicate|To commit to a purpose|commit,devote|neglect,abandon|verb|0
+defeat|To win against an opponent|overcome,conquer|lose,surrender|verb|0
+defend|To protect from attack|protect,guard|attack,expose|verb|0
+delay|To make something late|postpone,defer|advance,hasten|verb|0
+deliver|To bring to a destination|bring,transport|receive,keep|verb|0
+demand|To require firmly|require,insist|offer,give|verb|0
+deny|To refuse to acknowledge|refuse,reject|admit,accept|verb|0
+depend|To rely on someone|rely,trust|doubt,distrust|verb|0
+describe|To give an account of|explain,depict|confuse,mislead|verb|0
+deserve|To be worthy of|merit,warrant|lack,forfeit|verb|0
+destroy|To cause ruin to|demolish,ruin|build,create|verb|0
+develop|To grow or become more advanced|grow,evolve|stagnate,regress|verb|0
+difficult|Not easy to do|hard,challenging|easy,simple|adjective|0
+diligent|Showing care in work or duties|hardworking,careful|lazy,careless|adjective|0
+discover|To find something for the first time|find,uncover|hide,lose|verb|0
+discuss|To talk about a topic|talk,debate|ignore,avoid|verb|0
+distant|Far away in space or time|far,remote|close,nearby|adjective|0
+diverse|Showing variety|varied,different|uniform,similar|adjective|0
+doubt|To feel uncertain about|question,mistrust|trust,believe|verb|0
+draw|To produce a picture or pull|sketch,pull|push,erase|verb|0
+dream|A series of thoughts during sleep|vision,fantasy|reality,nightmare|noun|0
+drive|To operate a vehicle or motivate|operate,motivate|stop,discourage|verb|0
+dull|Lacking interest or brightness|boring,bland|exciting,bright|adjective|0
+eager|Wanting to do something very much|enthusiastic,keen|indifferent,reluctant|adjective|0
+earn|To get something through effort|gain,deserve|lose,forfeit|verb|0
+efficient|Achieving maximum with minimum waste|productive,effective|wasteful,inefficient|adjective|0
+effort|A vigorous attempt|attempt,work|laziness,inaction|noun|0
+elegant|Graceful and stylish|graceful,stylish|clumsy,plain|adjective|0
+encourage|To give support or confidence|support,inspire|discourage,deter|verb|0
+endure|To suffer patiently|withstand,tolerate|give up,surrender|verb|0
+energetic|Having a lot of energy|lively,vigorous|tired,lethargic|adjective|0
+enforce|To make sure rules are followed|impose,implement|ignore,overlook|verb|0
+enjoy|To take pleasure in|appreciate,relish|dislike,hate|verb|0
+enormous|Very large in size|huge,massive|tiny,small|adjective|0
+ensure|To make certain something happens|guarantee,secure|neglect,ignore|verb|0
+establish|To set up on a firm basis|found,create|abolish,destroy|verb|0
+evaluate|To form an opinion after study|assess,judge|ignore,overlook|verb|0
+exact|Precise and accurate|precise,accurate|vague,approximate|adjective|0
+examine|To inspect carefully|inspect,investigate|ignore,overlook|verb|0
+exceed|To go beyond a limit|surpass,outdo|fall short,underperform|verb|0
+excellent|Extremely good|outstanding,superb|poor,terrible|adjective|0
+exclude|To deny access or membership|omit,ban|include,welcome|verb|0
+exhaust|To use up completely or tire out|deplete,tire|restore,energize|verb|0
+expand|To become larger|grow,enlarge|shrink,reduce|verb|0
+expect|To regard as likely to happen|anticipate,predict|doubt,despair|verb|0
+experience|Knowledge gained through practice|knowledge,exposure|ignorance,inexperience|noun|0
+explain|To make something clear|clarify,describe|confuse,obscure|verb|0
+explore|To travel and investigate|investigate,discover|ignore,stay|verb|0
+express|To put thoughts into words|convey,communicate|hide,suppress|verb|0
+fail|To not succeed|lose,fall short|succeed,pass|verb|0
+fair|Treating people equally|just,impartial|unfair,biased|adjective|0
+faithful|Loyal and consistent|loyal,devoted|disloyal,unfaithful|adjective|0
+familiar|Known or recognized|known,recognized|strange,unfamiliar|adjective|0
+famous|Known by many people|well-known,celebrated|unknown,obscure|adjective|0
+fearless|Without fear|brave,courageous|afraid,fearful|adjective|0
+fierce|Intense and aggressive|intense,violent|gentle,mild|adjective|0
+flexible|Able to bend or adapt|adaptable,elastic|rigid,stiff|adjective|0
+focus|To concentrate on something|concentrate,center|distract,scatter|verb|0
+follow|To come after or obey|obey,pursue|lead,ignore|verb|0
+force|To make something happen|compel,push|allow,prevent|verb|0
+forget|To fail to remember|overlook,omit|remember,recall|verb|0
+forgive|To stop feeling angry at someone|pardon,excuse|blame,punish|verb|0
+fortunate|Favored by luck|lucky,blessed|unlucky,unfortunate|adjective|0
+fragile|Easily broken or damaged|delicate,breakable|strong,sturdy|adjective|0
+free|Not under control of another|liberated,unrestricted|confined,restricted|adjective|0
+fresh|New or recently made|new,recent|stale,old|adjective|0
+friendly|Kind and pleasant|warm,sociable|hostile,unfriendly|adjective|0
+frustrate|To prevent from achieving a goal|hinder,obstruct|help,encourage|verb|0
+fulfill|To carry out a duty or dream|achieve,complete|fail,neglect|verb|0
+funny|Causing laughter|humorous,amusing|serious,dull|adjective|0
+gather|To bring or come together|collect,assemble|scatter,disperse|verb|0
+generous|Willing to give freely|giving,charitable|selfish,greedy|adjective|0
+gentle|Mild and kind|soft,tender|harsh,rough|adjective|0
+genuine|Truly what it claims to be|real,authentic|fake,false|adjective|0
+glad|Feeling pleasure or happiness|happy,pleased|sad,unhappy|adjective|0
+gloomy|Dark and depressing|dark,dismal|bright,cheerful|adjective|0
+grateful|Feeling thankful|thankful,appreciative|ungrateful,thankless|adjective|0
+great|Of an extent or intensity|large,grand|small,insignificant|adjective|0
+grow|To increase in size|expand,develop|shrink,decline|verb|0
+guide|To show the way|lead,direct|follow,mislead|verb|0
+guilty|Responsible for wrongdoing|responsible,culpable|innocent,blameless|adjective|0
+happy|Feeling pleasure|joyful,content|sad,miserable|adjective|0
+harm|To cause damage or injury|hurt,injure|help,heal|verb|0
+heal|To make healthy again|cure,restore|harm,worsen|verb|0
+helpful|Giving assistance|useful,supportive|unhelpful,harmful|adjective|0
+honest|Truthful and sincere|truthful,sincere|dishonest,deceptive|adjective|0
+honor|High respect or privilege|respect,glory|shame,disgrace|noun|0
+hopeful|Feeling optimistic|optimistic,positive|hopeless,pessimistic|adjective|0
+humble|Having a modest view of oneself|modest,meek|arrogant,proud|adjective|0
+ignore|To refuse to notice|overlook,neglect|notice,acknowledge|verb|0
+imagine|To form a picture in the mind|visualize,envision|realize,face|verb|0
+improve|To make or become better|enhance,better|worsen,deteriorate|verb|0
+include|To make part of a whole|incorporate,add|exclude,omit|verb|0
+increase|To become larger in amount|grow,rise|decrease,reduce|verb|0
+independent|Free from outside control|free,autonomous|dependent,reliant|adjective|0
+influence|The power to affect others|affect,impact|ignore,resist|verb|0
+inform|To give information to|tell,notify|mislead,deceive|verb|0
+innocent|Not guilty of a crime|pure,blameless|guilty,corrupt|adjective|0
+inspire|To fill with the urge to do something|motivate,encourage|discourage,dishearten|verb|0
+intelligent|Having great mental capacity|smart,clever|dumb,foolish|adjective|0
+intense|Of extreme force or strength|strong,extreme|mild,weak|adjective|0
+introduce|To bring something into use|present,launch|withdraw,remove|verb|0
+invent|To create something new|create,devise|copy,destroy|verb|0
+investigate|To carry out research|examine,explore|ignore,overlook|verb|0
+involve|To include as part of a whole|include,engage|exclude,omit|verb|0
+isolate|To set apart from others|separate,detach|connect,integrate|verb|0
+joyful|Feeling great happiness|happy,elated|sad,miserable|adjective|0
+judge|To form an opinion about|evaluate,assess|excuse,overlook|verb|0
+keep|To retain possession of|retain,hold|release,abandon|verb|0
+knowledgeable|Well informed about something|informed,educated|ignorant,unaware|adjective|0
+large|Of considerable size|big,huge|small,tiny|adjective|0
+lazy|Unwilling to work|idle,sluggish|hardworking,diligent|adjective|0
+lead|To guide or be in charge|guide,direct|follow,obey|verb|0
+legal|Permitted by law|lawful,legitimate|illegal,unlawful|adjective|0
+limit|A point beyond which something cannot go|boundary,restriction|freedom,expansion|noun|0
+listen|To pay attention to sound|hear,attend|ignore,disregard|verb|0
+logical|Based on clear reasoning|rational,reasonable|illogical,irrational|adjective|0
+loud|Producing a lot of sound|noisy,boisterous|quiet,silent|adjective|0
+loyal|Firm in allegiance|faithful,devoted|disloyal,treacherous|adjective|0
+manage|To be in charge of|control,handle|mismanage,neglect|verb|0
+mature|Fully developed|grown,developed|immature,childish|adjective|0
+mean|Unkind or intend|cruel,unkind|nice,kind|adjective|0
+memorable|Worth remembering|notable,remarkable|forgettable,ordinary|adjective|0
+mention|To refer to something briefly|refer,note|ignore,omit|verb|0
+merge|To combine into one|combine,unite|separate,split|verb|0
+mild|Not severe|gentle,moderate|harsh,extreme|adjective|0
+minimal|Of the smallest possible amount|least,smallest|maximum,greatest|adjective|0
+miserable|Very unhappy|unhappy,wretched|happy,joyful|adjective|0
+mistake|An act done incorrectly|error,blunder|success,achievement|noun|0
+modern|Relating to the present time|current,contemporary|old,ancient|adjective|0
+modest|Not boastful about oneself|humble,reserved|arrogant,vain|adjective|0
+motivate|To give a reason to act|inspire,encourage|discourage,demotivate|verb|0
+mysterious|Difficult to understand|strange,puzzling|clear,obvious|adjective|0
+natural|Existing in nature|organic,wild|artificial,synthetic|adjective|0
+negative|Harmful or pessimistic|harmful,pessimistic|positive,optimistic|adjective|0
+nervous|Anxious or uneasy|anxious,tense|calm,relaxed|adjective|0
+noble|Having high moral qualities|honorable,virtuous|corrupt,dishonorable|adjective|0
+notice|To become aware of|observe,perceive|ignore,overlook|verb|0
+obey|To comply with a command|comply,follow|disobey,defy|verb|0
+objective|Not influenced by personal feelings|impartial,neutral|biased,subjective|adjective|0
+observe|To watch carefully|watch,study|ignore,disregard|verb|0
+obtain|To get something|acquire,gain|lose,forfeit|verb|0
+obvious|Easily seen or understood|clear,evident|unclear,hidden|adjective|0
+offer|To present something for acceptance|propose,present|withhold,refuse|verb|0
+organize|To arrange systematically|arrange,structure|disorganize,scatter|verb|0
+overcome|To succeed in dealing with|conquer,defeat|surrender,fail|verb|0
+patient|Able to accept delays calmly|calm,tolerant|impatient,restless|adjective|0
+peaceful|Free from disturbance|calm,quiet|violent,chaotic|adjective|0
+persistent|Continuing despite difficulty|determined,tenacious|giving up,quitting|adjective|0
+polite|Having good manners|courteous,respectful|rude,impolite|adjective|0
+positive|Optimistic and constructive|optimistic,constructive|negative,pessimistic|adjective|0
+powerful|Having great power|strong,mighty|weak,powerless|adjective|0
+practical|Concerned with actual results|realistic,useful|impractical,useless|adjective|0
+precise|Marked by exactness|exact,accurate|vague,imprecise|adjective|0
+prepare|To make ready|ready,arrange|neglect,ignore|verb|0
+preserve|To maintain in original condition|protect,maintain|destroy,neglect|verb|0
+prevent|To stop something happening|stop,block|allow,enable|verb|0
+produce|To make or create|create,make|consume,destroy|verb|0
+progress|Forward movement toward a goal|advancement,development|regression,decline|noun|0
+protect|To keep safe from harm|guard,defend|expose,harm|verb|0
+proud|Feeling deep pleasure from achievements|pleased,satisfied|ashamed,humble|adjective|0
+provide|To make available|supply,offer|withhold,deny|verb|0
+pure|Not mixed with anything|clean,clear|impure,polluted|adjective|0
+raise|To lift or increase|lift,elevate|lower,decrease|verb|0
+reach|To arrive at or achieve|arrive,attain|miss,fail|verb|0
+realistic|Having a sensible view of things|practical,sensible|unrealistic,idealistic|adjective|0
+recognize|To identify from past experience|identify,know|ignore,overlook|verb|0
+reduce|To make smaller in amount|decrease,lessen|increase,expand|verb|0
+refresh|To restore strength or energy|renew,restore|exhaust,deplete|verb|0
+refuse|To decline to accept|reject,decline|accept,agree|verb|0
+reliable|Consistently good and trustworthy|dependable,trustworthy|unreliable,untrustworthy|adjective|0
+remarkable|Worthy of attention|extraordinary,notable|ordinary,common|adjective|0
+remove|To take away or eliminate|eliminate,delete|add,include|verb|0
+repair|To fix something broken|fix,restore|break,damage|verb|0
+replace|To take the place of|substitute,swap|keep,maintain|verb|0
+require|To need something|need,demand|offer,provide|verb|0
+rescue|To save from danger|save,free|abandon,endanger|verb|0
+resolve|To settle or find a solution|solve,settle|create,worsen|verb|0
+respect|To admire deeply|admire,honor|disrespect,scorn|verb|0
+restore|To return to original condition|renew,rehabilitate|damage,destroy|verb|0
+reveal|To make known|disclose,expose|hide,conceal|verb|0
+rich|Having great wealth|wealthy,affluent|poor,broke|adjective|0
+rigid|Unable to bend or adapt|stiff,inflexible|flexible,adaptable|adjective|0
+rise|To move upward|ascend,climb|fall,descend|verb|0
+rough|Having an uneven surface|coarse,uneven|smooth,even|adjective|0
+rude|Offensively impolite|impolite,discourteous|polite,courteous|adjective|0
+sacred|Worthy of great respect|holy,divine|profane,ordinary|adjective|0
+safe|Protected from danger|secure,protected|dangerous,unsafe|adjective|0
+satisfy|To meet expectations|please,fulfill|disappoint,dissatisfy|verb|0
+save|To protect from harm or keep|protect,preserve|waste,spend|verb|0
+scarce|Insufficient for demand|rare,limited|abundant,plentiful|adjective|0
+seek|To try to find|search,pursue|ignore,avoid|verb|0
+sensitive|Quick to detect feelings|perceptive,aware|insensitive,unaware|adjective|0
+serious|Demanding careful thought|grave,important|trivial,unimportant|adjective|0
+sharp|Having a keen edge|keen,acute|dull,blunt|adjective|0
+significant|Important or meaningful|important,meaningful|insignificant,minor|adjective|0
+silent|Making no sound|quiet,noiseless|loud,noisy|adjective|0
+simple|Easy to understand|basic,plain|complex,complicated|adjective|0
+sincere|Free from pretense|genuine,honest|insincere,false|adjective|0
+skilled|Having special ability|talented,expert|unskilled,incompetent|adjective|0
+smooth|Having an even surface|even,flat|rough,uneven|adjective|0
+solve|To find an answer to|resolve,fix|create,worsen|verb|0
+stable|Not likely to change|steady,firm|unstable,shaky|adjective|0
+strong|Having great power|powerful,mighty|weak,feeble|adjective|0
+stubborn|Refusing to change|obstinate,determined|flexible,yielding|adjective|0
+succeed|To achieve a goal|achieve,accomplish|fail,lose|verb|0
+support|To hold up or assist|assist,help|oppose,undermine|verb|0
+survive|To continue to exist|endure,persist|perish,die|verb|0
+swift|Moving with great speed|fast,rapid|slow,sluggish|adjective|0
+talented|Having natural ability|gifted,skilled|unskilled,untalented|adjective|0
+tense|Stretched tight or nervous|nervous,anxious|relaxed,calm|adjective|0
+thankful|Pleased and relieved|grateful,appreciative|ungrateful,thankless|adjective|0
+thorough|Complete with attention to detail|complete,detailed|incomplete,careless|adjective|0
+tidy|Arranged neatly|neat,orderly|messy,disorganized|adjective|0
+timid|Showing lack of courage|shy,nervous|bold,confident|adjective|0
+tired|Feeling need to rest|exhausted,weary|energetic,fresh|adjective|0
+tolerate|To allow without interference|accept,endure|reject,oppose|verb|0
+tough|Strong enough to endure|strong,durable|weak,fragile|adjective|0
+transform|To change in form or character|change,convert|maintain,preserve|verb|0
+transparent|Easy to see through|clear,see-through|opaque,unclear|adjective|0
+trust|Firm belief in reliability|faith,confidence|distrust,doubt|noun|0
+truthful|Telling the truth|honest,sincere|dishonest,lying|adjective|0
+typical|Having the usual qualities|normal,ordinary|unusual,atypical|adjective|0
+understand|To perceive the meaning of|comprehend,grasp|misunderstand,confuse|verb|0
+unique|Being the only one of its kind|rare,distinctive|common,ordinary|adjective|0
+united|Joined together|joined,combined|divided,separated|adjective|0
+useful|Able to be used beneficially|helpful,practical|useless,unhelpful|adjective|0
+value|The importance of something|worth,merit|worthlessness,insignificance|noun|0
+vibrant|Full of energy and life|lively,energetic|dull,lifeless|adjective|0
+violent|Using physical force to hurt|aggressive,brutal|peaceful,gentle|adjective|0
+visible|Able to be seen|noticeable,apparent|invisible,hidden|adjective|0
+vivid|Producing clear mental images|bright,colorful|dull,faded|adjective|0
+vulnerable|Susceptible to harm|exposed,defenseless|protected,safe|adjective|0
+warm|Having a comfortable heat|cozy,heated|cold,cool|adjective|0
+weak|Lacking strength|feeble,frail|strong,powerful|adjective|0
+willing|Ready to do something|eager,prepared|unwilling,reluctant|adjective|0
+wise|Having good judgment|intelligent,sensible|foolish,unwise|adjective|0
+wonderful|Inspiring delight|amazing,marvelous|terrible,awful|adjective|0
+worthy|Deserving respect or effort|deserving,meritorious|unworthy,undeserving|adjective|0
+young|Having lived for a short time|youthful,new|old,aged|adjective|0
+zealous|Having great energy for a cause|enthusiastic,passionate|indifferent,apathetic|adjective|0
+access|The ability to enter or use a system|entry,permission|denial,restriction|noun|0
+account|A record of financial transactions|record,profile|none,na|noun|0
+accurate|Correct and exact in all details|precise,exact|inaccurate,wrong|adjective|0
+action|The process of doing something|deed,activity|inaction,rest|noun|0
+address|A location or to speak to someone|location,speak|none,na|noun|0
+advantage|A condition giving a superior position|benefit,gain|disadvantage,loss|noun|0
+affect|To produce an effect on|influence,impact|ignore,disregard|verb|0
+age|The length of time something has existed|years,duration|youth,newness|noun|0
+aggregate|A whole formed by combining elements|total,sum|part,component|noun|0
+aid|To help or give assistance|help,assist|hinder,obstruct|verb|0
+aim|To point toward a goal|target,intend|miss,ignore|verb|0
+allocate|To distribute for a purpose|assign,distribute|withhold,retain|verb|0
+analyze|To examine in detail|examine,study|ignore,overlook|verb|0
+annotate|To add notes to a document|note,comment|erase,remove|verb|0
+append|To add something to the end|add,attach|remove,delete|verb|0
+apply|To put to use or make a request|use,employ|ignore,withhold|verb|0
+approve|To officially agree to something|accept,authorize|reject,deny|verb|0
+archive|To store data for long-term use|store,preserve|delete,discard|verb|0
+assert|To state a fact confidently|claim,declare|deny,retract|verb|0
+assign|To give a task or role to someone|allocate,designate|remove,unassign|verb|0
+attribute|A quality or feature of something|property,characteristic|none,na|noun|0
+automate|To make a process work automatically|mechanize,program|manually,operate|verb|0
+benchmark|A standard point of reference|standard,measure|none,na|noun|0
+benefit|An advantage or profit gained|advantage,gain|loss,harm|noun|0
+boost|To increase or improve something|increase,enhance|reduce,decrease|verb|0
+calculate|To determine by mathematical means|compute,figure|estimate,guess|verb|0
+capacity|The maximum amount something can hold|volume,ability|limitation,incapacity|noun|0
+collaborate|To work jointly with others|cooperate,partner|compete,oppose|verb|0
+compile|To collect and assemble information|assemble,gather|scatter,disassemble|verb|0
+comply|To act in accordance with rules|obey,follow|defy,violate|verb|0
+compress|To squeeze into a smaller space|compact,condense|expand,decompress|verb|0
+compute|To calculate or process data|calculate,process|ignore,na|verb|0
+configure|To set up for a specific purpose|setup,arrange|reset,deconfigure|verb|0
+confirm|To verify or establish the truth|verify,validate|deny,contradict|verb|0
+constraint|A limitation or restriction|restriction,limit|freedom,flexibility|noun|0
+convert|To change from one form to another|transform,change|keep,preserve|verb|0
+copy|To reproduce something|duplicate,replicate|original,delete|verb|0
+debug|To find and remove errors|fix,troubleshoot|break,corrupt|verb|0
+declare|To state something officially|announce,proclaim|retract,deny|verb|0
+decompose|To break down into parts|break down,separate|compose,combine|verb|0
+define|To state the meaning of|explain,specify|confuse,obscure|verb|0
+delegate|To assign responsibility to another|assign,transfer|retain,keep|verb|0
+deploy|To put into use or position|launch,install|retract,uninstall|verb|0
+derive|To obtain from a source|obtain,extract|create,invent|verb|0
+detect|To discover or identify something|find,identify|miss,overlook|verb|0
+determine|To establish exactly|find out,ascertain|guess,assume|verb|0
+disable|To make something unable to function|deactivate,turn off|enable,activate|verb|0
+discard|To get rid of something|throw away,dispose|keep,retain|verb|0
+display|To show or make visible|show,exhibit|hide,conceal|verb|0
+distribute|To spread something among many|spread,allocate|collect,gather|verb|0
+divide|To separate into parts|split,partition|combine,unite|verb|0
+document|To record in writing|record,write|ignore,erase|verb|0
+duplicate|To make an exact copy|copy,replicate|original,delete|verb|0
+enable|To make something possible|activate,allow|disable,prevent|verb|0
+encode|To convert data into a specific form|convert,encrypt|decode,decrypt|verb|0
+enhance|To improve the quality of|improve,upgrade|worsen,degrade|verb|0
+environment|The conditions surrounding something|setting,context|none,na|noun|0
+execute|To carry out a plan or command|run,perform|stop,abort|verb|0
+extend|To make something longer or larger|expand,lengthen|shorten,reduce|verb|0
+extract|To take out something|pull out,remove|insert,add|verb|0
+filter|To pass through to remove unwanted parts|sift,screen|include,allow|verb|0
+format|The way data is arranged or presented|structure,layout|none,na|noun|0
+function|A specific task or purpose|purpose,role|none,na|noun|0
+generate|To produce or create|create,produce|destroy,delete|verb|0
+handle|To manage or deal with something|manage,process|ignore,drop|verb|0
+implement|To put a plan into effect|execute,apply|plan,design|verb|0
+import|To bring data or goods from outside|bring in,load|export,send|verb|0
+initialize|To set to a starting state|start,set up|terminate,reset|verb|0
+input|Data given to a system|entry,data|output,result|noun|0
+install|To set up software or hardware|setup,configure|uninstall,remove|verb|0
+integrate|To combine parts into a whole|combine,merge|separate,isolate|verb|0
+iterate|To repeat a process multiple times|repeat,loop|stop,terminate|verb|0
+launch|To start or introduce something new|start,release|end,cancel|verb|0
+load|To place data into memory|read,import|unload,save|verb|0
+log|A record of events or activities|record,journal|none,na|noun|0
+maintain|To keep in good condition|preserve,uphold|neglect,abandon|verb|0
+map|To associate or represent relationships|link,chart|unmap,disconnect|verb|0
+migrate|To move data from one place to another|transfer,move|keep,retain|verb|0
+model|A representation of a system|representation,framework|none,na|noun|0
+modify|To make changes to something|change,alter|keep,preserve|verb|0
+monitor|To observe over time|watch,track|ignore,overlook|verb|0
+navigate|To find a path through|direct,guide|lose,wander|verb|0
+normalize|To bring to a standard form|standardize,adjust|distort,skew|verb|0
+notify|To inform someone|inform,alert|ignore,suppress|verb|0
+optimize|To make as effective as possible|improve,maximize|worsen,minimize|verb|0
+output|Data produced by a system|result,product|input,data|noun|0
+override|To use authority to change a decision|overrule,supersede|accept,allow|verb|0
+parse|To analyze data syntactically|analyze,interpret|ignore,misread|verb|0
+patch|To fix errors in software|fix,update|break,corrupt|verb|0
+pipeline|A sequence of data processing steps|workflow,chain|none,na|noun|0
+port|To transfer software to another platform|transfer,migrate|keep,retain|verb|0
+process|To perform operations on data|handle,execute|ignore,skip|verb|0
+profile|A set of characteristics of a user|record,summary|none,na|noun|0
+query|A request for information from a database|request,search|response,answer|noun|0
+queue|A list of items waiting to be processed|list,buffer|stack,skip|noun|0
+reboot|To restart a system|restart,reset|shutdown,halt|verb|0
+refactor|To restructure code without changing behavior|restructure,reorganize|break,rewrite|verb|0
+register|To officially record something|record,enroll|deregister,remove|verb|0
+render|To display or produce output|display,draw|hide,erase|verb|0
+replicate|To make an exact copy|copy,duplicate|delete,destroy|verb|0
+request|To ask for something formally|ask,demand|respond,provide|verb|0
+reset|To return to an initial state|restart,reinitialize|set,configure|verb|0
+respond|To give a reply|reply,answer|ignore,question|verb|0
+retrieve|To get data from storage|fetch,access|store,save|verb|0
+route|To send data along a specific path|direct,forward|block,drop|verb|0
+run|To execute a program or process|execute,operate|stop,halt|verb|0
+scale|To adjust the size or capacity|resize,expand|shrink,reduce|verb|0
+scan|To examine systematically|search,examine|ignore,skip|verb|0
+schedule|To plan for a particular time|plan,arrange|cancel,delay|verb|0
+secure|To make safe from threats|protect,lock|expose,compromise|verb|0
+segment|To divide into separate parts|divide,partition|combine,merge|verb|0
+select|To choose from a list|choose,pick|deselect,ignore|verb|0
+serialize|To convert data into a storable format|encode,convert|deserialize,decode|verb|0
+simulate|To imitate the behavior of a system|emulate,model|none,na|verb|0
+sort|To arrange in a particular order|arrange,order|shuffle,disorder|verb|0
+spawn|To create a new process|create,generate|kill,terminate|verb|0
+specify|To state exactly what is required|define,detail|vague,generalize|verb|0
+split|To divide into two or more parts|divide,separate|join,merge|verb|0
+stack|A data structure with last-in first-out order|pile,collection|queue,none|noun|0
+store|To save data for later use|save,preserve|delete,discard|verb|0
+stream|A continuous flow of data|flow,pipe|buffer,block|noun|0
+submit|To send something for review|send,upload|withdraw,cancel|verb|0
+subscribe|To register to receive updates|register,sign up|unsubscribe,cancel|verb|0
+swap|To exchange one for another|exchange,switch|keep,retain|verb|0
+sync|To make two things consistent|synchronize,align|desync,mismatch|verb|0
+terminate|To end a process or connection|end,stop|start,begin|verb|0
+test|To check for errors or performance|check,verify|assume,ignore|verb|0
+timeout|A failure due to exceeding time limit|expiry,delay|success,completion|noun|0
+trace|To follow the path of execution|track,follow|ignore,skip|verb|0
+transfer|To move from one place to another|move,send|receive,keep|verb|0
+trigger|An event that starts a process|activator,signal|stopper,blocker|noun|0
+update|To modify with latest information|upgrade,refresh|downgrade,revert|verb|0
+upload|To transfer data to a remote system|send,transfer|download,receive|verb|0
+validate|To confirm something is correct|verify,confirm|invalidate,reject|verb|0
+variable|A value that can change|parameter,element|constant,fixed|noun|0
+version|A particular form of something|release,edition|none,na|noun|0
+visualize|To form a mental picture of|picture,imagine|ignore,abstract|verb|0
+workflow|A sequence of steps to complete a task|process,pipeline|none,na|noun|0
+write|To put data or text into a medium|record,compose|read,erase|verb|0
+algorithm|A step-by-step procedure for solving problems|procedure,method|none,na|noun|0
+allocation|Assigning resources to specific tasks|assignment,distribution|deallocation,freeing|noun|0
+application|A software program for a specific purpose|software,program|none,na|noun|0
+architecture|The design structure of a system|design,structure|none,na|noun|0
+array|A collection of elements stored at indexes|list,sequence|single,scalar|noun|0
+authentication|Verifying the identity of a user|verification,validation|none,na|noun|0
+authorization|Granting permission to access resources|permission,access|denial,restriction|noun|0
+bandwidth|The data transfer capacity of a network|capacity,throughput|latency,bottleneck|noun|0
+binary|A number system using only 0 and 1|base-2,digital|decimal,analog|adjective|0
+boolean|A data type with true or false values|logical,binary|none,na|adjective|0
+buffer|Temporary storage for data in transit|cache,storage|none,na|noun|0
+bytecode|Intermediate code generated by a compiler|intermediate code,compiled code|source code,none|noun|0
+cache|High-speed temporary storage|buffer,memory|none,na|noun|0
+callback|A function passed as argument to another|hook,handler|none,na|noun|0
+checksum|A value for verifying data integrity|hash,digest|none,na|noun|0
+circuit|A closed path for electrical current|loop,path|open,break|noun|0
+class|A blueprint for creating objects|blueprint,template|instance,object|noun|0
+client|A device that requests services|requester,endpoint|server,host|noun|0
+cloud|Remote computing resources over the internet|remote,distributed|local,on-premise|noun|0
+cluster|A group of connected computers|group,network|single,standalone|noun|0
+code|Instructions written for a computer|program,script|none,na|noun|0
+compiler|A program that converts code to machine language|translator,assembler|interpreter,none|noun|0
+concurrency|Multiple computations happening simultaneously|parallelism,multitasking|sequentiality,none|noun|0
+constant|A value that does not change|fixed,invariable|variable,dynamic|noun|0
+container|An isolated environment for running software|sandbox,enclosure|host,none|noun|0
+controller|A component that manages other parts|manager,handler|none,na|noun|0
+daemon|A background process running continuously|service,background process|foreground,none|noun|0
+database|An organized collection of structured data|datastore,repository|none,na|noun|0
+deadlock|A situation where processes block each other|stalemate,halt|progress,execution|noun|0
+debugging|The process of finding and fixing errors|troubleshooting,testing|coding,developing|noun|0
+decryption|Converting encoded data back to readable form|decoding,unscrambling|encryption,encoding|noun|0
+dependency|Something required for another thing to work|requirement,prerequisite|independence,none|noun|0
+deployment|Releasing software for actual use|release,launch|rollback,retraction|noun|0
+device|A physical piece of hardware|hardware,equipment|software,none|noun|0
+directory|A folder containing files|folder,path|file,none|noun|0
+driver|Software enabling OS to communicate with hardware|interface,controller|none,na|noun|0
+encryption|Converting data into a coded form|encoding,scrambling|decryption,decoding|noun|0
+endpoint|A specific URL or device on a network|URL,address|server,none|noun|0
+entity|An object with distinct existence in a system|object,instance|none,na|noun|0
+event|An action or occurrence in a program|action,trigger|response,none|noun|0
+exception|An error that disrupts normal program flow|error,fault|success,none|noun|0
+executable|A file that can be run as a program|binary,program|source,script|noun|0
+expression|A combination of values and operators|formula,statement|none,na|noun|0
+field|A single piece of data in a record|attribute,column|record,table|noun|0
+firewall|Software that filters network traffic|filter,barrier|none,na|noun|0
+firmware|Permanent software in hardware devices|embedded software,microcode|none,na|noun|0
+flag|A variable used to indicate a state|indicator,marker|none,na|noun|0
+flowchart|A diagram representing a process|diagram,chart|none,na|noun|0
+framework|A platform for developing software|platform,library|none,na|noun|0
+gateway|A node connecting two different networks|router,bridge|none,na|noun|0
+hash|A function that maps data to a fixed value|checksum,digest|none,na|noun|0
+heap|A memory area for dynamic allocation|memory,pool|stack,none|noun|0
+hierarchy|A system ranked by levels|ranking,structure|equality,flatness|noun|0
+host|A computer providing services to others|server,machine|client,none|noun|0
+hyperlink|A clickable link to another resource|link,URL|none,na|noun|0
+index|A pointer to data for fast retrieval|pointer,reference|none,na|noun|0
+inheritance|A mechanism where a class gets properties of another|extension,subclassing|none,na|noun|0
+instance|A specific realization of an object|object,occurrence|class,template|noun|0
+interface|A shared boundary for communication|boundary,API|implementation,none|noun|0
+interpreter|A program that executes code line by line|executor,runner|compiler,none|noun|0
+kernel|The core of an operating system|core,nucleus|shell,none|noun|0
+latency|The delay in data transmission|delay,lag|speed,throughput|noun|0
+library|A collection of prewritten code|module,package|none,na|noun|0
+loop|A sequence that repeats until a condition|iteration,cycle|exit,break|noun|0
+memory|Storage for data being actively used|RAM,storage|disk,none|noun|0
+metadata|Data that describes other data|descriptor,tag|data,content|noun|0
+middleware|Software connecting different applications|bridge,connector|none,na|noun|0
+module|A self-contained component of a program|component,unit|none,na|noun|0
+namespace|A container for identifiers to avoid conflicts|scope,domain|none,na|noun|0
+network|A group of connected devices|internet,infrastructure|none,na|noun|0
+node|A single device or point in a network|device,point|none,na|noun|0
+null|A value representing absence of data|empty,void|value,data|adjective|0
+object|An instance of a class|instance,entity|class,none|noun|0
+operating system|Software managing hardware and software resources|OS,platform|none,na|noun|0
+overflow|When data exceeds its storage limit|excess,overrun|underflow,none|noun|0
+package|A collection of related modules|bundle,library|none,na|noun|0
+parameter|A variable in a function definition|argument,variable|constant,none|noun|0
+pointer|A variable storing a memory address|reference,address|value,none|noun|0
+polymorphism|Ability of different objects to respond to same interface|flexibility,generalization|none,na|noun|0
+port|A communication endpoint on a device|endpoint,socket|none,na|noun|0
+protocol|Rules governing data exchange|standard,rule|none,na|noun|0
+proxy|An intermediary between client and server|intermediary,gateway|direct,none|noun|0
+recursion|A function calling itself|self-reference,loop|iteration,none|noun|0
+refactoring|Improving code structure without changing behavior|restructuring,cleanup|none,na|noun|0
+registry|A database storing system configuration|database,store|none,na|noun|0
+repository|A storage location for code|codebase,store|none,na|noun|0
+runtime|The period when a program is executing|execution,operation|compile time,none|noun|0
+schema|A logical structure of a database|structure,blueprint|none,na|noun|0
+server|A computer providing data to other computers|host,machine|client,none|noun|0
+session|A temporary connection between user and system|connection,interaction|logout,none|noun|0
+shell|A command-line interface for the OS|terminal,CLI|GUI,none|noun|0
+socket|An endpoint for sending and receiving data|endpoint,port|none,na|noun|0
+source code|The human-readable instructions of a program|codebase,script|binary,executable|noun|0
+syntax|The rules that define the structure of code|grammar,rules|none,na|noun|0
+system|A set of connected things working together|network,structure|none,na|noun|0
+terminal|A text-based interface for interacting with OS|console,shell|GUI,none|noun|0
+thread|A sequence of executed instructions|process,task|none,na|noun|0
+token|A unit of data in authentication|credential,key|none,na|noun|0
+transaction|A unit of work performed in a database|operation,process|none,na|noun|0
+unicode|A standard for encoding text characters|encoding,charset|ASCII,none|noun|0
+unit test|Testing a single component of code|test,validation|integration test,none|noun|0
+virtual|Existing in software rather than physically|emulated,simulated|physical,real|adjective|0
+virus|Malicious code that replicates itself|malware,worm|antivirus,none|noun|0
+volatile|Temporary data lost when power is off|temporary,unstable|persistent,stable|adjective|0
+webhook|An HTTP callback triggered by an event|callback,trigger|none,na|noun|0
+abstraction|Hiding complex details behind a simple interface|simplification,encapsulation|detail,complexity|noun|0
+agile|A flexible iterative software development method|iterative,adaptive|waterfall,rigid|adjective|0
+annotation|A note added to code or data|comment,note|none,na|noun|0
+API|Interface for software to communicate|interface,endpoint|none,na|noun|0
+artifact|A file produced during build or development|build output,binary|source,none|noun|0
+asynchronous|Not occurring at the same time|non-blocking,concurrent|synchronous,blocking|adjective|0
+bit|The smallest unit of data|binary digit,unit|byte,none|noun|0
+bootloader|Software that loads the OS at startup|loader,initializer|none,na|noun|0
+branch|A separate line of development in version control|fork,split|main,trunk|noun|0
+byte|A unit of digital data equal to 8 bits|octet,unit|bit,none|noun|0
+CLI|A text-based user interface|terminal,shell|GUI,none|noun|0
+commit|To save changes to a version control system|save,record|revert,undo|verb|0
+concurrency|Multiple processes progressing simultaneously|parallelism,multitasking|sequential,serial|noun|0
+conditional|A statement that executes based on a condition|if-statement,branch|unconditional,none|noun|0
+CPU|The main processing unit of a computer|processor,chip|GPU,memory|noun|0
+CRUD|Basic operations Create Read Update Delete|operations,actions|none,na|noun|0
+data structure|A way to organize and store data|structure,container|none,na|noun|0
+data type|Classification of data such as int or string|type,class|none,na|noun|0
+denormalization|Adding redundancy to improve read performance|redundancy,optimization|normalization,none|noun|0
+dependency injection|Providing dependencies from outside a class|inversion of control,DI|hardcoding,none|noun|0
+deprecation|Marking a feature as outdated for removal|phaseout,retirement|adoption,introduction|noun|0
+deserialization|Converting stored format back to an object|decoding,parsing|serialization,none|noun|0
+DevOps|Practices combining development and operations|CI/CD,automation|waterfall,manual|noun|0
+DNS|System translating domain names to IP addresses|resolver,nameserver|none,na|noun|0
+Docker|A platform to run apps in containers|container platform,runtime|VM,none|noun|0
+DOM|A programming interface for HTML documents|document model,tree|none,na|noun|0
+edge computing|Processing data near the source of generation|distributed computing,local processing|cloud,centralized|noun|0
+encapsulation|Bundling data and methods in a class|hiding,wrapping|exposure,none|noun|0
+enum|A data type with named constant values|enumeration,set|none,na|noun|0
+error handling|Managing exceptions in a program|exception handling,fault tolerance|none,na|noun|0
+event loop|A loop that waits and dispatches events|message loop,dispatcher|none,na|noun|0
+exception handling|Responding to runtime errors gracefully|error handling,fault tolerance|none,na|noun|0
+floating point|A number with a decimal point|decimal,real number|integer,none|noun|0
+fork|To create a copy of a codebase|branch,split|merge,combine|verb|0
+garbage collection|Automatic memory management freeing unused objects|memory management,cleanup|manual memory,none|noun|0
+Git|A distributed version control system|VCS,version control|none,na|noun|0
+GPU|A processor for rendering graphics|graphics card,accelerator|CPU,none|noun|0
+HTTP|Protocol for transferring web data|protocol,web standard|HTTPS,FTP|noun|0
+HTTPS|Secure version of HTTP using encryption|secure HTTP,TLS|HTTP,none|noun|0
+IDE|An integrated environment for software development|editor,environment|text editor,none|noun|0
+immutable|Cannot be changed after creation|fixed,unchangeable|mutable,changeable|adjective|0
+integer|A whole number without decimals|whole number,int|float,decimal|noun|0
+IP address|A unique numerical label for a device|address,identifier|domain,URL|noun|0
+JSON|A lightweight data interchange format|data format,object notation|XML,none|noun|0
+JWT|A token format for secure data transmission|token,credential|none,na|noun|0
+latency|Time delay between input and response|delay,lag|throughput,speed|noun|0
+machine learning|A field where machines learn from data|AI,deep learning|rule-based,manual|noun|0
+malloc|A function to allocate memory dynamically|allocate,reserve|free,deallocate|verb|0
+microservice|A small independent deployable service|service,component|monolith,none|noun|0
+mutex|A lock to prevent concurrent access|lock,semaphore|unlock,none|noun|0
+OAuth|An open standard for access delegation|authorization,token|none,na|noun|0
+OOP|Programming paradigm using objects|object-oriented,class-based|functional,procedural|noun|0
+ORM|A tool mapping objects to database tables|mapper,abstraction|raw SQL,none|noun|0
+payload|The data carried in a transmission|data,content|header,metadata|noun|0
+polymorphism|Using a single interface for different data types|generalization,flexibility|none,na|noun|0
+RAM|Volatile memory used during execution|memory,storage|ROM,disk|noun|0
+README|A file documenting a project|documentation,guide|none,na|noun|0
+refactoring|Restructuring code without changing its behavior|cleanup,improvement|rewriting,none|noun|0
+REST|An architectural style for web APIs|API style,HTTP API|SOAP,GraphQL|noun|0
+ROM|Non-volatile memory storing permanent data|firmware,storage|RAM,none|noun|0
+SDK|Tools for building software for a platform|toolkit,library|none,na|noun|0
+semaphore|A variable controlling access to resources|lock,counter|mutex,none|noun|0
+SQL|Language for managing relational databases|query language,database language|NoSQL,none|noun|0
+SSH|A cryptographic network protocol|secure shell,protocol|Telnet,none|noun|0
+SSL|A protocol for secure communications|TLS,encryption|none,na|noun|0
+string|A sequence of characters|text,characters|integer,boolean|noun|0
+TCP|A connection-oriented network protocol|protocol,transport layer|UDP,none|noun|0
+TLS|A protocol ensuring communication security|SSL,encryption|none,na|noun|0
+UDP|A connectionless network protocol|protocol,transport layer|TCP,none|noun|0
+UML|A modeling language for software design|diagram,model|none,na|noun|0
+URL|A reference to a web resource|address,link|none,na|noun|0
+USB|A standard for connecting peripherals|interface,port|none,na|noun|0
+UUID|A universally unique identifier|identifier,ID|none,na|noun|0
+VM|An emulation of a physical computer|virtual machine,emulator|physical machine,none|noun|0
+VPN|A secure private network over public internet|secure tunnel,private network|public network,none|noun|0
+XML|A markup language for encoding documents|markup,data format|JSON,none|noun|0
+YAML|A human-readable data serialization format|config format,data format|JSON,XML|noun|0
+zero-day|An unknown vulnerability with no available fix|exploit,vulnerability|patch,fix|noun|0
+agile|A method of iterative software development|iterative,flexible|waterfall,rigid|adjective|0
+assertion|A statement that something is true in testing|check,validation|none,na|noun|0
+atomicity|A property where operations are all-or-nothing|indivisibility,completeness|partial,fragmented|noun|0
+availability|The degree a system is operational|uptime,accessibility|downtime,unavailability|noun|0
+bottleneck|A point that slows down a system|constraint,limitation|throughput,efficiency|noun|0
+caching|Storing data temporarily for faster access|buffering,storing|fetching,loading|noun|0
+cohesion|The degree to which module elements belong together|unity,relatedness|coupling,none|noun|0
+collision|When two hash values are the same|conflict,clash|uniqueness,none|noun|0
+coupling|The degree of dependency between modules|dependency,linkage|decoupling,independence|noun|0
+CRUD|The four basic operations on data|create,read,update,delete|none,na|noun|0
+cyclomatic complexity|A measure of code complexity based on paths|complexity,metric|simplicity,none|noun|0
+data integrity|Accuracy and consistency of data|accuracy,consistency|corruption,inconsistency|noun|0
+deterministic|Always producing the same output for same input|predictable,consistent|random,nondeterministic|adjective|0
+distributed system|A system with components on multiple machines|networked,decentralized|centralized,monolithic|noun|0
+downtime|Period when a system is unavailable|outage,interruption|uptime,availability|noun|0
+dry run|Executing a process without making changes|simulation,test|real run,production|noun|0
+dynamic|Changing or varying over time|variable,adaptive|static,fixed|adjective|0
+encapsulation|Restricting direct access to internal components|hiding,wrapping|exposure,openness|noun|0
+fault tolerance|Ability to keep working despite failures|resilience,robustness|fragility,failure|noun|0
+fiber|A lightweight unit of execution|microthread,coroutine|process,thread|noun|0
+idempotent|An operation that gives same result if repeated|repeatable,consistent|non-idempotent,none|adjective|0
+immutability|State that cannot be modified after creation|unchangeability,fixedness|mutability,none|noun|0
+injection|Inserting code or data into a program|insertion,attack|removal,none|noun|0
+instrumentation|Adding code to monitor program behavior|monitoring,profiling|none,na|noun|0
+lifecycle|The series of stages a system goes through|stages,phases|none,na|noun|0
+linting|Checking code for potential errors|static analysis,checking|none,na|noun|0
+load balancing|Distributing network traffic across servers|distribution,balancing|overloading,none|noun|0
+marshalling|Converting data into a format for transmission|serialization,encoding|unmarshalling,none|noun|0
+mocking|Simulating components in unit tests|simulation,stubbing|real,none|noun|0
+monolith|A single-tiered software application|single unit,combined|microservices,distributed|noun|0
+mutation|A change in a value or state|change,modification|immutability,none|noun|0
+parallelism|Executing multiple tasks at the same time|concurrency,simultaneous|sequential,serial|noun|0
+persistence|Storing data so it survives program restarts|storage,durability|volatile,temporary|noun|0
+polling|Repeatedly checking for a condition|checking,monitoring|interrupt,push|noun|0
+profiling|Analyzing program performance|benchmarking,analysis|none,na|noun|0
+race condition|A bug where output depends on timing|timing bug,concurrency issue|synchronization,none|noun|0
+regression|A bug where old functionality breaks|bug,failure|fix,improvement|noun|0
+rollback|Reverting to a previous state|revert,undo|commit,deploy|verb|0
+sandbox|An isolated environment for testing|isolation,test environment|production,live|noun|0
+scalability|Ability to handle increased load|growth,elasticity|rigidity,limitation|noun|0
+singleton|A class with only one instance|unique instance,pattern|none,na|noun|0
+throttling|Limiting the rate of requests|rate limiting,control|none,na|noun|0
+transaction|An atomic unit of database operations|operation,action|rollback,none|noun|0
+unit test|A test targeting a single function|test,check|integration test,none|noun|0
+uptime|The time a system is running without failure|availability,reliability|downtime,none|noun|0
+abstraction layer|A level hiding implementation details|interface,layer|implementation,none|noun|0
+smartlex|dictionary app|tool|na|na|1
+abolish|To officially end a system or law|eliminate,end|establish,create|verb|0
+absorbing|Intensely interesting|fascinating,captivating|boring,dull|adjective|0
+acclaim|Enthusiastic public praise|praise,applause|criticism,blame|noun|0
+accumulate|To gather over time|collect,amass|disperse,scatter|verb|0
+acquaint|To make familiar with|introduce,familiarize|estrange,alienate|verb|0
+adept|Very skilled at something|proficient,expert|clumsy,inept|adjective|0
+adequate|Sufficient for a purpose|enough,satisfactory|insufficient,inadequate|adjective|0
+adjacent|Next to or near|neighboring,adjoining|distant,remote|adjective|0
+adorn|To make more attractive|decorate,embellish|strip,deface|verb|0
+adversity|A difficult situation|hardship,misfortune|prosperity,fortune|noun|0
+advocate|To publicly support|promote,champion|oppose,denounce|verb|0
+affection|A gentle feeling of fondness|love,warmth|hatred,hostility|noun|0
+affirm|To state positively|confirm,declare|deny,negate|verb|0
+afflict|To cause pain or suffering|torment,plague|comfort,soothe|verb|0
+agile|Able to move quickly and easily|nimble,swift|clumsy,slow|adjective|0
+agitate|To make troubled or nervous|disturb,upset|calm,soothe|verb|0
+allegiance|Loyalty to a group or cause|loyalty,devotion|betrayal,treachery|noun|0
+alleviate|To make suffering less severe|ease,relieve|worsen,aggravate|verb|0
+allure|The quality of being attractive|charm,appeal|repulsion,ugliness|noun|0
+ample|More than enough|abundant,plentiful|scarce,insufficient|adjective|0
+anchor|To fix firmly in position|secure,fasten|release,detach|verb|0
+animate|To bring to life|enliven,invigorate|deaden,kill|verb|0
+annihilate|To destroy completely|obliterate,demolish|create,build|verb|0
+anonymous|Not identified by name|unnamed,unknown|named,identified|adjective|0
+anticipate|To expect and prepare for|foresee,predict|overlook,ignore|verb|0
+apathy|Lack of interest or concern|indifference,disinterest|passion,enthusiasm|noun|0
+appease|To calm by giving in to demands|pacify,placate|provoke,aggravate|verb|0
+applaud|To show approval by clapping|praise,commend|criticize,boo|verb|0
+arid|Extremely dry|parched,barren|moist,fertile|adjective|0
+articulate|To express clearly|express,communicate|mumble,stutter|verb|0
+ascend|To go up or climb|rise,climb|descend,fall|verb|0
+aspire|To have a strong desire for achievement|aim,strive|settle,quit|verb|0
+assemble|To gather or put together|gather,construct|disassemble,scatter|verb|0
+assertive|Confidently aggressive|bold,confident|passive,timid|adjective|0
+astound|To shock with surprise|amaze,astonish|bore,expect|verb|0
+attain|To achieve or reach|accomplish,gain|lose,miss|verb|0
+attentive|Paying close attention|alert,observant|inattentive,distracted|adjective|0
+audacious|Showing bold willingness to take risks|daring,fearless|timid,cautious|adjective|0
+avert|To turn away or prevent|prevent,avoid|cause,invite|verb|0
+awkward|Causing difficulty or embarrassment|clumsy,uncomfortable|graceful,smooth|adjective|0
+banish|To send away as punishment|exile,expel|welcome,admit|verb|0
+barren|Too poor to produce vegetation|infertile,desolate|fertile,lush|adjective|0
+bashful|Reluctant to draw attention|shy,timid|bold,outgoing|adjective|0
+bask|To relax and enjoy warmth|relax,lounge|shiver,freeze|verb|0
+beckon|To make a gesture to encourage approach|summon,signal|dismiss,repel|verb|0
+befall|To happen to someone|occur,happen|prevent,avert|verb|0
+befriend|To become a friend of|companion,ally|alienate,ignore|verb|0
+behold|To see or observe something remarkable|observe,witness|ignore,overlook|verb|0
+belittle|To make someone seem unimportant|demean,diminish|praise,elevate|verb|0
+benevolent|Well-meaning and kindly|kind,charitable|malevolent,cruel|adjective|0
+beseech|To implore urgently|beg,plead|demand,command|verb|0
+bestow|To give as a gift or honor|grant,confer|withhold,take|verb|0
+bewilder|To cause someone to be confused|confuse,perplex|clarify,enlighten|verb|0
+bicker|To argue about petty things|quarrel,squabble|agree,harmonize|verb|0
+blemish|A flaw or imperfection|flaw,defect|perfection,beauty|noun|0
+bliss|Perfect happiness|joy,ecstasy|misery,sorrow|noun|0
+blossom|To develop or flourish|bloom,thrive|wither,decline|verb|0
+blunder|A careless mistake|error,gaffe|success,accuracy|noun|0
+boast|To talk with excessive pride|brag,flaunt|humble,downplay|verb|0
+bolster|To support or strengthen|reinforce,boost|weaken,undermine|verb|0
+bondage|The state of being a slave|captivity,imprisonment|freedom,liberty|noun|0
+bountiful|Large in quantity|generous,abundant|meager,scarce|adjective|0
+breach|To break through or violate|violate,break|uphold,honor|verb|0
+brisk|Active and energetic|lively,vigorous|sluggish,slow|adjective|0
+brittle|Hard but easily broken|fragile,crisp|flexible,strong|adjective|0
+broaden|To make or become wider|widen,expand|narrow,restrict|verb|0
+brood|To think deeply about something unpleasant|ponder,dwell|forget,ignore|verb|0
+brutal|Savagely violent|cruel,vicious|gentle,kind|adjective|0
+burden|A heavy load or responsibility|load,weight|relief,freedom|noun|0
+calamity|A disastrous event|disaster,catastrophe|blessing,fortune|noun|0
+candid|Truthful and straightforward|frank,honest|deceptive,evasive|adjective|0
+captivate|To attract and hold attention|enchant,fascinate|bore,repel|verb|0
+cascade|To fall or hang in a rush|flow,tumble|stagnate,stop|verb|0
+cautious|Careful to avoid danger|wary,prudent|reckless,careless|adjective|0
+champion|To support or defend a cause|advocate,promote|oppose,attack|verb|0
+chaotic|In a state of complete disorder|disordered,turbulent|orderly,organized|adjective|0
+cherish|To hold dear|treasure,value|neglect,discard|verb|0
+chronic|Persisting for a long time|persistent,ongoing|temporary,acute|adjective|0
+circulate|To move or pass around|distribute,spread|stagnate,collect|verb|0
+clarity|The quality of being clear|clearness,precision|confusion,ambiguity|noun|0
+clash|To come into conflict|conflict,collide|agree,harmonize|verb|0
+cling|To hold on tightly|grip,clutch|release,detach|verb|0
+coerce|To force someone to act|compel,pressure|persuade,encourage|verb|0
+coherent|Logical and consistent|logical,clear|incoherent,confused|adjective|0
+coincide|To occur at the same time|overlap,correspond|differ,clash|verb|0
+commemorate|To recall and show respect for|honor,celebrate|forget,ignore|verb|0
+commend|To praise formally|praise,applaud|criticize,condemn|verb|0
+compact|Closely packed together|dense,compressed|loose,spacious|adjective|0
+compassion|Sympathetic concern for others|sympathy,empathy|cruelty,indifference|noun|0
+compel|To force or oblige|force,coerce|allow,permit|verb|0
+compensate|To make up for loss or damage|reimburse,repay|deprive,penalize|verb|0
+competent|Having sufficient skill|capable,proficient|incompetent,inept|adjective|0
+compliant|Willing to obey rules|obedient,submissive|defiant,rebellious|adjective|0
+compose|To create a work of art or writing|write,create|destroy,erase|verb|0
+comprehensive|Including all elements|complete,thorough|limited,partial|adjective|0
+compromise|To settle by mutual concession|negotiate,settle|insist,refuse|verb|0
+conceal|To hide from view|hide,cover|reveal,expose|verb|0
+concede|To admit something is true|acknowledge,admit|deny,dispute|verb|0
+conceive|To form an idea in the mind|imagine,devise|dismiss,forget|verb|0
+condemn|To express strong disapproval|denounce,criticize|praise,approve|verb|0
+condense|To make more dense or compact|compress,shorten|expand,lengthen|verb|0
+confess|To admit to a wrongdoing|admit,acknowledge|deny,conceal|verb|0
+confide|To tell someone a secret|trust,reveal|hide,withhold|verb|0
+confront|To face someone boldly|challenge,oppose|avoid,retreat|verb|0
+conquer|To overcome by force|defeat,overcome|surrender,lose|verb|0
+conscientious|Wishing to do what is right|diligent,thorough|careless,negligent|adjective|0
+consent|To give permission|agree,approve|refuse,object|verb|0
+console|To comfort in time of grief|comfort,soothe|upset,distress|verb|0
+conspicuous|Standing out so as to be noticed|noticeable,obvious|hidden,inconspicuous|adjective|0
+contempt|The feeling of despising someone|scorn,disdain|respect,admiration|noun|0
+contend|To compete or assert|compete,argue|concede,surrender|verb|0
+contradict|To deny the truth of a statement|oppose,challenge|confirm,support|verb|0
+contrast|A striking difference|difference,distinction|similarity,likeness|noun|0
+controversy|Prolonged public disagreement|debate,dispute|agreement,harmony|noun|0
+convey|To transport or communicate|carry,transmit|withhold,conceal|verb|0
+cordial|Warm and friendly|warm,genial|cold,hostile|adjective|0
+corrupt|Willing to act dishonestly|dishonest,fraudulent|honest,ethical|adjective|0
+courteous|Polite and respectful|polite,gracious|rude,discourteous|adjective|0
+covet|To desire something belonging to another|desire,crave|give,donate|verb|0
+craft|To make something skillfully|create,fashion|destroy,ruin|verb|0
+craving|An intense desire|longing,yearning|aversion,dislike|noun|0
+credible|Able to be believed|believable,trustworthy|incredible,doubtful|adjective|0
+cripple|To cause severe damage|disable,impair|strengthen,heal|verb|0
+crucial|Of great importance|vital,essential|trivial,unimportant|adjective|0
+cultivate|To develop or improve|nurture,foster|neglect,ignore|verb|0
+cumulative|Increasing by successive additions|collective,growing|decreasing,individual|adjective|0
+cunning|Having skill in deception|crafty,sly|honest,naive|adjective|0
+curb|To restrain or keep in check|restrain,limit|encourage,allow|verb|0
+dazzle|To impress deeply|impress,amaze|bore,disappoint|verb|0
+decay|To rot or decline|decompose,deteriorate|grow,flourish|verb|0
+deceive|To cause someone to believe something false|mislead,trick|inform,enlighten|verb|0
+decree|An official order|mandate,order|request,suggestion|noun|0
+deem|To consider or regard|judge,consider|ignore,disregard|verb|0
+defiant|Showing open resistance|rebellious,bold|obedient,compliant|adjective|0
+defy|To openly resist or refuse to obey|resist,challenge|obey,submit|verb|0
+degrade|To lower in dignity or quality|demean,diminish|elevate,improve|verb|0
+deliberate|Done consciously and intentionally|intentional,planned|accidental,unplanned|adjective|0
+delicate|Very fine in texture or structure|fragile,dainty|rough,sturdy|adjective|0
+demolish|To pull down or destroy completely|destroy,raze|build,construct|verb|0
+denounce|To publicly declare to be wrong|condemn,criticize|praise,support|verb|0
+depict|To represent by a drawing or painting|portray,illustrate|misrepresent,hide|verb|0
+deplete|To use up the supply of|exhaust,drain|replenish,restore|verb|0
+deploy|To move into position for action|position,arrange|withdraw,retract|verb|0
+deprive|To deny something to someone|deny,strip|provide,give|verb|0
+derive|To obtain something from a source|extract,obtain|create,originate|verb|0
+designate|To officially assign a status|appoint,assign|dismiss,remove|verb|0
+despair|Complete loss of hope|hopelessness,anguish|hope,optimism|noun|0
+detain|To keep someone from proceeding|hold,restrain|release,free|verb|0
+deter|To discourage from acting|discourage,prevent|encourage,entice|verb|0
+deteriorate|To become progressively worse|decline,worsen|improve,recover|verb|0
+devote|To give time or resources to|dedicate,commit|neglect,withhold|verb|0
+devour|To eat hungrily|consume,gobble|fast,abstain|verb|0
+diminish|To make or become less|decrease,reduce|increase,grow|verb|0
+disclose|To make known publicly|reveal,expose|hide,conceal|verb|0
+discreet|Careful to avoid attracting attention|cautious,prudent|indiscreet,reckless|adjective|0
+disdain|The feeling of contempt|scorn,contempt|admiration,respect|noun|0
+dismantle|To take apart|deconstruct,disassemble|assemble,build|verb|0
+dismiss|To send away or reject|reject,discharge|accept,retain|verb|0
+disperse|To scatter in different directions|scatter,spread|gather,collect|verb|0
+dispute|A disagreement or argument|argument,conflict|agreement,harmony|noun|0
+distinct|Recognizably different|clear,separate|vague,similar|adjective|0
+distort|To alter the shape or meaning|twist,warp|straighten,clarify|verb|0
+distress|Extreme anxiety or suffering|anguish,agony|comfort,relief|noun|0
+divert|To change direction or distract|redirect,deflect|maintain,focus|verb|0
+docile|Ready to accept instruction|obedient,submissive|stubborn,rebellious|adjective|0
+dominant|Having power or influence|ruling,controlling|subordinate,weak|adjective|0
+donate|To give to a charity or cause|give,contribute|take,withhold|verb|0
+doom|To condemn to a terrible fate|destine,condemn|save,rescue|verb|0
+dormant|Temporarily inactive|sleeping,inactive|active,awake|adjective|0
+drastic|Likely to have a strong effect|extreme,severe|mild,moderate|adjective|0
+dread|To anticipate with great fear|fear,worry|welcome,anticipate|verb|0
+drought|A prolonged period without rain|dryness,aridity|flood,downpour|noun|0
+dubious|Hesitating or doubting|doubtful,uncertain|certain,confident|adjective|0
+durable|Able to withstand wear|lasting,sturdy|fragile,flimsy|adjective|0
+dynamic|Constantly changing or active|energetic,active|static,passive|adjective|0
+earnest|Showing sincere conviction|serious,genuine|insincere,frivolous|adjective|0
+eccentric|Unconventional and slightly strange|quirky,unusual|conventional,normal|adjective|0
+eclipse|To surpass in importance|surpass,outshine|fall behind,trail|verb|0
+elaborate|Involving many details|complex,detailed|simple,basic|adjective|0
+elated|Extremely happy and excited|thrilled,overjoyed|depressed,miserable|adjective|0
+eloquent|Fluent or persuasive in speaking|articulate,expressive|inarticulate,dull|adjective|0
+embrace|To accept willingly|adopt,welcome|reject,refuse|verb|0
+emerge|To come out from a hidden place|appear,surface|disappear,hide|verb|0
+eminent|Famous and respected|distinguished,renowned|unknown,insignificant|adjective|0
+emit|To produce and discharge|release,radiate|absorb,contain|verb|0
+emphasize|To give special importance to|stress,highlight|downplay,minimize|verb|0
+empower|To give authority or power to|authorize,enable|weaken,restrict|verb|0
+enchant|To fill with delight|charm,captivate|bore,repulse|verb|0
+endeavor|To try hard to achieve|attempt,strive|quit,abandon|verb|0
+endorse|To declare approval of|support,approve|oppose,reject|verb|0
+engrave|To cut a design into a surface|carve,etch|erase,smooth|verb|0
+enlighten|To give knowledge or insight|educate,inform|confuse,mislead|verb|0
+enrich|To improve quality or value|enhance,improve|impoverish,diminish|verb|0
+entail|To involve as a necessary part|require,involve|exclude,omit|verb|0
+enterprise|A business or project|venture,company|none,na|noun|0
+enthusiasm|Intense enjoyment or interest|passion,excitement|apathy,indifference|noun|0
+envision|To imagine as a future possibility|imagine,foresee|ignore,overlook|verb|0
+epidemic|A widespread occurrence of disease|outbreak,plague|health,immunity|noun|0
+erode|To gradually wear away|wear,corrode|build,strengthen|verb|0
+erupt|To break out suddenly|explode,burst|calm,subside|verb|0
+essence|The fundamental nature of something|core,nature|surface,exterior|noun|0
+esteem|Respect and admiration|regard,respect|contempt,disrespect|noun|0
+eternal|Lasting forever|everlasting,permanent|temporary,finite|adjective|0
+evacuate|To remove from a dangerous place|empty,clear|fill,occupy|verb|0
+evade|To escape or avoid|dodge,elude|confront,face|verb|0
+evident|Plain or obvious|clear,apparent|hidden,obscure|adjective|0
+evoke|To bring a feeling to mind|arouse,elicit|suppress,repress|verb|0
+exaggerate|To represent as larger than reality|overstate,inflate|understate,minimize|verb|0
+exalt|To praise enthusiastically|glorify,praise|demean,humiliate|verb|0
+excel|To be exceptionally good at|surpass,outperform|fail,lag|verb|0
+exempt|Free from an obligation|excused,immune|liable,subject|adjective|0
+exert|To apply force or effort|apply,exercise|withhold,relax|verb|0
+exile|To banish from ones country|banish,deport|welcome,repatriate|verb|0
+exotic|From a distant foreign country|foreign,unusual|native,common|adjective|0
+exploit|To use selfishly for profit|abuse,manipulate|protect,cherish|verb|0
+extravagant|Lacking restraint in spending|lavish,excessive|frugal,modest|adjective|0
+exuberant|Filled with lively energy|enthusiastic,vibrant|subdued,restrained|adjective|0
+fabricate|To invent or create falsely|forge,manufacture|reveal,authenticate|verb|0
+facet|One side of something many-sided|aspect,dimension|whole,entirety|noun|0
+famine|Extreme scarcity of food|starvation,hunger|feast,abundance|noun|0
+fanatic|A person with extreme enthusiasm|zealot,extremist|moderate,skeptic|noun|0
+fathom|To understand after much thought|comprehend,grasp|misunderstand,confuse|verb|0
+fatigue|Extreme tiredness|exhaustion,weariness|energy,vitality|noun|0
+feasible|Possible to do easily|achievable,viable|impossible,impractical|adjective|0
+feeble|Lacking physical strength|weak,frail|strong,robust|adjective|0
+fertile|Capable of producing vegetation|productive,rich|barren,infertile|adjective|0
+fervent|Having passionate intensity|ardent,passionate|apathetic,indifferent|adjective|0
+fickle|Changing frequently|changeable,unpredictable|constant,steady|adjective|0
+flatter|To praise insincerely|compliment,charm|insult,criticize|verb|0
+flaw|An imperfection or weakness|defect,blemish|perfection,strength|noun|0
+flee|To run away from danger|escape,retreat|stay,confront|verb|0
+flourish|To grow or develop successfully|thrive,prosper|decline,wither|verb|0
+fluctuate|To rise and fall irregularly|vary,oscillate|stabilize,steady|verb|0
+forbid|To order someone not to do|prohibit,ban|allow,permit|verb|0
+forge|To create something strong|build,shape|destroy,break|verb|0
+formidable|Inspiring fear or respect|impressive,daunting|weak,insignificant|adjective|0
+forsake|To abandon or renounce|abandon,desert|embrace,support|verb|0
+fortify|To strengthen against attack|reinforce,strengthen|weaken,expose|verb|0
+foster|To encourage development of|nurture,promote|neglect,hinder|verb|0
+frantic|Wild with fear or anxiety|panicked,desperate|calm,composed|adjective|0
+frivolous|Not having any purpose|trivial,silly|serious,important|adjective|0
+frugal|Sparing with money or food|thrifty,economical|wasteful,extravagant|adjective|0
+futile|Incapable of producing any result|pointless,useless|effective,useful|adjective|0
+gallant|Brave and heroic|courageous,noble|cowardly,ignoble|adjective|0
+garner|To gather or collect|accumulate,amass|disperse,lose|verb|0
+gaunt|Lean and haggard|thin,emaciated|plump,healthy|adjective|0
+gaze|To look steadily and intently|stare,observe|glance,ignore|verb|0
+gleam|A faint or brief light|shine,glow|darkness,shadow|noun|0
+glimpse|A brief look|peek,glance|stare,gaze|noun|0
+gloom|Partial or total darkness|darkness,sadness|brightness,joy|noun|0
+glorify|To praise and worship|exalt,honor|criticize,condemn|verb|0
+gorgeous|Beautiful and attractive|stunning,magnificent|ugly,hideous|adjective|0
+govern|To conduct the affairs of state|rule,manage|obey,follow|verb|0
+gracious|Courteous and kind|polite,generous|rude,ungracious|adjective|0
+grim|Very serious or gloomy|stern,somber|cheerful,pleasant|adjective|0
+grieve|To feel intense sorrow|mourn,lament|rejoice,celebrate|verb|0
+grit|Courage and determination|determination,resolve|cowardice,weakness|noun|0
+grudge|A persistent feeling of resentment|resentment,bitterness|forgiveness,goodwill|noun|0
+grueling|Extremely tiring and demanding|exhausting,arduous|easy,effortless|adjective|0
+guarantee|A promise of quality|warranty,assurance|uncertainty,risk|noun|0
+habitual|Done constantly as a habit|regular,routine|occasional,rare|adjective|0
+halt|To bring to a sudden stop|stop,cease|continue,proceed|verb|0
+hamper|To hinder or impede|obstruct,hinder|assist,facilitate|verb|0
+harbor|To keep in ones mind secretly|shelter,conceal|expose,release|verb|0
+harsh|Unpleasantly rough or jarring|severe,stern|gentle,mild|adjective|0
+hasten|To move or act quickly|hurry,accelerate|delay,slow|verb|0
+hazard|A danger or risk|risk,peril|safety,protection|noun|0
+heed|To pay attention to|listen,obey|ignore,disregard|verb|0
+heritage|Valued traditions passed down|legacy,tradition|novelty,innovation|noun|0
+hesitate|To pause before acting|waver,falter|decide,act|verb|0
+hinder|To create difficulties|obstruct,impede|help,assist|verb|0
+hoist|To raise by means of ropes|lift,raise|lower,drop|verb|0
+hollow|Having an empty space inside|empty,vacant|solid,full|adjective|0
+horizon|The line where earth meets sky|skyline,boundary|none,na|noun|0
+horrify|To fill with horror|terrify,shock|comfort,reassure|verb|0
+hostile|Unfriendly and aggressive|antagonistic,belligerent|friendly,welcoming|adjective|0
+hover|To remain in one place in the air|float,linger|land,settle|verb|0
+humiliate|To make someone feel ashamed|embarrass,degrade|honor,praise|verb|0
+hysterical|Affected by uncontrolled emotion|frantic,overwrought|calm,composed|adjective|0
+idealistic|Guided by ideals rather than reality|utopian,romantic|pragmatic,realistic|adjective|0
+illuminate|To light up or clarify|brighten,enlighten|darken,obscure|verb|0
+illustrate|To explain by examples|demonstrate,show|confuse,obscure|verb|0
+immense|Extremely large|vast,enormous|tiny,minute|adjective|0
+immerse|To dip or submerge in liquid|submerge,plunge|extract,remove|verb|0
+imminent|About to happen|impending,approaching|distant,remote|adjective|0
+impair|To weaken or damage|damage,diminish|improve,enhance|verb|0
+impartial|Treating all rivals equally|unbiased,neutral|biased,partial|adjective|0
+impede|To delay or prevent by obstructing|hinder,obstruct|assist,facilitate|verb|0
+imperative|Of vital importance|crucial,essential|optional,unnecessary|adjective|0
+implore|To beg earnestly|beg,plead|demand,insist|verb|0
+imposing|Grand and impressive|impressive,striking|modest,unimpressive|adjective|0
+impoverish|To make poor|deplete,bankrupt|enrich,prosper|verb|0
+impulse|A sudden strong urge|urge,whim|restraint,deliberation|noun|0
+inaugurate|To begin or introduce formally|launch,commence|conclude,end|verb|0
+incline|To feel willing or favorably disposed|lean,tend|resist,oppose|verb|0
+incorporate|To include as part of a whole|integrate,include|exclude,remove|verb|0
+incredible|Impossible to believe|unbelievable,extraordinary|ordinary,believable|adjective|0
+indifferent|Having no particular interest|unconcerned,apathetic|passionate,interested|adjective|0
+indispensable|Absolutely necessary|essential,vital|unnecessary,dispensable|adjective|0
+induce|To bring about or cause|cause,persuade|prevent,deter|verb|0
+inevitable|Certain to happen|unavoidable,inescapable|avoidable,preventable|adjective|0
+inferior|Lower in rank or quality|lesser,subordinate|superior,better|adjective|0
+inflict|To cause something unpleasant|impose,cause|relieve,spare|verb|0
+inhabit|To live in a place|occupy,reside|vacate,leave|verb|0
+inherit|To receive from a predecessor|receive,acquire|forfeit,lose|verb|0
+inhibit|To hinder or restrain|restrain,prevent|encourage,promote|verb|0
+initiate|To cause a process to begin|start,begin|end,terminate|verb|0
+innate|Inborn and natural|inherent,natural|acquired,learned|adjective|0
+innovate|To introduce something new|create,pioneer|copy,stagnate|verb|0
+inquire|To ask for information|ask,question|answer,respond|verb|0
+insist|To demand something forcefully|demand,assert|yield,relent|verb|0
+instinct|An innate pattern of behavior|intuition,impulse|reason,logic|noun|0
+intact|Not damaged or impaired|whole,undamaged|broken,damaged|adjective|0
+intercept|To obstruct and prevent from continuing|block,catch|release,miss|verb|0
+interfere|To prevent a process from continuing|meddle,intrude|assist,cooperate|verb|0
+interpret|To explain the meaning of|translate,explain|misinterpret,confuse|verb|0
+intimate|Closely acquainted or familiar|close,personal|distant,formal|adjective|0
+intimidate|To frighten in order to persuade|threaten,bully|encourage,reassure|verb|0
+intricate|Very complicated or detailed|complex,elaborate|simple,straightforward|adjective|0
+intrigue|To arouse curiosity or interest|fascinate,captivate|bore,repel|verb|0
+invade|To enter forcefully as an enemy|attack,occupy|retreat,defend|verb|0
+invaluable|Extremely useful|priceless,indispensable|worthless,useless|adjective|0
+irate|Feeling great anger|furious,enraged|calm,pleased|adjective|0
+ironic|Happening opposite to what is expected|paradoxical,sardonic|sincere,genuine|adjective|0
+irritate|To make someone annoyed|annoy,aggravate|please,soothe|verb|0
+jubilant|Feeling great happiness and triumph|elated,triumphant|dejected,miserable|adjective|0
+keen|Eager or enthusiastic|eager,enthusiastic|indifferent,apathetic|adjective|0
+kindle|To light a fire or arouse emotion|ignite,spark|extinguish,suppress|verb|0
+laborious|Requiring considerable effort|arduous,strenuous|easy,effortless|adjective|0
+lag|To fall behind in movement|trail,delay|lead,advance|verb|0
+lament|To express sorrow or regret|mourn,grieve|celebrate,rejoice|verb|0
+lavish|Sumptuously rich or elaborate|luxurious,extravagant|meager,modest|adjective|0
+legitimate|Conforming to rules or laws|lawful,valid|illegal,illegitimate|adjective|0
+lenient|Permissive and merciful|tolerant,mild|strict,harsh|adjective|0
+lethal|Sufficient to cause death|deadly,fatal|harmless,safe|adjective|0
+liable|Responsible by law|accountable,responsible|exempt,immune|adjective|0
+liberate|To set free|free,release|imprison,confine|verb|0
+linger|To stay in a place longer than necessary|remain,loiter|leave,depart|verb|0
+lofty|Of great height or noble nature|tall,elevated|low,humble|adjective|0
+lucid|Expressed clearly|clear,intelligible|confused,vague|adjective|0
+lure|To tempt with something attractive|entice,attract|repel,deter|verb|0
+lush|Growing thickly and strongly|verdant,abundant|barren,sparse|adjective|0
+magnify|To make something appear larger|enlarge,amplify|reduce,minimize|verb|0
+majestic|Having grandeur and dignity|grand,magnificent|humble,insignificant|adjective|0
+malicious|Intending to do harm|spiteful,vindictive|benevolent,kind|adjective|0
+manipulate|To control or influence cleverly|exploit,maneuver|guide,assist|verb|0
+marvelous|Causing great wonder|amazing,wonderful|terrible,ordinary|adjective|0
+meager|Lacking in quantity or quality|scanty,sparse|abundant,plentiful|adjective|0
+mediate|To intervene to resolve a dispute|negotiate,arbitrate|escalate,worsen|verb|0
+melancholy|A deep persistent sadness|sadness,gloom|happiness,joy|noun|0
+mend|To repair something broken|fix,repair|break,damage|verb|0
+merciful|Showing compassion to offenders|compassionate,lenient|cruel,merciless|adjective|0
+meticulous|Showing great attention to detail|precise,careful|careless,sloppy|adjective|0
+migrate|To move from one region to another|relocate,move|stay,remain|verb|0
+mimic|To imitate closely|copy,imitate|originate,create|verb|0
+mingle|To mix or move freely among others|socialize,blend|separate,isolate|verb|0
+miniature|A much smaller version|tiny,small|giant,massive|adjective|0
+mitigate|To make less severe|alleviate,reduce|worsen,aggravate|verb|0
+mobilize|To organize for active service|rally,assemble|disband,demobilize|verb|0
+mock|To make fun of by imitation|ridicule,taunt|praise,respect|verb|0
+mold|To shape into a particular form|shape,form|destroy,deform|verb|0
+monotonous|Lacking variety and interest|boring,tedious|exciting,varied|adjective|0
+morale|Confidence and enthusiasm of a group|spirit,confidence|despair,discouragement|noun|0
+mourn|To feel sadness after a loss|grieve,lament|celebrate,rejoice|verb|0
+mundane|Lacking interest or excitement|ordinary,dull|extraordinary,exciting|adjective|0
+muster|To gather together for a purpose|assemble,rally|disperse,scatter|verb|0
+mute|Unable or unwilling to speak|silent,speechless|vocal,talkative|adjective|0
+naive|Showing a lack of experience|innocent,simple|sophisticated,worldly|adjective|0
+narrate|To give an account of events|tell,recount|listen,withhold|verb|0
+neglect|To fail to care for properly|ignore,disregard|attend,cherish|verb|0
+negotiate|To discuss to reach an agreement|bargain,mediate|refuse,demand|verb|0
+nimble|Quick and light in movement|agile,swift|clumsy,awkward|adjective|0
+nominate|To propose for an award or position|propose,recommend|withdraw,reject|verb|0
+nourish|To provide food for growth|feed,sustain|starve,deprive|verb|0
+novel|New and original|original,innovative|old,traditional|adjective|0
+nurture|To care for and encourage growth|cultivate,foster|neglect,stunt|verb|0
+oath|A solemn promise|vow,pledge|betrayal,denial|noun|0
+obscure|Not clearly expressed or understood|vague,unclear|clear,obvious|adjective|0
+obsolete|No longer produced or used|outdated,antiquated|modern,current|adjective|0
+obstruct|To block or get in the way of|block,hinder|clear,facilitate|verb|0
+ominous|Giving the impression of bad things|threatening,sinister|promising,favorable|adjective|0
+opaque|Not able to be seen through|cloudy,nontransparent|transparent,clear|adjective|0
+oppress|To keep in subservience|persecute,suppress|liberate,free|verb|0
+ordeal|A painful or horrific experience|trial,suffering|pleasure,comfort|noun|0
+ornament|A decorative object|decoration,adornment|plainness,bareness|noun|0
+outburst|A sudden release of emotion|eruption,explosion|calm,restraint|noun|0
+outcast|A person rejected by society|exile,reject|insider,member|noun|0
+outrage|An extremely strong reaction of anger|fury,indignation|calm,acceptance|noun|0
+outstanding|Exceptionally good|excellent,remarkable|mediocre,ordinary|adjective|0
+overwhelm|To overpower with emotion or force|overpower,engulf|underwhelm,bore|verb|0
+paradox|A seemingly contradictory statement|contradiction,puzzle|consistency,clarity|noun|0
+paralyze|To make unable to move or act|immobilize,disable|mobilize,enable|verb|0
+pardon|To forgive or excuse|forgive,excuse|punish,condemn|verb|0
+passion|Strong and barely controllable emotion|fervor,zeal|apathy,indifference|noun|0
+peculiar|Strange or odd|odd,unusual|normal,ordinary|adjective|0
+penetrate|To go into or through|pierce,enter|withdraw,exit|verb|0
+peril|Serious and immediate danger|danger,risk|safety,security|noun|0
+permanent|Lasting for an indefinite time|everlasting,enduring|temporary,fleeting|adjective|0
+permit|To allow to do something|allow,authorize|prohibit,forbid|verb|0
+perplex|To make someone feel confused|confuse,baffle|clarify,simplify|verb|0
+persevere|To continue despite difficulty|persist,endure|quit,surrender|verb|0
+persuade|To cause someone to believe|convince,influence|discourage,dissuade|verb|0
+pessimistic|Tending to see the worst|negative,cynical|optimistic,hopeful|adjective|0
+petition|A formal written request|appeal,request|demand,command|noun|0
+piety|The quality of being religious|devotion,reverence|irreverence,impiety|noun|0
+placid|Not easily upset or excited|calm,tranquil|agitated,turbulent|adjective|0
+plausible|Seeming reasonable or probable|credible,believable|implausible,unlikely|adjective|0
+pledge|A solemn promise or undertaking|promise,vow|break,betray|noun|0
+plunge|To jump or dive quickly|dive,drop|rise,ascend|verb|0
+ponder|To think about carefully|contemplate,reflect|ignore,dismiss|verb|0
+potent|Having great power or effect|powerful,strong|weak,impotent|adjective|0
+precaution|A measure taken in advance|safeguard,prevention|risk,neglect|noun|0
+predecessor|A person who held a position before|forerunner,ancestor|successor,follower|noun|0
+predicament|A difficult situation|dilemma,plight|solution,advantage|noun|0
+prejudice|An unfair preconceived opinion|bias,discrimination|fairness,objectivity|noun|0
+premature|Occurring before the expected time|early,untimely|late,overdue|adjective|0
+prevalent|Widespread in a particular area|common,widespread|rare,uncommon|adjective|0
+proclaim|To announce officially|declare,announce|conceal,suppress|verb|0
+prodigy|A young person with exceptional abilities|genius,wonder|average,ordinary|noun|0
+profound|Very great or intense|deep,intense|superficial,shallow|adjective|0
+prohibit|To formally forbid by law|ban,forbid|allow,permit|verb|0
+prominent|Important and well known|notable,distinguished|obscure,unknown|adjective|0
+prompt|Done without delay|immediate,swift|delayed,slow|adjective|0
+propagate|To spread and promote widely|spread,disseminate|suppress,contain|verb|0
+propel|To drive or push forward|push,drive|halt,restrain|verb|0
+prosper|To succeed financially|thrive,flourish|fail,decline|verb|0
+provoke|To stimulate a reaction|incite,anger|calm,soothe|verb|0
+prudent|Acting with care and thought|wise,sensible|reckless,careless|adjective|0
+pursue|To follow in order to catch|chase,seek|flee,abandon|verb|0
+quench|To satisfy thirst or extinguish|satisfy,extinguish|ignite,intensify|verb|0
+radiant|Shining or glowing brightly|bright,luminous|dull,dim|adjective|0
+rampant|Flourishing without check|widespread,uncontrolled|contained,limited|adjective|0
+rash|Acting without careful consideration|reckless,hasty|cautious,careful|adjective|0
+ratify|To formally approve|approve,confirm|reject,deny|verb|0
+reap|To gather a crop or benefit|harvest,collect|sow,plant|verb|0
+rebel|To resist authority|revolt,defy|obey,comply|verb|0
+reckon|To calculate or consider|estimate,consider|ignore,dismiss|verb|0
+reconcile|To restore friendly relations|reunite,settle|separate,estrange|verb|0
+redeem|To make up for faults|compensate,atone|condemn,worsen|verb|0
+refine|To improve by making small changes|polish,perfect|corrupt,coarsen|verb|0
+reign|To rule as a monarch|rule,govern|serve,obey|verb|0
+reinforce|To strengthen or support|fortify,bolster|weaken,undermine|verb|0
+relentless|Oppressively constant|persistent,unyielding|lenient,merciful|adjective|0
+relinquish|To voluntarily give up|surrender,yield|retain,keep|verb|0
+relish|Great enjoyment|delight,pleasure|dislike,hatred|noun|0
+reluctant|Unwilling and hesitant|hesitant,unwilling|eager,willing|adjective|0
+remedy|A medicine or treatment for a disease|cure,treatment|poison,disease|noun|0
+reminisce|To indulge in enjoyable recollection|recall,remember|forget,ignore|verb|0
+remorse|Deep regret for a wrongdoing|guilt,regret|pride,satisfaction|noun|0
+renowned|Known and admired by many|famous,celebrated|unknown,obscure|adjective|0
+replenish|To fill up again|refill,restore|deplete,empty|verb|0
+reproach|To express disapproval|blame,criticize|praise,commend|verb|0
+resemble|To look or seem like|mirror,imitate|differ,contrast|verb|0
+resent|To feel bitterness toward|begrudge,dislike|appreciate,welcome|verb|0
+resign|To voluntarily leave a position|quit,abdicate|join,continue|verb|0
+resilient|Able to recover quickly|tough,adaptable|fragile,vulnerable|adjective|0
+restrain|To prevent from doing something|restrict,hold back|release,free|verb|0
+retain|To continue to hold|keep,maintain|release,discard|verb|0
+retaliate|To make an attack in return|revenge,respond|forgive,ignore|verb|0
+retreat|To withdraw from a position|withdraw,recede|advance,attack|verb|0
+revere|To feel deep respect for|worship,admire|despise,scorn|verb|0
+revive|To restore to life or consciousness|resuscitate,restore|kill,extinguish|verb|0
+revolt|To rise in rebellion|rebel,mutiny|submit,comply|verb|0
+rigid|Unable to bend or be forced out of shape|stiff,inflexible|flexible,pliable|adjective|0
+rigor|The quality of being strict|strictness,severity|leniency,flexibility|noun|0
+rival|A person competing with another|competitor,opponent|ally,partner|noun|0
+robust|Strong and healthy|sturdy,vigorous|weak,frail|adjective|0
+ruthless|Having no pity or compassion|merciless,heartless|compassionate,merciful|adjective|0

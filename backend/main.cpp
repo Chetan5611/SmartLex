@@ -175,7 +175,7 @@ int main()
             root = insert(root, word, meaning, synonyms, antonyms, pos);
 
             // save immediately to dictionary.txt
-            ofstream file("D:/PROJECTS/4th sem Projects/DATA STRUCTURE/smartLex/backend/data/dictionary.txt");
+            ofstream file("data/dictionary.txt");
             saveToFile(root, file);
             file.close();
 
@@ -186,7 +186,7 @@ int main()
     {
     cout << "Saving to file...\n";
 
-    ofstream file("D:/PROJECTS/4th sem Projects/DATA STRUCTURE/smartLex/backend/data/dictionary.txt");   // <-- TEMP SIMPLE NAME
+    ofstream file("data/dictionary.txt");
     saveToFile(root, file);
     file.close();
 
