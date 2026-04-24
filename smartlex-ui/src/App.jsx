@@ -4,6 +4,7 @@ import SearchPanel from './components/SearchPanel';
 import WordCard from './components/WordCard';
 import TypoAlert from './components/TypoAlert';
 import VisualizerPanel from './components/VisualizerPanel';
+import AddWordPanel from './components/AddWordPanel';
 
 function App() {
   const [searchState, setSearchState] = useState('idle'); // 'idle', 'loading', 'found', 'not-found'
@@ -11,6 +12,9 @@ function App() {
   const [suggestions, setSuggestions] = useState([]);
   const [currentQuery, setCurrentQuery] = useState('');
   
+  // NEW: State to toggle between search and add word
+  const [mode, setMode] = useState('search'); // 'search' or 'add'
+
   // NEW: State to hold the AVL tree traversal path!
   const [traversalPath, setTraversalPath] = useState([]);
 
@@ -18,7 +22,7 @@ function App() {
   const handleSearch = async (query) => {
     if (!query) return;
     setSearchState('loading');
-    setTraversalPath([]); // Reset the path for the new search4
+    setTraversalPath([]); // Reset the path for the new search
     setCurrentQuery(query);
     
     try {
@@ -71,20 +75,43 @@ function App() {
         
         {/* LEFT COLUMN: User Space */}
         <div>
-          <SearchPanel onSearch={handleSearch} />
+          <div style={{ display: 'flex', gap: '10px', marginBottom: '20px' }}>
+            <button 
+              className="comic-button" 
+              style={{ backgroundColor: mode === 'search' ? 'var(--secondary-color)' : '#fff', color: mode === 'search' ? '#fff' : '#000', flex: 1, padding: '10px' }}
+              onClick={() => { setMode('search'); setSearchState('idle'); setCurrentQuery(''); setTraversalPath([]); }}
+            >
+              SEARCH WORD
+            </button>
+            <button 
+              className="comic-button" 
+              style={{ backgroundColor: mode === 'add' ? 'var(--secondary-color)' : '#fff', color: mode === 'add' ? '#fff' : '#000', flex: 1, padding: '10px' }}
+              onClick={() => { setMode('add'); setSearchState('idle'); setCurrentQuery(''); setTraversalPath([]); }}
+            >
+              ADD NEW WORD
+            </button>
+          </div>
 
-          {searchState === 'loading' && (
-            <div style={{ textAlign: 'center', fontSize: '2rem', fontFamily: "'Bangers', cursive" }}>
-              Searching the AVL Tree...
-            </div>
-          )}
+          {mode === 'search' ? (
+            <>
+              <SearchPanel onSearch={handleSearch} />
 
-          {searchState === 'found' && wordData && (
-            <WordCard data={wordData} />
-          )}
+              {searchState === 'loading' && (
+                <div style={{ textAlign: 'center', fontSize: '2rem', fontFamily: "'Bangers', cursive" }}>
+                  Searching the AVL Tree...
+                </div>
+              )}
 
-          {searchState === 'not-found' && (
-            <TypoAlert suggestions={suggestions} onSelect={handleSuggestionClick} />
+              {searchState === 'found' && wordData && (
+                <WordCard data={wordData} />
+              )}
+
+              {searchState === 'not-found' && (
+                <TypoAlert suggestions={suggestions} onSelect={handleSuggestionClick} />
+              )}
+            </>
+          ) : (
+            <AddWordPanel onAddSuccess={(word) => { setMode('search'); handleSearch(word); }} />
           )}
         </div>
 

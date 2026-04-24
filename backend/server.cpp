@@ -142,6 +142,42 @@ int main()
         res.set_content("{\"success\": false}", "application/json");
     });
 
+    // 4. ADD NEW WORD
+    svr.Post("/add", [&](const Request& req, Response& res) {
+        res.set_header("Access-Control-Allow-Origin", "*");
+        
+        if (req.has_param("w") && req.has_param("m")) {
+            string w = req.get_param_value("w");
+            string m = req.get_param_value("m");
+            string s = req.has_param("s") && !req.get_param_value("s").empty() ? req.get_param_value("s") : "-";
+            string a = req.has_param("a") && !req.get_param_value("a").empty() ? req.get_param_value("a") : "-";
+            string p = req.has_param("p") && !req.get_param_value("p").empty() ? req.get_param_value("p") : "-";
+
+            // Insert into AVL tree
+            root = insert(root, w, m, s, a, p);
+
+            // Save back to file
+            ofstream file("data/dictionary.txt");
+            if (file.is_open()) {
+                saveToFile(root, file);
+                file.close();
+                res.set_content("{\"success\": true}", "application/json");
+            } else {
+                res.set_content("{\"success\": false, \"error\": \"Could not open dictionary file\"}", "application/json");
+            }
+        } else {
+            res.set_content("{\"success\": false, \"error\": \"Missing word or meaning\"}", "application/json");
+        }
+    });
+
+    // Preflight check for CORS
+    svr.Options("/add", [](const Request& /*req*/, Response& res) {
+        res.set_header("Access-Control-Allow-Origin", "*");
+        res.set_header("Access-Control-Allow-Methods", "POST, OPTIONS");
+        res.set_header("Access-Control-Allow-Headers", "Content-Type");
+        res.status = 200;
+    });
+
     cout << "SmartLex Backend running at http://localhost:18080\n";
     svr.listen("localhost", 18080);
 }
