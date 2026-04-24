@@ -2,7 +2,6 @@
 #include <map>
 #include <set>
 
-// Keyboard adjacency map for typo correction
 map<char, string> keyboard = {
     {'q',"was"}, {'w',"qase"}, {'e',"wsdr"}, {'r',"edft"},
     {'t',"rfgy"}, {'y',"tghu"}, {'u',"yhji"}, {'i',"ujko"},
@@ -21,7 +20,7 @@ int height(AVLNode* node)
     return node->height;
 }
 
-int max(int a, int b)
+int avlMax(int a, int b)
 {
     return (a > b) ? a : b;
 }
@@ -41,8 +40,8 @@ AVLNode* rightRotate(AVLNode* y)
     x->right = y;
     y->left = T2;
 
-    y->height = max(height(y->left), height(y->right)) + 1;
-    x->height = max(height(x->left), height(x->right)) + 1;
+    y->height = avlMax(height(y->left), height(y->right)) + 1;
+    x->height = avlMax(height(x->left), height(x->right)) + 1;
 
     return x;
 }
@@ -55,8 +54,8 @@ AVLNode* leftRotate(AVLNode* x)
     y->left = x;
     x->right = T2;
 
-    x->height = max(height(x->left), height(x->right)) + 1;
-    y->height = max(height(y->left), height(y->right)) + 1;
+    x->height = avlMax(height(x->left), height(x->right)) + 1;
+    y->height = avlMax(height(y->left), height(y->right)) + 1;
 
     return y;
 }
@@ -74,7 +73,7 @@ AVLNode* insert(AVLNode* node, string word, string meaning, string synonyms, str
     else
         return node;
 
-    node->height = 1 + max(height(node->left), height(node->right));
+    node->height = 1 + avlMax(height(node->left), height(node->right));
 
     int balance = getBalance(node);
 

@@ -40,7 +40,6 @@ AVLNode* searchWithPath(AVLNode* root, std::string word, std::vector<std::string
 AVLNode* loadFromFile(AVLNode*);
 
 int height(AVLNode*);
-int max(int, int);
 int getBalance(AVLNode*);
 
 AVLNode* leftRotate(AVLNode*);
@@ -61,8 +60,8 @@ void keyboardCorrect(AVLNode*, string, set<string>&);
 
 //feature 4: frequency-based ranking
 void rankByFrequency(AVLNode*, vector<string>&);
-#endif
-
 
 #include <fstream>
 void saveToFile(AVLNode*, ofstream&);
+
+#endif

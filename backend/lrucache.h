@@ -15,7 +15,7 @@ using namespace std;
 // ============================================================
 
 // Cached word data
-struct CacheData {
+struct WordCacheData {
     string word;
     string meaning;
     string synonyms;
@@ -23,7 +23,7 @@ struct CacheData {
     string partOfSpeech;
     int frequency;
 
-    CacheData() {
+    WordCacheData() {
         word = "";
         meaning = "";
         synonyms = "";
@@ -32,7 +32,7 @@ struct CacheData {
         frequency = 0;
     }
 
-    CacheData(string w, string m, string s, string a, string p, int f) {
+    WordCacheData(string w, string m, string s, string a, string p, int f) {
         word = w;
         meaning = m;
         synonyms = s;
@@ -45,11 +45,11 @@ struct CacheData {
 // Doubly Linked List Node
 struct DLLNode {
     string key;         // The word (used as cache key)
-    CacheData value;    // The full word data
+    WordCacheData value;    // The full word data
     DLLNode* prev;
     DLLNode* next;
 
-    DLLNode(string k, CacheData v) {
+    DLLNode(string k, WordCacheData v) {
         key = k;
         value = v;
         prev = NULL;
@@ -110,15 +110,15 @@ public:
 
         // Create dummy sentinel nodes
         // head <-> ... <-> tail
-        head = new DLLNode("", CacheData());
-        tail = new DLLNode("", CacheData());
+        head = new DLLNode("", WordCacheData());
+        tail = new DLLNode("", WordCacheData());
         head->next = tail;
         tail->prev = head;
     }
 
     // GET: Retrieve from cache — O(1)
     // Returns true if found (cache hit), false if not (cache miss)
-    bool get(string key, CacheData& result) {
+    bool get(string key, WordCacheData& result) {
         if (cacheMap.find(key) == cacheMap.end()) {
             totalMisses++;
             return false;   // CACHE MISS
@@ -134,7 +134,7 @@ public:
 
     // PUT: Add to cache — O(1)
     // If cache is full, evicts the least recently used entry
-    void put(string key, CacheData value) {
+    void put(string key, WordCacheData value) {
         // If key already exists, update and move to front
         if (cacheMap.find(key) != cacheMap.end()) {
             DLLNode* existing = cacheMap[key];

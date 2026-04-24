@@ -133,7 +133,7 @@ string handleSearch(AVLNode* root, const string& url) {
     // ================================================
 
     // ===== LRU CACHE: Check cache first — O(1) =====
-    CacheData cached;
+    WordCacheData cached;
     bool cacheHit = wordCache.get(q, cached);
 
     if (cacheHit) {
@@ -176,7 +176,7 @@ string handleSearch(AVLNode* root, const string& url) {
         result->frequency++;
 
         // Cache the result for future O(1) lookups
-        wordCache.put(q, CacheData(
+        wordCache.put(q, WordCacheData(
             result->word, result->meaning, result->synonyms,
             result->antonyms, result->partOfSpeech, result->frequency
         ));
