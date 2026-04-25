@@ -1,0 +1,217 @@
+abolish|To officially end a system or law|eliminate,end|establish,create|verb|0
+absorbing|Intensely interesting|fascinating,captivating|boring,dull|adjective|0
+acclaim|Enthusiastic public praise|praise,applause|criticism,blame|noun|0
+accumulate|To gather over time|collect,amass|disperse,scatter|verb|0
+acquaint|To make familiar with|introduce,familiarize|estrange,alienate|verb|0
+adept|Very skilled at something|proficient,expert|clumsy,inept|adjective|0
+adequate|Sufficient for a purpose|enough,satisfactory|insufficient,inadequate|adjective|0
+adjacent|Next to or near|neighboring,adjoining|distant,remote|adjective|0
+adorn|To make more attractive|decorate,embellish|strip,deface|verb|0
+adversity|A difficult situation|hardship,misfortune|prosperity,fortune|noun|0
+advocate|To publicly support|promote,champion|oppose,denounce|verb|0
+affection|A gentle feeling of fondness|love,warmth|hatred,hostility|noun|0
+affirm|To state positively|confirm,declare|deny,negate|verb|0
+afflict|To cause pain or suffering|torment,plague|comfort,soothe|verb|0
+agile|Able to move quickly and easily|nimble,swift|clumsy,slow|adjective|0
+agitate|To make troubled or nervous|disturb,upset|calm,soothe|verb|0
+allegiance|Loyalty to a group or cause|loyalty,devotion|betrayal,treachery|noun|0
+alleviate|To make suffering less severe|ease,relieve|worsen,aggravate|verb|0
+allure|The quality of being attractive|charm,appeal|repulsion,ugliness|noun|0
+ample|More than enough|abundant,plentiful|scarce,insufficient|adjective|0
+anchor|To fix firmly in position|secure,fasten|release,detach|verb|0
+animate|To bring to life|enliven,invigorate|deaden,kill|verb|0
+annihilate|To destroy completely|obliterate,demolish|create,build|verb|0
+anonymous|Not identified by name|unnamed,unknown|named,identified|adjective|0
+anticipate|To expect and prepare for|foresee,predict|overlook,ignore|verb|0
+apathy|Lack of interest or concern|indifference,disinterest|passion,enthusiasm|noun|0
+appease|To calm by giving in to demands|pacify,placate|provoke,aggravate|verb|0
+applaud|To show approval by clapping|praise,commend|criticize,boo|verb|0
+arid|Extremely dry|parched,barren|moist,fertile|adjective|0
+articulate|To express clearly|express,communicate|mumble,stutter|verb|0
+ascend|To go up or climb|rise,climb|descend,fall|verb|0
+aspire|To have a strong desire for achievement|aim,strive|settle,quit|verb|0
+assemble|To gather or put together|gather,construct|disassemble,scatter|verb|0
+assertive|Confidently aggressive|bold,confident|passive,timid|adjective|0
+astound|To shock with surprise|amaze,astonish|bore,expect|verb|0
+attain|To achieve or reach|accomplish,gain|lose,miss|verb|0
+attentive|Paying close attention|alert,observant|inattentive,distracted|adjective|0
+audacious|Showing bold willingness to take risks|daring,fearless|timid,cautious|adjective|0
+avert|To turn away or prevent|prevent,avoid|cause,invite|verb|0
+awkward|Causing difficulty or embarrassment|clumsy,uncomfortable|graceful,smooth|adjective|0
+banish|To send away as punishment|exile,expel|welcome,admit|verb|0
+barren|Too poor to produce vegetation|infertile,desolate|fertile,lush|adjective|0
+bashful|Reluctant to draw attention|shy,timid|bold,outgoing|adjective|0
+bask|To relax and enjoy warmth|relax,lounge|shiver,freeze|verb|0
+beckon|To make a gesture to encourage approach|summon,signal|dismiss,repel|verb|0
+befall|To happen to someone|occur,happen|prevent,avert|verb|0
+befriend|To become a friend of|companion,ally|alienate,ignore|verb|0
+behold|To see or observe something remarkable|observe,witness|ignore,overlook|verb|0
+belittle|To make someone seem unimportant|demean,diminish|praise,elevate|verb|0
+benevolent|Well-meaning and kindly|kind,charitable|malevolent,cruel|adjective|0
+beseech|To implore urgently|beg,plead|demand,command|verb|0
+bestow|To give as a gift or honor|grant,confer|withhold,take|verb|0
+bewilder|To cause someone to be confused|confuse,perplex|clarify,enlighten|verb|0
+bicker|To argue about petty things|quarrel,squabble|agree,harmonize|verb|0
+blemish|A flaw or imperfection|flaw,defect|perfection,beauty|noun|0
+bliss|Perfect happiness|joy,ecstasy|misery,sorrow|noun|0
+blossom|To develop or flourish|bloom,thrive|wither,decline|verb|0
+blunder|A careless mistake|error,gaffe|success,accuracy|noun|0
+boast|To talk with excessive pride|brag,flaunt|humble,downplay|verb|0
+bolster|To support or strengthen|reinforce,boost|weaken,undermine|verb|0
+bondage|The state of being a slave|captivity,imprisonment|freedom,liberty|noun|0
+bountiful|Large in quantity|generous,abundant|meager,scarce|adjective|0
+breach|To break through or violate|violate,break|uphold,honor|verb|0
+brisk|Active and energetic|lively,vigorous|sluggish,slow|adjective|0
+brittle|Hard but easily broken|fragile,crisp|flexible,strong|adjective|0
+broaden|To make or become wider|widen,expand|narrow,restrict|verb|0
+brood|To think deeply about something unpleasant|ponder,dwell|forget,ignore|verb|0
+brutal|Savagely violent|cruel,vicious|gentle,kind|adjective|0
+burden|A heavy load or responsibility|load,weight|relief,freedom|noun|0
+calamity|A disastrous event|disaster,catastrophe|blessing,fortune|noun|0
+candid|Truthful and straightforward|frank,honest|deceptive,evasive|adjective|0
+captivate|To attract and hold attention|enchant,fascinate|bore,repel|verb|0
+cascade|To fall or hang in a rush|flow,tumble|stagnate,stop|verb|0
+cautious|Careful to avoid danger|wary,prudent|reckless,careless|adjective|0
+champion|To support or defend a cause|advocate,promote|oppose,attack|verb|0
+chaotic|In a state of complete disorder|disordered,turbulent|orderly,organized|adjective|0
+cherish|To hold dear|treasure,value|neglect,discard|verb|0
+chronic|Persisting for a long time|persistent,ongoing|temporary,acute|adjective|0
+circulate|To move or pass around|distribute,spread|stagnate,collect|verb|0
+clarity|The quality of being clear|clearness,precision|confusion,ambiguity|noun|0
+clash|To come into conflict|conflict,collide|agree,harmonize|verb|0
+cling|To hold on tightly|grip,clutch|release,detach|verb|0
+coerce|To force someone to act|compel,pressure|persuade,encourage|verb|0
+coherent|Logical and consistent|logical,clear|incoherent,confused|adjective|0
+coincide|To occur at the same time|overlap,correspond|differ,clash|verb|0
+commemorate|To recall and show respect for|honor,celebrate|forget,ignore|verb|0
+commend|To praise formally|praise,applaud|criticize,condemn|verb|0
+compact|Closely packed together|dense,compressed|loose,spacious|adjective|0
+compassion|Sympathetic concern for others|sympathy,empathy|cruelty,indifference|noun|0
+compel|To force or oblige|force,coerce|allow,permit|verb|0
+compensate|To make up for loss or damage|reimburse,repay|deprive,penalize|verb|0
+competent|Having sufficient skill|capable,proficient|incompetent,inept|adjective|0
+compliant|Willing to obey rules|obedient,submissive|defiant,rebellious|adjective|0
+compose|To create a work of art or writing|write,create|destroy,erase|verb|0
+comprehensive|Including all elements|complete,thorough|limited,partial|adjective|0
+compromise|To settle by mutual concession|negotiate,settle|insist,refuse|verb|0
+conceal|To hide from view|hide,cover|reveal,expose|verb|0
+concede|To admit something is true|acknowledge,admit|deny,dispute|verb|0
+conceive|To form an idea in the mind|imagine,devise|dismiss,forget|verb|0
+condemn|To express strong disapproval|denounce,criticize|praise,approve|verb|0
+condense|To make more dense or compact|compress,shorten|expand,lengthen|verb|0
+confess|To admit to a wrongdoing|admit,acknowledge|deny,conceal|verb|0
+confide|To tell someone a secret|trust,reveal|hide,withhold|verb|0
+confront|To face someone boldly|challenge,oppose|avoid,retreat|verb|0
+conquer|To overcome by force|defeat,overcome|surrender,lose|verb|0
+conscientious|Wishing to do what is right|diligent,thorough|careless,negligent|adjective|0
+consent|To give permission|agree,approve|refuse,object|verb|0
+console|To comfort in time of grief|comfort,soothe|upset,distress|verb|0
+conspicuous|Standing out so as to be noticed|noticeable,obvious|hidden,inconspicuous|adjective|0
+contempt|The feeling of despising someone|scorn,disdain|respect,admiration|noun|0
+contend|To compete or assert|compete,argue|concede,surrender|verb|0
+contradict|To deny the truth of a statement|oppose,challenge|confirm,support|verb|0
+contrast|A striking difference|difference,distinction|similarity,likeness|noun|0
+controversy|Prolonged public disagreement|debate,dispute|agreement,harmony|noun|0
+convey|To transport or communicate|carry,transmit|withhold,conceal|verb|0
+cordial|Warm and friendly|warm,genial|cold,hostile|adjective|0
+corrupt|Willing to act dishonestly|dishonest,fraudulent|honest,ethical|adjective|0
+courteous|Polite and respectful|polite,gracious|rude,discourteous|adjective|0
+covet|To desire something belonging to another|desire,crave|give,donate|verb|0
+craft|To make something skillfully|create,fashion|destroy,ruin|verb|0
+craving|An intense desire|longing,yearning|aversion,dislike|noun|0
+credible|Able to be believed|believable,trustworthy|incredible,doubtful|adjective|0
+cripple|To cause severe damage|disable,impair|strengthen,heal|verb|0
+crucial|Of great importance|vital,essential|trivial,unimportant|adjective|0
+cultivate|To develop or improve|nurture,foster|neglect,ignore|verb|0
+cumulative|Increasing by successive additions|collective,growing|decreasing,individual|adjective|0
+cunning|Having skill in deception|crafty,sly|honest,naive|adjective|0
+curb|To restrain or keep in check|restrain,limit|encourage,allow|verb|0
+dazzle|To impress deeply|impress,amaze|bore,disappoint|verb|0
+decay|To rot or decline|decompose,deteriorate|grow,flourish|verb|0
+deceive|To cause someone to believe something false|mislead,trick|inform,enlighten|verb|0
+decree|An official order|mandate,order|request,suggestion|noun|0
+deem|To consider or regard|judge,consider|ignore,disregard|verb|0
+defiant|Showing open resistance|rebellious,bold|obedient,compliant|adjective|0
+defy|To openly resist or refuse to obey|resist,challenge|obey,submit|verb|0
+degrade|To lower in dignity or quality|demean,diminish|elevate,improve|verb|0
+deliberate|Done consciously and intentionally|intentional,planned|accidental,unplanned|adjective|0
+delicate|Very fine in texture or structure|fragile,dainty|rough,sturdy|adjective|0
+demolish|To pull down or destroy completely|destroy,raze|build,construct|verb|0
+denounce|To publicly declare to be wrong|condemn,criticize|praise,support|verb|0
+depict|To represent by a drawing or painting|portray,illustrate|misrepresent,hide|verb|0
+deplete|To use up the supply of|exhaust,drain|replenish,restore|verb|0
+deploy|To move into position for action|position,arrange|withdraw,retract|verb|0
+deprive|To deny something to someone|deny,strip|provide,give|verb|0
+derive|To obtain something from a source|extract,obtain|create,originate|verb|0
+designate|To officially assign a status|appoint,assign|dismiss,remove|verb|0
+despair|Complete loss of hope|hopelessness,anguish|hope,optimism|noun|0
+detain|To keep someone from proceeding|hold,restrain|release,free|verb|0
+deter|To discourage from acting|discourage,prevent|encourage,entice|verb|0
+deteriorate|To become progressively worse|decline,worsen|improve,recover|verb|0
+devote|To give time or resources to|dedicate,commit|neglect,withhold|verb|0
+devour|To eat hungrily|consume,gobble|fast,abstain|verb|0
+diminish|To make or become less|decrease,reduce|increase,grow|verb|0
+disclose|To make known publicly|reveal,expose|hide,conceal|verb|0
+discreet|Careful to avoid attracting attention|cautious,prudent|indiscreet,reckless|adjective|0
+disdain|The feeling of contempt|scorn,contempt|admiration,respect|noun|0
+dismantle|To take apart|deconstruct,disassemble|assemble,build|verb|0
+dismiss|To send away or reject|reject,discharge|accept,retain|verb|0
+disperse|To scatter in different directions|scatter,spread|gather,collect|verb|0
+dispute|A disagreement or argument|argument,conflict|agreement,harmony|noun|0
+distinct|Recognizably different|clear,separate|vague,similar|adjective|0
+distort|To alter the shape or meaning|twist,warp|straighten,clarify|verb|0
+distress|Extreme anxiety or suffering|anguish,agony|comfort,relief|noun|0
+divert|To change direction or distract|redirect,deflect|maintain,focus|verb|0
+docile|Ready to accept instruction|obedient,submissive|stubborn,rebellious|adjective|0
+dominant|Having power or influence|ruling,controlling|subordinate,weak|adjective|0
+donate|To give to a charity or cause|give,contribute|take,withhold|verb|0
+doom|To condemn to a terrible fate|destine,condemn|save,rescue|verb|0
+dormant|Temporarily inactive|sleeping,inactive|active,awake|adjective|0
+drastic|Likely to have a strong effect|extreme,severe|mild,moderate|adjective|0
+dread|To anticipate with great fear|fear,worry|welcome,anticipate|verb|0
+drought|A prolonged period without rain|dryness,aridity|flood,downpour|noun|0
+dubious|Hesitating or doubting|doubtful,uncertain|certain,confident|adjective|0
+durable|Able to withstand wear|lasting,sturdy|fragile,flimsy|adjective|0
+dynamic|Constantly changing or active|energetic,active|static,passive|adjective|0
+earnest|Showing sincere conviction|serious,genuine|insincere,frivolous|adjective|0
+eccentric|Unconventional and slightly strange|quirky,unusual|conventional,normal|adjective|0
+eclipse|To surpass in importance|surpass,outshine|fall behind,trail|verb|0
+elaborate|Involving many details|complex,detailed|simple,basic|adjective|0
+elated|Extremely happy and excited|thrilled,overjoyed|depressed,miserable|adjective|0
+eloquent|Fluent or persuasive in speaking|articulate,expressive|inarticulate,dull|adjective|0
+embrace|To accept willingly|adopt,welcome|reject,refuse|verb|0
+emerge|To come out from a hidden place|appear,surface|disappear,hide|verb|0
+eminent|Famous and respected|distinguished,renowned|unknown,insignificant|adjective|0
+emit|To produce and discharge|release,radiate|absorb,contain|verb|0
+emphasize|To give special importance to|stress,highlight|downplay,minimize|verb|0
+empower|To give authority or power to|authorize,enable|weaken,restrict|verb|0
+enchant|To fill with delight|charm,captivate|bore,repulse|verb|0
+endeavor|To try hard to achieve|attempt,strive|quit,abandon|verb|0
+endorse|To declare approval of|support,approve|oppose,reject|verb|0
+engrave|To cut a design into a surface|carve,etch|erase,smooth|verb|0
+enlighten|To give knowledge or insight|educate,inform|confuse,mislead|verb|0
+enrich|To improve quality or value|enhance,improve|impoverish,diminish|verb|0
+entail|To involve as a necessary part|require,involve|exclude,omit|verb|0
+enterprise|A business or project|venture,company|none,na|noun|0
+enthusiasm|Intense enjoyment or interest|passion,excitement|apathy,indifference|noun|0
+envision|To imagine as a future possibility|imagine,foresee|ignore,overlook|verb|0
+epidemic|A widespread occurrence of disease|outbreak,plague|health,immunity|noun|0
+erode|To gradually wear away|wear,corrode|build,strengthen|verb|0
+erupt|To break out suddenly|explode,burst|calm,subside|verb|0
+essence|The fundamental nature of something|core,nature|surface,exterior|noun|0
+esteem|Respect and admiration|regard,respect|contempt,disrespect|noun|0
+eternal|Lasting forever|everlasting,permanent|temporary,finite|adjective|0
+evacuate|To remove from a dangerous place|empty,clear|fill,occupy|verb|0
+evade|To escape or avoid|dodge,elude|confront,face|verb|0
+evident|Plain or obvious|clear,apparent|hidden,obscure|adjective|0
+evoke|To bring a feeling to mind|arouse,elicit|suppress,repress|verb|0
+exaggerate|To represent as larger than reality|overstate,inflate|understate,minimize|verb|0
+exalt|To praise enthusiastically|glorify,praise|demean,humiliate|verb|0
+excel|To be exceptionally good at|surpass,outperform|fail,lag|verb|0
+exempt|Free from an obligation|excused,immune|liable,subject|adjective|0
+exert|To apply force or effort|apply,exercise|withhold,relax|verb|0
+exile|To banish from ones country|banish,deport|welcome,repatriate|verb|0
+exotic|From a distant foreign country|foreign,unusual|native,common|adjective|0
+exploit|To use selfishly for profit|abuse,manipulate|protect,cherish|verb|0
+extravagant|Lacking restraint in spending|lavish,excessive|frugal,modest|adjective|0
+exuberant|Filled with lively energy|enthusiastic,vibrant|subdued,restrained|adjective|0

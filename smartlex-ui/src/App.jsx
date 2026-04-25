@@ -8,6 +8,7 @@ import HistoryPanel from './components/HistoryPanel';
 import TrendingPanel from './components/TrendingPanel';
 import CachePanel from './components/CachePanel';
 import GraphPanel from './components/GraphPanel';
+import AddWordPanel from './components/AddWordPanel';
 
 function App() {
   const [searchState, setSearchState] = useState('idle'); // 'idle', 'loading', 'found', 'not-found'
@@ -192,6 +193,7 @@ function App() {
             canGoForward={canGoForward}
             refreshTrigger={historyRefresh}
           />
+          <AddWordPanel onWordAdded={() => setHistoryRefresh(prev => prev + 1)} />
           <GraphPanel searchWord={currentQuery} refreshTrigger={historyRefresh} />
         </div>
 

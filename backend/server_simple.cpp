@@ -83,6 +83,38 @@ string getPath(const string& url) {
     return url.substr(0, pos);
 }
 
+// Extract JSON body from HTTP request
+string getPostBody(const string& request) {
+    size_t bodyStart = request.find("\r\n\r\n");
+    if (bodyStart == string::npos) return "";
+    return request.substr(bodyStart + 4);
+}
+
+// Extract a JSON string value by key (simple parser for flat JSON)
+string getJSONValue(const string& json, const string& key) {
+    string search = "\"" + key + "\"";
+    size_t pos = json.find(search);
+    if (pos == string::npos) return "";
+    pos = json.find(':', pos);
+    if (pos == string::npos) return "";
+    pos++;
+    while (pos < json.size() && json[pos] == ' ') pos++;
+    if (pos >= json.size()) return "";
+    if (json[pos] == '"') {
+        pos++;
+        string result;
+        while (pos < json.size() && json[pos] != '"') {
+            if (json[pos] == '\\' && pos + 1 < json.size()) {
+                pos++;
+            }
+            result += json[pos];
+            pos++;
+        }
+        return result;
+    }
+    return "";
+}
+
 // Build HTTP response
 string buildResponse(int statusCode, const string& body) {
     ostringstream oss;
@@ -379,6 +411,47 @@ string handleTrending(AVLNode* root) {
     return buildResponse(200, json);
 }
 
+// ===== NEW: Handle /addword endpoint — inserts a new word into AVL tree and saves to file =====
+string handleAddWord(AVLNode*& root, const string& body) {
+    string word = getJSONValue(body, "word");
+    string meaning = getJSONValue(body, "meaning");
+    string synonyms = getJSONValue(body, "synonyms");
+    string antonyms = getJSONValue(body, "antonyms");
+    string partOfSpeech = getJSONValue(body, "partOfSpeech");
+
+    if (word.empty()) {
+        return buildResponse(400, "{\"success\": false, \"error\": \"Word is required\"}");
+    }
+
+    if (meaning.empty()) {
+        return buildResponse(400, "{\"success\": false, \"error\": \"Meaning is required\"}");
+    }
+
+    // Check if word already exists
+    AVLNode* existing = search(root, word);
+    if (existing != NULL) {
+        return buildResponse(409, "{\"success\": false, \"error\": \"Word already exists\"}");
+    }
+
+    // Insert into AVL tree
+    root = insert(root, word, meaning, synonyms, antonyms, partOfSpeech);
+
+    // Update synonym graph with new word
+    wordGraph.addVertex(word);
+
+    // Save to dictionary file
+    ofstream file("data/dictionary.txt");
+    saveToFile(root, file);
+    file.close();
+
+    string json = "{";
+    json += "\"success\": true,";
+    json += "\"word\": \"" + escapeJSON(word) + "\",";
+    json += "\"message\": \"Word added successfully\"";
+    json += "}";
+    return buildResponse(200, json);
+}
+
 int main() {
     // Initialize Winsock
     WSADATA wsaData;
@@ -554,6 +627,15 @@ int main() {
                         ejson += "}";
                         response = buildResponse(200, ejson);
                     }
+                } else {
+                    response = buildResponse(404, "{\"error\":\"Not found\"}");
+                }
+            } else if (method == "POST") {
+                string path = getPath(url);
+                string body = getPostBody(request);
+
+                if (path == "/addword") {
+                    response = handleAddWord(root, body);
                 } else {
                     response = buildResponse(404, "{\"error\":\"Not found\"}");
                 }

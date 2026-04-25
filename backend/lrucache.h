@@ -86,7 +86,7 @@ private:
     void removeNode(DLLNode* node) {
         node->prev->next = node->next;
         node->next->prev = node->prev;
-    }
+    }++
 
     // Move an existing node to the front (mark as most recently used)
     void moveToFront(DLLNode* node) {
