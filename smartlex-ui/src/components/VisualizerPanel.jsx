@@ -25,11 +25,11 @@ export default function VisualizerPanel({ path, searchWord, isFound }) {
 
   if (!path || path.length === 0) {
     return (
-      <div className="comic-panel" style={{ padding: '30px', backgroundColor: '#2d3436', color: '#fff', minHeight: '400px' }}>
-        <h2 style={{ fontSize: '2.5rem', color: '#00cec9', fontFamily: "'Bangers', cursive", borderBottom: '3px solid #00cec9', paddingBottom: '10px' }}>
-          ⚙️ ALGORITHM IN ACTION
+      <div className="comic-panel" style={{ padding: '30px', backgroundColor: '#ffffff', color: '#1f2937', minHeight: '400px' }}>
+        <h2 style={{ fontSize: '2rem', color: '#111827', borderBottom: '2px solid #e5e7eb', paddingBottom: '10px' }}>
+          ALGORITHM IN ACTION
         </h2>
-        <p style={{ fontSize: '1.2rem', color: '#dfe6e9', fontStyle: 'italic' }}>
+        <p style={{ fontSize: '1.1rem', color: '#6b7280', fontStyle: 'italic', marginTop: '20px' }}>
           Waiting for AVL Traversal Data... Type a word to see the engine fire up!
         </p>
       </div>
@@ -37,19 +37,19 @@ export default function VisualizerPanel({ path, searchWord, isFound }) {
   }
 
   return (
-    <div className="comic-panel" style={{ padding: '30px', backgroundColor: '#2d3436', color: '#fff', minHeight: '400px' }}>
+    <div className="comic-panel" style={{ padding: '30px', backgroundColor: '#ffffff', color: '#1f2937', minHeight: '400px' }}>
       
       {/* Header & Big-O Metric */}
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', borderBottom: '3px solid #00cec9', paddingBottom: '10px', marginBottom: '20px' }}>
-        <h2 style={{ fontSize: '2.5rem', color: '#00cec9', fontFamily: "'Bangers', cursive", margin: 0 }}>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', borderBottom: '2px solid #e5e7eb', paddingBottom: '10px', marginBottom: '20px' }}>
+        <h2 style={{ fontSize: '2rem', color: '#111827', margin: 0 }}>
           ⚙️ AVL TRAVERSAL
         </h2>
-        <div style={{ backgroundColor: '#e84393', padding: '5px 15px', borderRadius: '20px', fontFamily: "'Bangers', cursive", fontSize: '1.2rem', border: '2px solid #fff' }}>
+        <div style={{ backgroundColor: '#f3f4f6', color: '#374151', padding: '5px 15px', borderRadius: '20px', fontSize: '1rem', fontWeight: '600', border: '1px solid #d1d5db' }}>
           O(log n)
         </div>
       </div>
 
-      <div style={{ fontSize: '1.2rem', fontFamily: 'monospace' }}>
+      <div style={{ fontSize: '1rem', fontFamily: 'monospace' }}>
         {path.slice(0, visibleSteps).map((nodeWord, index) => {
           
           const isLastStep = index === path.length - 1;
@@ -61,33 +61,32 @@ export default function VisualizerPanel({ path, searchWord, isFound }) {
               
               {/* Draw the downward arrow for everything except the first node */}
               {index > 0 && (
-                <div style={{ color: '#00cec9', marginLeft: '20px', marginBottom: '15px', fontSize: '1.5rem' }}>
+                <div style={{ color: '#9ca3af', marginLeft: '20px', marginBottom: '15px', fontSize: '1.2rem' }}>
                   ↓
                 </div>
               )}
 
               {/* The Action Node */}
               <div style={{ 
-                backgroundColor: isLastStep && isFound ? '#00b894' : (isLastStep && !isFound ? '#d63031' : '#000'),
-                border: `2px solid ${isLastStep ? '#fff' : '#00cec9'}`,
+                backgroundColor: isLastStep && isFound ? '#ecfdf5' : (isLastStep && !isFound ? '#fef2f2' : '#f9fafb'),
+                border: `1px solid ${isLastStep && isFound ? '#10b981' : (isLastStep && !isFound ? '#ef4444' : '#e5e7eb')}`,
                 padding: '15px',
                 borderRadius: '8px',
-                boxShadow: '4px 4px 0px rgba(0,206,201,0.3)'
               }}>
-                <div style={{ fontWeight: 'bold', color: '#fdcb6e', marginBottom: '5px' }}>
+                <div style={{ fontWeight: '600', color: '#4b5563', marginBottom: '5px' }}>
                   Step {index + 1}: Checking "{nodeWord}"
                 </div>
                 
                 {isLastStep ? (
                   isFound ? (
-                    <div style={{ color: '#fff', fontWeight: 'bold' }}>🎯 TARGET FOUND!</div>
+                     <div style={{ color: '#047857', fontWeight: '600' }}>🎯 TARGET FOUND!</div>
                   ) : (
-                    <div style={{ color: '#fff', fontWeight: 'bold' }}>❌ DEAD END. Triggering Typo Algorithms...</div>
+                    <div style={{ color: '#b91c1c', fontWeight: '600' }}>❌ DEAD END. Triggering Typo Algorithms...</div>
                   )
                 ) : (
-                  <div style={{ color: '#dfe6e9' }}>
+                  <div style={{ color: '#6b7280' }}>
                     "{searchWord}" {searchWord < nodeWord ? '<' : '>'} "{nodeWord}"<br/>
-                    <span style={{ color: '#0984e3', fontWeight: 'bold' }}>→ Traversing {direction}...</span>
+                    <span style={{ color: '#2563eb', fontWeight: '600' }}>→ Traversing {direction}...</span>
                   </div>
                 )}
               </div>

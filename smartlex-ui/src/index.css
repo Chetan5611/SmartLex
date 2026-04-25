@@ -5,30 +5,25 @@
 /* ... keep the rest of your :root and body CSS exactly the same ... */
 
 :root {
-  --bg-color: #f8f8f2;
+  --bg-color: #f4f7f6;
   --panel-bg: #ffffff;
-  --primary-color: #ffde59; /* Bright Comic Yellow */
-  --secondary-color: #38b6ff; /* Comic Cyan */
-  --accent-color: #ff5757; /* Action Red */
-  --border-thickness: 4px;
-  --border-color: #000000;
-  --shadow-offset: 8px;
+  --primary-color: #2563eb; /* Professional Blue */
+  --secondary-color: #3b82f6; /* Lighter Blue */
+  --accent-color: #ef4444; /* Clean Red */
+  --border-thickness: 1px;
+  --border-color: #e5e7eb;
+  --shadow-color: rgba(0, 0, 0, 0.05);
 }
 
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: 'Comic Neue', cursive;
-  font-weight: 700;
-  color: #000;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  color: #1f2937;
   
-  /* Halftone Dot Background Pattern */
+  /* Clean Background */
   background-color: var(--bg-color);
-  background-image: 
-    radial-gradient(#d1d1cc 15%, transparent 16%), 
-    radial-gradient(#d1d1cc 15%, transparent 16%);
-  background-size: 20px 20px;
-  background-position: 0 0, 10px 10px;
   
   display: flex;
   justify-content: center;
@@ -36,34 +31,40 @@ body {
 }
 
 h1, h2, h3 {
-  font-family: 'Bangers', cursive;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
   margin: 0;
-  letter-spacing: 2px;
+  letter-spacing: 0px;
 }
 
 /* Reusable Comic Panel Class */
 .comic-panel {
   background-color: var(--panel-bg);
   border: var(--border-thickness) solid var(--border-color);
-  box-shadow: var(--shadow-offset) var(--shadow-offset) 0px var(--border-color);
-  border-radius: 4px;
+  box-shadow: 0 4px 6px -1px var(--shadow-color), 0 2px 4px -1px var(--shadow-color);
+  border-radius: 8px;
   transition: all 0.2s ease;
 }
 
 /* Reusable Comic Button Class */
 .comic-button {
   background-color: var(--primary-color);
-  font-family: 'Bangers', cursive;
-  font-size: 1.5rem;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
   padding: 10px 20px;
-  border: var(--border-thickness) solid var(--border-color);
-  box-shadow: 4px 4px 0px var(--border-color);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
   cursor: pointer;
-  text-transform: uppercase;
-  transition: transform 0.1s, box-shadow 0.1s;
+  transition: background-color 0.15s ease-in-out, transform 0.1s;
+}
+
+.comic-button:hover {
+  background-color: var(--secondary-color);
 }
 
 .comic-button:active {
-  transform: translate(4px, 4px);
-  box-shadow: 0px 0px 0px var(--border-color);
+  transform: translateY(1px);
 }

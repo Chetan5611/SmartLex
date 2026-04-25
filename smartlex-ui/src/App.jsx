@@ -62,11 +62,11 @@ function App() {
       
       {/* HEADER PANEL */}
       <header className="comic-panel" style={{ backgroundColor: 'var(--primary-color)', textAlign: 'center', marginBottom: '30px', padding: '20px' }}>
-        <h1 style={{ fontSize: '4rem', color: '#fff', textShadow: '4px 4px 0px #000', WebkitTextStroke: '2px black' }}>
-          SMARTLEX
+        <h1 style={{ fontSize: '3rem', color: '#fff', fontWeight: '700' }}>
+          SmartLex
         </h1>
-        <p style={{ fontSize: '1.2rem', margin: '10px 0 0 0', fontWeight: 'bold' }}>
-          The Super-Powered Dictionary Algorithm!
+        <p style={{ fontSize: '1.2rem', margin: '10px 0 0 0', fontWeight: '500', color: '#e0e7ff' }}>
+          Professional Dictionary Interface
         </p>
       </header>
 

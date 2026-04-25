@@ -17,7 +17,7 @@ export default function TypoAlert({ suggestions, onSelect }) {
         display: 'inline-block',
         transform: 'rotate(-2deg)' 
       }}>
-        ZAP! Word Not Found!
+        Word Not Found!
       </h2>
       
       <p style={{ fontSize: '1.5rem', marginBottom: '20px' }}>
