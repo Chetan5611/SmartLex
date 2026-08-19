@@ -145,7 +145,7 @@ AVLNode* loadFromFile(AVLNode* root)
         getline(ss, word, '|');
         getline(ss, meaning, '|');
         getline(ss, synonyms, '|');
-        getline(ss, antonyms, '|');
+        getline(ss, antonyms, '|'); 
         string freqStr;
         getline(ss, partOfSpeech, '|');
         getline(ss, freqStr, '|');

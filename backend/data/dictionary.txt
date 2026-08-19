@@ -128,6 +128,7 @@ apparent|Clearly visible or understood|obvious,evident|hidden,unclear|adjective|
 appease|To calm by giving in to demands|pacify,placate|provoke,aggravate|verb|0
 append|To add something to the end|add,attach|remove,delete|verb|0
 applaud|To show approval by clapping|praise,commend|criticize,boo|verb|0
+apple|a red sweet fruit|||noun|1
 applet|Small application program|miniapp,utility|none,na|noun|0
 application|A software program for a specific purpose|software,program|none,na|noun|0
 apply|To put to use or make a request|use,employ|ignore,withhold|verb|0
@@ -266,6 +267,7 @@ calibration|Adjusting system accuracy|tuning,alignment|miscalibration,none|noun|
 callback|A function passed as argument to another|hook,handler|none,na|noun|0
 calm|Free from excitement or disturbance|peaceful,serene|agitated,nervous|adjective|0
 candid|Truthful and straightforward|frank,honest|deceptive,evasive|adjective|0
+cap|wearable headset|||noun|0
 capable|Having the ability to do something|able,competent|incapable,unable|adjective|0
 capacity|The maximum amount something can hold|volume,ability|limitation,incapacity|noun|0
 captivate|To attract and hold attention|enchant,fascinate|bore,repel|verb|0
